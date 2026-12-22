@@ -1,0 +1,2287 @@
+{
+  "generated": "2026-12-22",
+  "purpose": "Lean CC0 prop + texture set staged for Meridian v0.48 architectural pass",
+  "units": "glTF units as staged (native). Multiply by recommendedScale to get meters in Meridian (1 unit = 1 m).",
+  "usage": {
+    "loader": "new GLTFLoader().load('assets/models/<file>', g => { const m = g.scene.getObjectByProperty('isMesh', true); ... })",
+    "vertexColors": "Every model carries COLOR_0. GLTFLoader sets material.vertexColors = true automatically. If you build your own material, set vertexColors: true or the prop renders white. Colors are linear, as glTF specifies.",
+    "instancing": "All models are 1 mesh / 1 primitive / 1 material, so each prop type is one InstancedMesh (one draw call). Clone geometry + material from the loaded mesh.",
+    "pivot": "Ground props: origin at bottom-center. cable-long: origin at top-center (hangs down -y). ac-unit: back face at z=0, protrudes toward +z (rotate to face out from wall).",
+    "textures": "Use RepeatWrapping and set repeat based on surface size."
+  },
+  "totals": {
+    "models": 38,
+    "modelKB": 2135.5,
+    "triangles": 26249,
+    "textures": 3,
+    "textureKB": 174.6
+  },
+  "gaps": [
+    {
+      "requested": "external fire-escape stairs (multi-floor zig-zag with landings)",
+      "status": "no clean CC0 fire-escape model in the approved sources (Poly Pizza fire-escape results were CC-BY or unrelated)",
+      "staged": "fire-escape-stairs.glb (Quaternius straight stair flight with rails, 256 tris) + ladder.glb",
+      "fallback": "Stack/rotate fire-escape-stairs.glb flights with small landing boxes, or repeat ladder.glb up the wall."
+    },
+    {
+      "requested": "stage for Chrono-Bell Green",
+      "status": "no CC0 stage found in approved sources (Poly Pizza outdoor stage is CC-BY 3.0)",
+      "staged": "market-stall.glb, market-stall-b.glb, vendor-cart.glb, parasol.glb",
+      "fallback": "Build a low stage from boxes (deck + steps + canopy using canopy-posts-wide.glb)."
+    },
+    {
+      "requested": "overhead alley canopy",
+      "status": "covered by canopy-posts / canopy-posts-wide / awning / awning-wide",
+      "staged": "canopy-posts.glb, canopy-posts-wide.glb, awning.glb, awning-wide.glb"
+    }
+  ],
+  "models": [
+    {
+      "file": "ac-unit.glb",
+      "category": "alley & traversal",
+      "description": "wall/roof AC unit with fan and pipes",
+      "sizeKB": 106.6,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 946,
+      "vertices": 2838,
+      "bounds": {
+        "min": [
+          -0.519,
+          0,
+          0
+        ],
+        "max": [
+          0.519,
+          0.686,
+          0.771
+        ],
+        "size": [
+          1.038,
+          0.686,
+          0.771
+        ]
+      },
+      "pivot": "back-bottom-center (mount/back face at z=0, protrudes +z)",
+      "recommendedScale": 0.867,
+      "scaleBasis": "X 1.038 native units -> ~0.9 m",
+      "approxSizeMeters": [
+        0.9,
+        0.59,
+        0.67
+      ],
+      "source": {
+        "pack": "Poly Pizza - Air Conditioner by Quaternius",
+        "asset": "amFuyE3IF6",
+        "url": "https://poly.pizza/m/amFuyE3IF6"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "material colours / palette texture baked to COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "awning-wide.glb",
+      "category": "street & storefront",
+      "description": "wide wall-mounted shop overhang/awning",
+      "sizeKB": 8.3,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 64,
+      "vertices": 192,
+      "bounds": {
+        "min": [
+          -0.5,
+          0,
+          -0.1
+        ],
+        "max": [
+          0.5,
+          0.4,
+          0.1
+        ],
+        "size": [
+          1,
+          0.4,
+          0.2
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 5.0,
+      "scaleBasis": "X 1 native units -> ~5.0 m",
+      "approxSizeMeters": [
+        5.0,
+        2.0,
+        1.0
+      ],
+      "source": {
+        "pack": "Kenney City Kit (Commercial)",
+        "asset": "detail-overhang-wide.glb",
+        "url": "https://kenney.nl/assets/city-kit-commercial"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "Kenney external colormap baked to per-face COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "awning.glb",
+      "category": "street & storefront",
+      "description": "wall-mounted shop overhang/awning",
+      "sizeKB": 8.3,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 64,
+      "vertices": 192,
+      "bounds": {
+        "min": [
+          -0.25,
+          0,
+          -0.1
+        ],
+        "max": [
+          0.25,
+          0.4,
+          0.1
+        ],
+        "size": [
+          0.5,
+          0.4,
+          0.2
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 6.0,
+      "scaleBasis": "X 0.5 native units -> ~3.0 m",
+      "approxSizeMeters": [
+        3.0,
+        2.4,
+        1.2
+      ],
+      "source": {
+        "pack": "Kenney City Kit (Commercial)",
+        "asset": "detail-overhang.glb",
+        "url": "https://kenney.nl/assets/city-kit-commercial"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "Kenney external colormap baked to per-face COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "bench.glb",
+      "category": "street & storefront",
+      "description": "park bench",
+      "sizeKB": 43.1,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 376,
+      "vertices": 1128,
+      "bounds": {
+        "min": [
+          -0.332,
+          0,
+          -0.121
+        ],
+        "max": [
+          0.332,
+          0.316,
+          0.121
+        ],
+        "size": [
+          0.665,
+          0.316,
+          0.242
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 2.707,
+      "scaleBasis": "X 0.665 native units -> ~1.8 m",
+      "approxSizeMeters": [
+        1.8,
+        0.86,
+        0.66
+      ],
+      "source": {
+        "pack": "Poly Pizza - Bench by Quaternius",
+        "asset": "jLxjFxFRpw",
+        "url": "https://poly.pizza/m/jLxjFxFRpw"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "material colours / palette texture baked to COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "bollard.glb",
+      "category": "street & storefront",
+      "description": "bollard",
+      "sizeKB": 22.5,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 190,
+      "vertices": 570,
+      "bounds": {
+        "min": [
+          -0.108,
+          0,
+          -0.114
+        ],
+        "max": [
+          0.108,
+          0.892,
+          0.114
+        ],
+        "size": [
+          0.216,
+          0.892,
+          0.227
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 1.009,
+      "scaleBasis": "Y 0.892 native units -> ~0.9 m",
+      "approxSizeMeters": [
+        0.22,
+        0.9,
+        0.23
+      ],
+      "source": {
+        "pack": "Quaternius Downtown City MegaKit (Standard)",
+        "asset": "Prop_Bollard",
+        "url": "https://quaternius.com/packs/downtowncitymegakit.html"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "external 2K PBR textures dropped; base colour sampled per face into COLOR_0",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "cable-long.glb",
+      "category": "alley & traversal",
+      "description": "hanging sagging cable",
+      "sizeKB": 86.8,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 768,
+      "vertices": 2304,
+      "bounds": {
+        "min": [
+          -0.144,
+          -2.506,
+          -0.066
+        ],
+        "max": [
+          0.144,
+          0,
+          0.066
+        ],
+        "size": [
+          0.288,
+          2.506,
+          0.132
+        ]
+      },
+      "pivot": "top-center (hangs below origin)",
+      "recommendedScale": 0.599,
+      "scaleBasis": "Y 2.506 native units -> ~1.5 m",
+      "approxSizeMeters": [
+        0.17,
+        1.5,
+        0.08
+      ],
+      "source": {
+        "pack": "Poly Pizza - Cable Long by Quaternius (Cyberpunk Game Kit)",
+        "asset": "WNfAG8VSD5",
+        "url": "https://poly.pizza/m/WNfAG8VSD5"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "material colours / palette texture baked to COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "cable-pole.glb",
+      "category": "alley & traversal",
+      "description": "pair of poles with sagging overhead wires",
+      "sizeKB": 47.6,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 416,
+      "vertices": 1248,
+      "bounds": {
+        "min": [
+          -0.29,
+          0,
+          -0.107
+        ],
+        "max": [
+          0.29,
+          0.525,
+          0.107
+        ],
+        "size": [
+          0.579,
+          0.525,
+          0.214
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 15.238,
+      "scaleBasis": "Y 0.525 native units -> ~8.0 m",
+      "approxSizeMeters": [
+        8.82,
+        8.0,
+        3.26
+      ],
+      "source": {
+        "pack": "Kenney City Kit (Roads)",
+        "asset": "electricity-pole.glb",
+        "url": "https://kenney.nl/assets/city-kit-roads"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "Kenney external colormap baked to per-face COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "canopy-posts-wide.glb",
+      "category": "street & storefront / alley canopy",
+      "description": "wide freestanding canopy on posts",
+      "sizeKB": 5.7,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 40,
+      "vertices": 120,
+      "bounds": {
+        "min": [
+          -0.4,
+          0,
+          -0.074
+        ],
+        "max": [
+          0.4,
+          0.4,
+          0.074
+        ],
+        "size": [
+          0.8,
+          0.4,
+          0.148
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 6.25,
+      "scaleBasis": "X 0.8 native units -> ~5.0 m",
+      "approxSizeMeters": [
+        5.0,
+        2.5,
+        0.92
+      ],
+      "source": {
+        "pack": "Kenney City Kit (Commercial)",
+        "asset": "detail-awning-wide.glb",
+        "url": "https://kenney.nl/assets/city-kit-commercial"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "Kenney external colormap baked to per-face COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "canopy-posts.glb",
+      "category": "street & storefront / alley canopy",
+      "description": "freestanding canopy on two posts (alley canopy / stall cover)",
+      "sizeKB": 5.7,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 40,
+      "vertices": 120,
+      "bounds": {
+        "min": [
+          -0.2,
+          0,
+          -0.074
+        ],
+        "max": [
+          0.2,
+          0.4,
+          0.074
+        ],
+        "size": [
+          0.4,
+          0.4,
+          0.148
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 7.5,
+      "scaleBasis": "X 0.4 native units -> ~3.0 m",
+      "approxSizeMeters": [
+        3.0,
+        3.0,
+        1.11
+      ],
+      "source": {
+        "pack": "Kenney City Kit (Commercial)",
+        "asset": "detail-awning.glb",
+        "url": "https://kenney.nl/assets/city-kit-commercial"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "Kenney external colormap baked to per-face COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "cone.glb",
+      "category": "street & storefront",
+      "description": "traffic cone",
+      "sizeKB": 8.6,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 66,
+      "vertices": 198,
+      "bounds": {
+        "min": [
+          -0.038,
+          0,
+          -0.038
+        ],
+        "max": [
+          0.038,
+          0.094,
+          0.038
+        ],
+        "size": [
+          0.075,
+          0.094,
+          0.075
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 7.447,
+      "scaleBasis": "Y 0.094 native units -> ~0.7 m",
+      "approxSizeMeters": [
+        0.56,
+        0.7,
+        0.56
+      ],
+      "source": {
+        "pack": "Kenney City Kit (Roads)",
+        "asset": "construction-cone.glb",
+        "url": "https://kenney.nl/assets/city-kit-roads"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "Kenney external colormap baked to per-face COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "curb-sidewalk-3m.glb",
+      "category": "street & storefront",
+      "description": "3 m sidewalk/curb segment",
+      "sizeKB": 7.9,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 60,
+      "vertices": 180,
+      "bounds": {
+        "min": [
+          -1.5,
+          0,
+          -1.505
+        ],
+        "max": [
+          1.5,
+          0.15,
+          1.505
+        ],
+        "size": [
+          3,
+          0.15,
+          3.01
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 1.0,
+      "scaleBasis": "X 3 native units -> ~3.0 m",
+      "approxSizeMeters": [
+        3.0,
+        0.15,
+        3.01
+      ],
+      "source": {
+        "pack": "Quaternius Downtown City MegaKit (Standard)",
+        "asset": "Sidewalk_Straight_3m",
+        "url": "https://quaternius.com/packs/downtowncitymegakit.html"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "external 2K PBR textures dropped; base colour sampled per face into COLOR_0",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "dumpster.glb",
+      "category": "alley & traversal",
+      "description": "dumpster (lids merged)",
+      "sizeKB": 27.3,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 234,
+      "vertices": 702,
+      "bounds": {
+        "min": [
+          -0.138,
+          0,
+          -0.185
+        ],
+        "max": [
+          0.138,
+          0.209,
+          0.185
+        ],
+        "size": [
+          0.275,
+          0.209,
+          0.37
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 7.177,
+      "scaleBasis": "Y 0.209 native units -> ~1.5 m",
+      "approxSizeMeters": [
+        1.97,
+        1.5,
+        2.66
+      ],
+      "source": {
+        "pack": "Kenney City Kit (Roads)",
+        "asset": "dumpster.glb",
+        "url": "https://kenney.nl/assets/city-kit-roads"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "Kenney external colormap baked to per-face COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "fire-escape-stairs.glb",
+      "category": "alley & traversal",
+      "description": "straight stair flight with side rails (fire-escape stand-in)",
+      "sizeKB": 29.8,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 256,
+      "vertices": 768,
+      "bounds": {
+        "min": [
+          -0.937,
+          0,
+          -1.557
+        ],
+        "max": [
+          0.937,
+          1.392,
+          1.557
+        ],
+        "size": [
+          1.875,
+          1.392,
+          3.115
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 2.155,
+      "scaleBasis": "Y 1.392 native units -> ~3.0 m",
+      "approxSizeMeters": [
+        4.04,
+        3.0,
+        6.71
+      ],
+      "source": {
+        "pack": "Poly Pizza - Stairs by Quaternius",
+        "asset": "Rh9shsu2hx",
+        "url": "https://poly.pizza/m/Rh9shsu2hx"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "material colours / palette texture baked to COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "food-truck.glb",
+      "category": "alley & traversal",
+      "description": "food truck with roof sign",
+      "sizeKB": 719.6,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 1,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 14628,
+      "vertices": 14665,
+      "bounds": {
+        "min": [
+          -2.548,
+          0,
+          -3.991
+        ],
+        "max": [
+          2.548,
+          7.314,
+          3.991
+        ],
+        "size": [
+          5.095,
+          7.314,
+          7.982
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 0.689,
+      "scaleBasis": "Z 7.982 native units -> ~5.5 m",
+      "approxSizeMeters": [
+        3.51,
+        5.04,
+        5.5
+      ],
+      "source": {
+        "pack": "Poly Pizza - Sushi Truck by Quaternius",
+        "asset": "OgrROxABGT",
+        "url": "https://poly.pizza/m/OgrROxABGT"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "kept embedded base-colour texture (UV) + COLOR_0 tint for untextured parts",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "hydrant.glb",
+      "category": "street & storefront",
+      "description": "fire hydrant",
+      "sizeKB": 21.3,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 180,
+      "vertices": 540,
+      "bounds": {
+        "min": [
+          -0.068,
+          0,
+          -0.066
+        ],
+        "max": [
+          0.068,
+          0.225,
+          0.066
+        ],
+        "size": [
+          0.135,
+          0.225,
+          0.131
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 3.333,
+      "scaleBasis": "Y 0.225 native units -> ~0.75 m",
+      "approxSizeMeters": [
+        0.45,
+        0.75,
+        0.44
+      ],
+      "source": {
+        "pack": "Poly Pizza - Fire Hydrant by Kay Lousberg",
+        "asset": "thffn9bO75",
+        "url": "https://poly.pizza/m/thffn9bO75"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "material colours / palette texture baked to COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "ladder.glb",
+      "category": "alley & traversal",
+      "description": "ladder",
+      "sizeKB": 40.9,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 356,
+      "vertices": 1068,
+      "bounds": {
+        "min": [
+          -0.317,
+          0,
+          -0.09
+        ],
+        "max": [
+          0.317,
+          4.496,
+          0.09
+        ],
+        "size": [
+          0.633,
+          4.496,
+          0.18
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 0.89,
+      "scaleBasis": "Y 4.496 native units -> ~4.0 m",
+      "approxSizeMeters": [
+        0.56,
+        4.0,
+        0.16
+      ],
+      "source": {
+        "pack": "Poly Pizza - Ladder by Quaternius",
+        "asset": "h2xOIRr1OP",
+        "url": "https://poly.pizza/m/h2xOIRr1OP"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "material colours / palette texture baked to COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "manhole-cover.glb",
+      "category": "street & storefront",
+      "description": "manhole cover (decal-like)",
+      "sizeKB": 14.4,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 118,
+      "vertices": 354,
+      "bounds": {
+        "min": [
+          -0.463,
+          0,
+          -0.463
+        ],
+        "max": [
+          0.463,
+          0.033,
+          0.463
+        ],
+        "size": [
+          0.925,
+          0.033,
+          0.925
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 0.973,
+      "scaleBasis": "X 0.925 native units -> ~0.9 m",
+      "approxSizeMeters": [
+        0.9,
+        0.03,
+        0.9
+      ],
+      "source": {
+        "pack": "Quaternius Downtown City MegaKit (Standard)",
+        "asset": "Prop_ManholeCover",
+        "url": "https://quaternius.com/packs/downtowncitymegakit.html"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "external 2K PBR textures dropped; base colour sampled per face into COLOR_0",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "market-stall-b.glb",
+      "category": "park & landmark (Chrono-Bell Green)",
+      "description": "market vendor stall, variant",
+      "sizeKB": 127.3,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 1132,
+      "vertices": 3396,
+      "bounds": {
+        "min": [
+          -0.259,
+          0,
+          -0.577
+        ],
+        "max": [
+          0.259,
+          1.042,
+          0.577
+        ],
+        "size": [
+          0.517,
+          1.042,
+          1.154
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 2.687,
+      "scaleBasis": "Y 1.042 native units -> ~2.8 m",
+      "approxSizeMeters": [
+        1.39,
+        2.8,
+        3.1
+      ],
+      "source": {
+        "pack": "Poly Pizza - Market Stand by Quaternius",
+        "asset": "hts7l0NZxW",
+        "url": "https://poly.pizza/m/hts7l0NZxW"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "material colours / palette texture baked to COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "market-stall.glb",
+      "category": "park & landmark (Chrono-Bell Green)",
+      "description": "market vendor stall with striped canopy",
+      "sizeKB": 173.6,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 1548,
+      "vertices": 4644,
+      "bounds": {
+        "min": [
+          -0.475,
+          0,
+          -0.595
+        ],
+        "max": [
+          0.475,
+          1.049,
+          0.595
+        ],
+        "size": [
+          0.951,
+          1.049,
+          1.19
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 2.669,
+      "scaleBasis": "Y 1.049 native units -> ~2.8 m",
+      "approxSizeMeters": [
+        2.54,
+        2.8,
+        3.18
+      ],
+      "source": {
+        "pack": "Poly Pizza - Market Stand by Quaternius",
+        "asset": "DGIM5HGISb",
+        "url": "https://poly.pizza/m/DGIM5HGISb"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "material colours / palette texture baked to COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "parasol.glb",
+      "category": "street & storefront / park",
+      "description": "cafe parasol with table",
+      "sizeKB": 11.9,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 96,
+      "vertices": 288,
+      "bounds": {
+        "min": [
+          -0.173,
+          0,
+          -0.2
+        ],
+        "max": [
+          0.173,
+          0.45,
+          0.2
+        ],
+        "size": [
+          0.346,
+          0.45,
+          0.4
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 5.556,
+      "scaleBasis": "Y 0.45 native units -> ~2.5 m",
+      "approxSizeMeters": [
+        1.92,
+        2.5,
+        2.22
+      ],
+      "source": {
+        "pack": "Kenney City Kit (Commercial)",
+        "asset": "detail-parasol-a.glb",
+        "url": "https://kenney.nl/assets/city-kit-commercial"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "Kenney external colormap baked to per-face COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "planter-square.glb",
+      "category": "street & storefront",
+      "description": "square stone planter",
+      "sizeKB": 14.3,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 118,
+      "vertices": 354,
+      "bounds": {
+        "min": [
+          -1,
+          0,
+          -1
+        ],
+        "max": [
+          1,
+          0.6,
+          1
+        ],
+        "size": [
+          2,
+          0.6,
+          2
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 1.0,
+      "scaleBasis": "X 2 native units -> ~2.0 m",
+      "approxSizeMeters": [
+        2.0,
+        0.6,
+        2.0
+      ],
+      "source": {
+        "pack": "Quaternius Downtown City MegaKit (Standard)",
+        "asset": "Prop_Planter_Single",
+        "url": "https://quaternius.com/packs/downtowncitymegakit.html"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "external 2K PBR textures dropped; base colour sampled per face into COLOR_0",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "planter.glb",
+      "category": "street & storefront",
+      "description": "rectangular planter with shrubs",
+      "sizeKB": 24.0,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 204,
+      "vertices": 612,
+      "bounds": {
+        "min": [
+          -0.2,
+          0,
+          -0.15
+        ],
+        "max": [
+          0.2,
+          0.177,
+          0.15
+        ],
+        "size": [
+          0.4,
+          0.177,
+          0.3
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 5.0,
+      "scaleBasis": "X 0.4 native units -> ~2.0 m",
+      "approxSizeMeters": [
+        2.0,
+        0.89,
+        1.5
+      ],
+      "source": {
+        "pack": "Kenney City Kit (Suburban)",
+        "asset": "planter.glb",
+        "url": "https://kenney.nl/assets/city-kit-suburban"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "Kenney external colormap baked to per-face COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "sign-hanging.glb",
+      "category": "alley & traversal / signage",
+      "description": "post with hanging blank sign (shop sign)",
+      "sizeKB": 13.7,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 112,
+      "vertices": 336,
+      "bounds": {
+        "min": [
+          -0.045,
+          0,
+          -0.147
+        ],
+        "max": [
+          0.045,
+          0.475,
+          0.147
+        ],
+        "size": [
+          0.09,
+          0.475,
+          0.295
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 6.316,
+      "scaleBasis": "Y 0.475 native units -> ~3.0 m",
+      "approxSizeMeters": [
+        0.57,
+        3.0,
+        1.86
+      ],
+      "source": {
+        "pack": "Kenney City Kit (Roads)",
+        "asset": "road-sign-empty-hanging.glb",
+        "url": "https://kenney.nl/assets/city-kit-roads"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "Kenney external colormap baked to per-face COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "sign-neon-blade-b.glb",
+      "category": "alley & corner signage",
+      "description": "flat neon blade sign, variant",
+      "sizeKB": 19.2,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 1,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 52,
+      "vertices": 154,
+      "bounds": {
+        "min": [
+          -0.636,
+          0,
+          -0.031
+        ],
+        "max": [
+          0.636,
+          0.455,
+          0.031
+        ],
+        "size": [
+          1.272,
+          0.455,
+          0.062
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 1.965,
+      "scaleBasis": "X 1.272 native units -> ~2.5 m",
+      "approxSizeMeters": [
+        2.5,
+        0.89,
+        0.12
+      ],
+      "source": {
+        "pack": "Poly Pizza - Cyberpunk Signs by Quaternius (Sign_3)",
+        "asset": "rsZJjigt1X",
+        "url": "https://poly.pizza/m/rsZJjigt1X"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "kept embedded base-colour texture (UV) + COLOR_0 tint for untextured parts",
+        "extracted single sign node Sign_3 from the 13-sign sheet; texture resized to 256px palette PNG",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "sign-neon-blade.glb",
+      "category": "alley & corner signage",
+      "description": "flat neon blade sign",
+      "sizeKB": 19.2,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 1,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 52,
+      "vertices": 154,
+      "bounds": {
+        "min": [
+          -0.647,
+          0,
+          -0.031
+        ],
+        "max": [
+          0.647,
+          0.462,
+          0.031
+        ],
+        "size": [
+          1.294,
+          0.462,
+          0.062
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 1.932,
+      "scaleBasis": "X 1.294 native units -> ~2.5 m",
+      "approxSizeMeters": [
+        2.5,
+        0.89,
+        0.12
+      ],
+      "source": {
+        "pack": "Poly Pizza - Cyberpunk Signs by Quaternius (Sign_1)",
+        "asset": "rsZJjigt1X",
+        "url": "https://poly.pizza/m/rsZJjigt1X"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "kept embedded base-colour texture (UV) + COLOR_0 tint for untextured parts",
+        "extracted single sign node Sign_1 from the 13-sign sheet; texture resized to 256px palette PNG",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "sign-neon-corner-b.glb",
+      "category": "alley & corner signage",
+      "description": "curved corner neon blade sign, variant",
+      "sizeKB": 28.1,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 1,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 124,
+      "vertices": 350,
+      "bounds": {
+        "min": [
+          -0.546,
+          0,
+          -0.842
+        ],
+        "max": [
+          0.546,
+          0.727,
+          0.842
+        ],
+        "size": [
+          1.092,
+          0.727,
+          1.683
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 3.026,
+      "scaleBasis": "Y 0.727 native units -> ~2.2 m",
+      "approxSizeMeters": [
+        3.3,
+        2.2,
+        5.09
+      ],
+      "source": {
+        "pack": "Poly Pizza - Cyberpunk Signs by Quaternius (Sign_Corner_2)",
+        "asset": "rsZJjigt1X",
+        "url": "https://poly.pizza/m/rsZJjigt1X"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "kept embedded base-colour texture (UV) + COLOR_0 tint for untextured parts",
+        "extracted single sign node Sign_Corner_2 from the 13-sign sheet; texture resized to 256px palette PNG",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "sign-neon-corner-small.glb",
+      "category": "alley & corner signage",
+      "description": "small corner neon sign",
+      "sizeKB": 28.2,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 1,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 124,
+      "vertices": 352,
+      "bounds": {
+        "min": [
+          -0.285,
+          0,
+          -0.304
+        ],
+        "max": [
+          0.285,
+          0.727,
+          0.304
+        ],
+        "size": [
+          0.569,
+          0.727,
+          0.609
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 1.651,
+      "scaleBasis": "Y 0.727 native units -> ~1.2 m",
+      "approxSizeMeters": [
+        0.94,
+        1.2,
+        1.01
+      ],
+      "source": {
+        "pack": "Poly Pizza - Cyberpunk Signs by Quaternius (Sign_Corner_Small1)",
+        "asset": "rsZJjigt1X",
+        "url": "https://poly.pizza/m/rsZJjigt1X"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "kept embedded base-colour texture (UV) + COLOR_0 tint for untextured parts",
+        "extracted single sign node Sign_Corner_Small1 from the 13-sign sheet; texture resized to 256px palette PNG",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "sign-neon-corner.glb",
+      "category": "alley & corner signage",
+      "description": "curved corner neon blade sign",
+      "sizeKB": 28.1,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 1,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 124,
+      "vertices": 350,
+      "bounds": {
+        "min": [
+          -0.546,
+          0,
+          -0.596
+        ],
+        "max": [
+          0.546,
+          0.727,
+          0.596
+        ],
+        "size": [
+          1.092,
+          0.727,
+          1.191
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 3.026,
+      "scaleBasis": "Y 0.727 native units -> ~2.2 m",
+      "approxSizeMeters": [
+        3.3,
+        2.2,
+        3.6
+      ],
+      "source": {
+        "pack": "Poly Pizza - Cyberpunk Signs by Quaternius (Sign_Corner_1)",
+        "asset": "rsZJjigt1X",
+        "url": "https://poly.pizza/m/rsZJjigt1X"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "kept embedded base-colour texture (UV) + COLOR_0 tint for untextured parts",
+        "extracted single sign node Sign_Corner_1 from the 13-sign sheet; texture resized to 256px palette PNG",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "sign-neon-small.glb",
+      "category": "alley & corner signage",
+      "description": "small square neon sign",
+      "sizeKB": 19.2,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 1,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 52,
+      "vertices": 154,
+      "bounds": {
+        "min": [
+          -0.24,
+          0,
+          -0.031
+        ],
+        "max": [
+          0.24,
+          0.462,
+          0.031
+        ],
+        "size": [
+          0.48,
+          0.462,
+          0.062
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 1.948,
+      "scaleBasis": "Y 0.462 native units -> ~0.9 m",
+      "approxSizeMeters": [
+        0.94,
+        0.9,
+        0.12
+      ],
+      "source": {
+        "pack": "Poly Pizza - Cyberpunk Signs by Quaternius (Sign_Small_1)",
+        "asset": "rsZJjigt1X",
+        "url": "https://poly.pizza/m/rsZJjigt1X"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "kept embedded base-colour texture (UV) + COLOR_0 tint for untextured parts",
+        "extracted single sign node Sign_Small_1 from the 13-sign sheet; texture resized to 256px palette PNG",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "sign-street.glb",
+      "category": "street & storefront / signage",
+      "description": "street name sign pole",
+      "sizeKB": 18.4,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 154,
+      "vertices": 462,
+      "bounds": {
+        "min": [
+          -0.098,
+          0,
+          -0.098
+        ],
+        "max": [
+          0.098,
+          0.475,
+          0.098
+        ],
+        "size": [
+          0.196,
+          0.475,
+          0.196
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 6.316,
+      "scaleBasis": "Y 0.475 native units -> ~3.0 m",
+      "approxSizeMeters": [
+        1.24,
+        3.0,
+        1.24
+      ],
+      "source": {
+        "pack": "Kenney City Kit (Roads)",
+        "asset": "road-sign-street.glb",
+        "url": "https://kenney.nl/assets/city-kit-roads"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "Kenney external colormap baked to per-face COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "streetlamp-classic.glb",
+      "category": "street & storefront",
+      "description": "classic lamp post with arm",
+      "sizeKB": 37.4,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 324,
+      "vertices": 972,
+      "bounds": {
+        "min": [
+          -0.209,
+          0,
+          -1.043
+        ],
+        "max": [
+          0.209,
+          5.646,
+          1.043
+        ],
+        "size": [
+          0.418,
+          5.646,
+          2.086
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 0.886,
+      "scaleBasis": "Y 5.646 native units -> ~5.0 m",
+      "approxSizeMeters": [
+        0.37,
+        5.0,
+        1.85
+      ],
+      "source": {
+        "pack": "Poly Pizza - Street Light by Quaternius",
+        "asset": "nFwrlcLvM5",
+        "url": "https://poly.pizza/m/nFwrlcLvM5"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "material colours / palette texture baked to COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "streetlamp-square.glb",
+      "category": "street & storefront",
+      "description": "square-head streetlamp",
+      "sizeKB": 7.9,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 60,
+      "vertices": 180,
+      "bounds": {
+        "min": [
+          -0.025,
+          0,
+          -0.119
+        ],
+        "max": [
+          0.025,
+          0.6,
+          0.119
+        ],
+        "size": [
+          0.05,
+          0.6,
+          0.238
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 8.333,
+      "scaleBasis": "Y 0.6 native units -> ~5.0 m",
+      "approxSizeMeters": [
+        0.42,
+        5.0,
+        1.98
+      ],
+      "source": {
+        "pack": "Kenney City Kit (Roads)",
+        "asset": "light-square.glb",
+        "url": "https://kenney.nl/assets/city-kit-roads"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "Kenney external colormap baked to per-face COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "streetlamp.glb",
+      "category": "street & storefront",
+      "description": "curved-arm streetlamp",
+      "sizeKB": 11.4,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 92,
+      "vertices": 276,
+      "bounds": {
+        "min": [
+          -0.025,
+          0,
+          -0.113
+        ],
+        "max": [
+          0.025,
+          0.675,
+          0.113
+        ],
+        "size": [
+          0.05,
+          0.675,
+          0.225
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 8.148,
+      "scaleBasis": "Y 0.675 native units -> ~5.5 m",
+      "approxSizeMeters": [
+        0.41,
+        5.5,
+        1.83
+      ],
+      "source": {
+        "pack": "Kenney City Kit (Roads)",
+        "asset": "light-curved.glb",
+        "url": "https://kenney.nl/assets/city-kit-roads"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "Kenney external colormap baked to per-face COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "trash-bin.glb",
+      "category": "street & storefront",
+      "description": "trash bin",
+      "sizeKB": 8.8,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 68,
+      "vertices": 204,
+      "bounds": {
+        "min": [
+          -0.104,
+          0,
+          -0.117
+        ],
+        "max": [
+          0.104,
+          0.428,
+          0.117
+        ],
+        "size": [
+          0.208,
+          0.428,
+          0.234
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 2.103,
+      "scaleBasis": "Y 0.428 native units -> ~0.9 m",
+      "approxSizeMeters": [
+        0.44,
+        0.9,
+        0.49
+      ],
+      "source": {
+        "pack": "Kenney Furniture Kit",
+        "asset": "trashcan.glb",
+        "url": "https://kenney.nl/assets/furniture-kit"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "material colours / palette texture baked to COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "tree-stylized-city.glb",
+      "category": "street & storefront / park",
+      "description": "low-poly city tree (42 tris, cheapest)",
+      "sizeKB": 6.0,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 42,
+      "vertices": 126,
+      "bounds": {
+        "min": [
+          -0.105,
+          0,
+          -0.121
+        ],
+        "max": [
+          0.105,
+          0.767,
+          0.121
+        ],
+        "size": [
+          0.21,
+          0.767,
+          0.243
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 7.823,
+      "scaleBasis": "Y 0.767 native units -> ~6.0 m",
+      "approxSizeMeters": [
+        1.64,
+        6.0,
+        1.9
+      ],
+      "source": {
+        "pack": "Kenney City Kit (Suburban)",
+        "asset": "tree-large.glb",
+        "url": "https://kenney.nl/assets/city-kit-suburban"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "Kenney external colormap baked to per-face COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "tree-stylized-oak.glb",
+      "category": "street & storefront / park",
+      "description": "stylized round oak tree",
+      "sizeKB": 23.1,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 196,
+      "vertices": 588,
+      "bounds": {
+        "min": [
+          -0.32,
+          0,
+          -0.37
+        ],
+        "max": [
+          0.32,
+          1.226,
+          0.37
+        ],
+        "size": [
+          0.641,
+          1.226,
+          0.74
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 4.894,
+      "scaleBasis": "Y 1.226 native units -> ~6.0 m",
+      "approxSizeMeters": [
+        3.14,
+        6.0,
+        3.62
+      ],
+      "source": {
+        "pack": "Kenney Nature Kit",
+        "asset": "tree_oak.glb",
+        "url": "https://kenney.nl/assets/nature-kit"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "material colours / palette texture baked to COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "tree-stylized.glb",
+      "category": "street & storefront / park",
+      "description": "stylized street tree",
+      "sizeKB": 14.0,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 114,
+      "vertices": 342,
+      "bounds": {
+        "min": [
+          -0.378,
+          0,
+          -0.327
+        ],
+        "max": [
+          0.378,
+          1.708,
+          0.327
+        ],
+        "size": [
+          0.755,
+          1.708,
+          0.654
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 3.806,
+      "scaleBasis": "Y 1.708 native units -> ~6.5 m",
+      "approxSizeMeters": [
+        2.87,
+        6.5,
+        2.49
+      ],
+      "source": {
+        "pack": "Kenney Nature Kit",
+        "asset": "tree_default.glb",
+        "url": "https://kenney.nl/assets/nature-kit"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "material colours / palette texture baked to COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    },
+    {
+      "file": "vendor-cart.glb",
+      "category": "alley & traversal / park",
+      "description": "vendor cart with canopy",
+      "sizeKB": 297.3,
+      "meshes": 1,
+      "primitives": 1,
+      "materials": 1,
+      "embeddedTextures": 0,
+      "attributes": [
+        "COLOR_0",
+        "NORMAL",
+        "POSITION"
+      ],
+      "vertexColors": true,
+      "instancing": "single mesh / single primitive / single material -> one InstancedMesh = 1 draw call per prop type",
+      "triangles": 2659,
+      "vertices": 7977,
+      "bounds": {
+        "min": [
+          -0.231,
+          0,
+          -0.464
+        ],
+        "max": [
+          0.231,
+          0.796,
+          0.464
+        ],
+        "size": [
+          0.462,
+          0.796,
+          0.927
+        ]
+      },
+      "pivot": "bottom-center (origin at base center)",
+      "recommendedScale": 3.015,
+      "scaleBasis": "Y 0.796 native units -> ~2.4 m",
+      "approxSizeMeters": [
+        1.39,
+        2.4,
+        2.79
+      ],
+      "source": {
+        "pack": "Poly Pizza - Cart by Quaternius",
+        "asset": "l7bDe7ak6j",
+        "url": "https://poly.pizza/m/l7bDe7ak6j"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0) - Quaternius free pack",
+      "processing": [
+        "merged into one mesh/primitive",
+        "baked node transforms",
+        "pivot normalized",
+        "material colours / palette texture baked to COLOR_0 vertex colors (linear)",
+        "unlit/extension flags removed; plain metallic-roughness material, no glTF extensions required"
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/asphalt.jpg",
+      "description": "dark asphalt road surface",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "format": "JPEG",
+      "sizeKB": 28.4,
+      "tileable": true,
+      "colorSpace": "sRGB (set texture.colorSpace = THREE.SRGBColorSpace)",
+      "source": {
+        "pack": "Quaternius Downtown City MegaKit (Standard)",
+        "asset": "T_Concrete_Asphalt_BaseColor.png",
+        "url": "https://quaternius.com/packs/downtowncitymegakit.html"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "downscaled from 2048px to 1024px",
+        "saved as JPEG q86"
+      ]
+    },
+    {
+      "file": "textures/paving-concrete.jpg",
+      "description": "concrete paving / stone slabs",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "format": "JPEG",
+      "sizeKB": 46.6,
+      "tileable": true,
+      "colorSpace": "sRGB (set texture.colorSpace = THREE.SRGBColorSpace)",
+      "source": {
+        "pack": "Quaternius Downtown City MegaKit (Standard)",
+        "asset": "T_Concrete_BaseColor.png",
+        "url": "https://quaternius.com/packs/downtowncitymegakit.html"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "downscaled from 2048px to 1024px",
+        "saved as JPEG q86"
+      ]
+    },
+    {
+      "file": "textures/brick-red.jpg",
+      "description": "red brick",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "format": "JPEG",
+      "sizeKB": 99.6,
+      "tileable": true,
+      "colorSpace": "sRGB (set texture.colorSpace = THREE.SRGBColorSpace)",
+      "source": {
+        "pack": "Quaternius Downtown City MegaKit (Standard)",
+        "asset": "T_RedBrick_BaseColor.png",
+        "url": "https://quaternius.com/packs/downtowncitymegakit.html"
+      },
+      "license": "CC0 1.0 Universal (CC0 1.0)",
+      "processing": [
+        "downscaled from 2048px to 1024px",
+        "saved as JPEG q86"
+      ]
+    }
+  ]
+}
