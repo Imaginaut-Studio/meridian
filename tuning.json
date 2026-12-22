@@ -78,5 +78,13 @@
       "finisherTitleVsEnemyNameMinGapPx": 6,
       "surgePillMinContrast": 4.5
     }
+  },
+  "perf": {
+    "_comment": "verify.mjs v2 perf/asset budget (--only=perf, included in --only=all). Measured on a ?perf=1 load via window.__IDK_PERF__ (max of explore + battle scenes). 'warn' = soft budget: reported as a warning, still passes. 'fail' = hard ceiling: gate fails. Baseline = Vite build of v0.46 (~373 draw calls, ~124k triangles, ~832 geometries, ~122 textures).",
+    "baseline": { "drawCalls": 373, "triangles": 124000, "geometries": 832, "textures": 122 },
+    "warn": { "drawCalls": 450, "triangles": 160000, "geometries": 1000, "textures": 160 },
+    "fail": { "drawCalls": 600, "triangles": 350000, "geometries": 1500, "textures": 250 },
+    "maxErrors": 0,
+    "maxAssetFailures": 0
   }
 }
