@@ -1,0 +1,82 @@
+{
+  "_note": "Single source of truth for IDK tuning (values pulled from v18 game.js / page.html, Dec 18 2026). Bot's modular split should import/load this file instead of hard-coding these constants; verify.mjs reads its 'gates' block for pass/fail thresholds. Angles are degrees, distances are world units, times are seconds.",
+  "version": "v18",
+  "sprint": {
+    "speed": { "sprintTarget": 10.5, "walkTarget": 5.2, "sprintAccel": 6, "walkAccel": 14 },
+    "cadence": { "phaseRateBase": 5, "phaseRatePerSpeed": 1.25, "_comment": "phase += dt * (5 + speed * 1.25); one stride cycle = 2*PI phase" },
+    "runBlend": { "startSpeed": 5.5, "range": 4, "_comment": "run = clamp((speed - 5.5) / 4)" },
+    "kneeDrive": {
+      "_comment": "u = 0 at that leg's peak knee drive (right leg u = phase - 1.5*PI, left leg offset by PI)",
+      "thighKeyframes": [[0, 74], [0.08, 58], [0.16, 32], [0.24, 8], [0.32, -12], [0.4, -24], [0.47, -28], [0.54, -20], [0.62, -2], [0.72, 26], [0.82, 54], [0.92, 71], [1, 74]],
+      "kneeKeyframes": [[0, 80], [0.08, 70], [0.16, 44], [0.24, 22], [0.32, 18], [0.4, 28], [0.45, 68], [0.5, 98], [0.56, 112], [0.64, 114], [0.74, 112], [0.84, 104], [0.93, 92], [1, 80]]
+    },
+    "hipFootStrike": {
+      "_comment": "foot: + toes up (dorsiflexed), - toes pointed (push-off). Strike lands down-and-back under the hips around u 0.2",
+      "footKeyframes": [[0, 14], [0.1, 12], [0.2, 6], [0.3, 0], [0.4, -12], [0.48, -28], [0.56, -14], [0.66, 2], [0.8, 12], [1, 14]]
+    },
+    "rearHeelRecovery": { "_comment": "compact heel recovery folding up under the hip, peak knee flexion ~114 deg at u 0.64", "peakKneeFlex": 114, "peakKneeFlexU": 0.64 },
+    "armSwing": {
+      "_comment": "cheek-to-hip drive; arm dirs [out, up, forward] relative to chest; t 0 = back swing, 1 = forward swing",
+      "sprintUpperArmBack": [0.18, -0.22, -0.97], "sprintUpperArmFront": [0.10, -0.58, 0.81],
+      "sprintForearmBack": [0.10, -0.90, 0.40], "sprintForearmFront": [0.04, 0.82, 0.56]
+    },
+    "torsoLean": { "spineBaseLean": 0.05, "spineSprintLeanRad": 0.17, "chestSprintLeanRad": 0.04, "headCounterRad": 0.18 },
+    "verticalBob": { "base": 0.025, "sprintExtra": 0.035, "sprintDrop": 0.02 }
+  },
+  "vfx": {
+    "slashArcDefaults": { "r": 2.15, "w": 0.85, "spanRad": 3.393, "tilt": 0.52, "roll": 0.25, "life": 0.3, "outerOpacity": 0.92, "coreOpacity": 0.96, "coreDefault": "#ffffff", "spin": 2.6, "s0": 0.82, "s1": 1.32, "y": 1.25 },
+    "slashArcs": {
+      "strike":  [{ "color": "#00c8ff", "core": "#e8fcff", "r": 2.15, "w": 0.82, "life": 0.28 }],
+      "dash":    [{ "color": "#00c8ff", "core": "#e8fcff", "r": 2.35, "w": 0.88, "life": 0.32 }],
+      "heavy":   [{ "color": "#ff9018", "core": "#ffe680", "r": 2.55, "w": 1.05, "life": 0.38 }, { "color": "#ffcc22", "core": "#fff8d6", "r": 2.3, "w": 0.8, "life": 0.34 }],
+      "counter": [{ "color": "#00c8ff", "core": "#ffd84d", "r": 2.45, "w": 0.92, "life": 0.34 }],
+      "riposte": [{ "color": "#ffaa18", "core": "#fff8d6", "r": 2.7, "w": 1.0, "life": 0.36 }],
+      "volt":    [{ "color": "#5fe3ff", "core": "#ffe066", "r": 2.25, "w": 0.85, "life": 0.34 }, { "color": "#ffe066", "core": "#ffffff", "r": 2.1, "w": 0.72, "life": 0.3 }]
+    },
+    "surge": { "ghostColor": "#ffe066", "normalGhostColor": "#5fe3ff", "skateTrailColor": "#9fe8ff" },
+    "finishers": {
+      "overload": {
+        "title": "OVERLOAD", "titleColor": "#5fe3ff",
+        "comboArcs": { "even": "#00c8ff", "odd": "#ffaa18", "core": "#ffffff", "r": 2.55, "w": 0.95 },
+        "climaxX": [{ "color": "#00c8ff", "core": "#e8fcff", "r": 3.15, "w": 1.15 }, { "color": "#ffaa18", "core": "#fff5c2", "r": 3.15, "w": 1.15 }],
+        "pillar": ["#00c8ff", "#e8fcff"], "bolts": ["#ffffff", "#ffe066"], "flash": ["#5fe3ff", "#ffe066"]
+      },
+      "bastion": { "title": "BASTION", "titleColor": "#ffe066", "dome": "#ffaa18", "arc": { "color": "#ffe066", "core": "#ffffff", "r": 3.0, "w": 1.15 }, "flash": "#ffe066" },
+      "daybreak": { "title": "DAYBREAK", "titleColor": "#fff4c2", "beams": ["#fff4c2", "#5fe3ff", "#ffe27a"], "arc": { "color": "#ffe27a", "core": "#ffffff", "r": 2.9, "w": 1.0 }, "flash": "#fff4c2" }
+    }
+  },
+  "hud": {
+    "surgePill": {
+      "idleColor": "#7d88ad", "readyColor": "#5fe3ff",
+      "onColor": "#ffe066", "onBackground": "rgba(6,10,24,.82)", "onBorder": "1px solid rgba(255,224,102,.55)", "onBorderRadius": 10, "onPadding": "2px 8px", "onGlow": "0 0 8px rgba(95,227,255,.45)",
+      "surgeScreenFilter": "saturate(1.42) contrast(1.1) hue-rotate(-4deg)"
+    },
+    "enemyHpBar": {
+      "_comment": "bar anchor height above enemy; .ehp is translate(-50%,-100%)",
+      "anchorYBrute": 4.0, "anchorYOther": 3.25, "width": 200, "barHeight": 3, "barMarginTop": 2,
+      "nameFontSize": 14, "nameLetterSpacing": 1.5,
+      "toastAvoidPushBelow": 30
+    },
+    "topOverlays": { "toastTop": "3%", "bannerTop": "11%", "bannerFontSize": 30, "bannerLetterSpacing": 4 },
+    "finisherTitle": {
+      "_comment": "Finisher shows BOTH #banner (top center, 1.0s) and #moveBox (follows leader at y 2.3, 0.9s)",
+      "bannerSecs": 1.0, "moveBoxSecs": 0.9, "moveBoxFontSize": 15, "moveBoxAnchorY": 2.3
+    }
+  },
+  "gates": {
+    "sprint": {
+      "minSpeed": 9.5,
+      "kneeDriveMinThighFwdDeg": 55, "kneeDriveMinKneeHeight": 0.7,
+      "footStrikeMaxFootY": 0.26, "footStrikeMaxAbsFootFwd": 0.2,
+      "heelRecoveryMinFootY": 0.7, "heelRecoveryMaxFootFwd": -0.3, "heelRecoveryMinFootBehindKnee": 0.25,
+      "frontHandMinRelHeadY": -0.28, "rearElbowMaxFwd": -0.15, "elbowBendMinDeg": 65, "elbowBendMaxDeg": 110,
+      "torsoLeanMinDeg": 6, "torsoLeanMaxDeg": 20,
+      "cadenceMinHz": 2.0, "cadenceMaxHz": 3.6
+    },
+    "hud": {
+      "enemyBarBelowTopOverlayMinPx": 4,
+      "finisherTitleVsEnemyNameMinGapPx": 6,
+      "surgePillMinContrast": 4.5
+    }
+  }
+}
