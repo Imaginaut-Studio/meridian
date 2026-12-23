@@ -1,0 +1,1743 @@
+{
+  "kit": "meridian_v4_art_kit",
+  "version": "v4.1",
+  "reference_art": "/workspace/meridian_concept_art/v4_isamu_master/",
+  "target_engine": {
+    "name": "Three.js",
+    "revision": "r0.170",
+    "loader": "GLTFLoader",
+    "decoder": "MeshoptDecoder",
+    "texture_format": "WebP (native browser decode)"
+  },
+  "scale": {
+    "reference_character": "Ren",
+    "reference_height_m": 1.65,
+    "units": "metres",
+    "up_axis": "+Y"
+  },
+  "palette": {
+    "pearl_limestone": "#DDD4C4",
+    "pearl_limestone_shade": "#C8BFA8",
+    "slate_indigo_shadow": "#3A4658",
+    "basalt_dark": "#263040",
+    "antique_brass": "#BFA16A",
+    "champagne_brass_shade": "#9A7D4A",
+    "sea_glass_turquoise": "#5FD3C6",
+    "pale_aquamarine": "#9EF3E8",
+    "amber_cafe_neon": "#F2A84B",
+    "amber_glow_highlight": "#FFD28A",
+    "venetian_terracotta": "#B85D43",
+    "canal_teal": "#1F3C46"
+  },
+  "uv_convention": {
+    "model_uv_tile_metres": 2.0,
+    "note": "Box-projected UVs at 1 UV tile = 2 m for masonry/brass; dome uses cylindrical UVs; awning cloth uses its own 1.8 m tile."
+  },
+  "textures": {
+    "wet_cobble_circuit": {
+      "type": "tileable_pbr_set",
+      "description": "Rain-slicked Venetian cobblestone setts (slate-indigo) with pale-cyan crystal-circuit seams in the joints and wet specular patches.",
+      "seamless": true,
+      "maps": {
+        "albedo": {
+          "path": "textures/wet_cobble_circuit_albedo.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "sRGB",
+          "bytes": 49222
+        },
+        "normal": {
+          "path": "textures/wet_cobble_circuit_normal.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 22416,
+          "normalConvention": "OpenGL tangent space (+Y up)"
+        },
+        "roughness": {
+          "path": "textures/wet_cobble_circuit_roughness.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 61170,
+          "channel": "G (stored as grayscale RGB)"
+        },
+        "emissive": {
+          "path": "textures/wet_cobble_circuit_emissive.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "sRGB",
+          "bytes": 34248
+        }
+      },
+      "tiling": {
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "wrap": "RepeatWrapping",
+        "metres_per_tile": 2.0
+      },
+      "material_preset": {
+        "roughness": 1.0,
+        "metalness": 0.0,
+        "emissive": "#9EF3E8",
+        "emissiveIntensity": 1.1,
+        "envMapIntensity": 1.2,
+        "normalScale": [
+          0.8,
+          0.8
+        ]
+      },
+      "set_bytes": 167056
+    },
+    "venetian_limestone": {
+      "type": "tileable_pbr_set",
+      "description": "Weathered warm pearl-limestone ashlar masonry with pale mortar courses and oil-brush tonal variation.",
+      "seamless": true,
+      "maps": {
+        "albedo": {
+          "path": "textures/venetian_limestone_albedo.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "sRGB",
+          "bytes": 39494
+        },
+        "normal": {
+          "path": "textures/venetian_limestone_normal.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 16358,
+          "normalConvention": "OpenGL tangent space (+Y up)"
+        },
+        "roughness": {
+          "path": "textures/venetian_limestone_roughness.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 6230,
+          "channel": "G (stored as grayscale RGB)"
+        }
+      },
+      "tiling": {
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "wrap": "RepeatWrapping",
+        "metres_per_tile": 2.0
+      },
+      "material_preset": {
+        "roughness": 1.0,
+        "metalness": 0.0,
+        "envMapIntensity": 0.8,
+        "normalScale": [
+          0.7,
+          0.7
+        ]
+      },
+      "set_bytes": 62082
+    },
+    "terrace_retaining_stone": {
+      "type": "tileable_pbr_set",
+      "description": "Heavy rusticated ashlar retaining-wall / vaulted pier masonry for the North Vesper Steps terraces (grounds the floating-shelf look).",
+      "seamless": true,
+      "maps": {
+        "albedo": {
+          "path": "textures/terrace_retaining_stone_albedo.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "sRGB",
+          "bytes": 61578
+        },
+        "normal": {
+          "path": "textures/terrace_retaining_stone_normal.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 23972,
+          "normalConvention": "OpenGL tangent space (+Y up)"
+        },
+        "roughness": {
+          "path": "textures/terrace_retaining_stone_roughness.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 5800,
+          "channel": "G (stored as grayscale RGB)"
+        }
+      },
+      "tiling": {
+        "repeat": [
+          3.0,
+          3.0
+        ],
+        "wrap": "RepeatWrapping",
+        "metres_per_tile": 3.0
+      },
+      "material_preset": {
+        "roughness": 1.0,
+        "metalness": 0.0,
+        "envMapIntensity": 0.7,
+        "normalScale": [
+          1.0,
+          1.0
+        ]
+      },
+      "set_bytes": 91350
+    },
+    "basilica_ribbed_dome": {
+      "type": "tileable_pbr_set",
+      "description": "St. Meridian Basilica dark slate-indigo dome paneling with vertical champagne-brass seam ribs; brass ribs carry metalness.",
+      "seamless": true,
+      "maps": {
+        "albedo": {
+          "path": "textures/basilica_ribbed_dome_albedo.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "sRGB",
+          "bytes": 25810
+        },
+        "normal": {
+          "path": "textures/basilica_ribbed_dome_normal.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 9544,
+          "normalConvention": "OpenGL tangent space (+Y up)"
+        },
+        "roughness": {
+          "path": "textures/basilica_ribbed_dome_roughness.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 5138,
+          "channel": "G (stored as grayscale RGB)"
+        },
+        "metalness": {
+          "path": "textures/basilica_ribbed_dome_metalness.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 12058,
+          "channel": "G (stored as grayscale RGB)"
+        }
+      },
+      "tiling": {
+        "repeat": [
+          1.0,
+          1.0
+        ],
+        "wrap": "RepeatWrapping",
+        "metres_per_tile": 2.0
+      },
+      "material_preset": {
+        "roughness": 1.0,
+        "metalness": 1.0,
+        "envMapIntensity": 1.0,
+        "normalScale": [
+          0.8,
+          0.8
+        ]
+      },
+      "set_bytes": 52550,
+      "uv_note": "Crown dome UVs map u across 8 repeats around the dome and v 0..3 bottom-to-top, so ribs align with the 8 modelled brass ribs."
+    },
+    "sea_green_crystal": {
+      "type": "tileable_pbr_set",
+      "description": "Translucent faceted sea-green / pale-aquamarine crystal for the Basilica heart, stern thruster and tuning-fork resonator.",
+      "seamless": true,
+      "maps": {
+        "albedo": {
+          "path": "textures/sea_green_crystal_albedo.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "sRGB",
+          "bytes": 59192
+        },
+        "normal": {
+          "path": "textures/sea_green_crystal_normal.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 22026,
+          "normalConvention": "OpenGL tangent space (+Y up)"
+        },
+        "roughness": {
+          "path": "textures/sea_green_crystal_roughness.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 4636,
+          "channel": "G (stored as grayscale RGB)"
+        },
+        "emissive": {
+          "path": "textures/sea_green_crystal_emissive.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "sRGB",
+          "bytes": 38786
+        }
+      },
+      "tiling": {
+        "repeat": [
+          1.0,
+          1.0
+        ],
+        "wrap": "RepeatWrapping",
+        "metres_per_tile": 2.0
+      },
+      "material_preset": {
+        "roughness": 1.0,
+        "metalness": 0.0,
+        "emissive": "#FFFFFF",
+        "emissiveIntensity": 1.4,
+        "envMapIntensity": 1.4,
+        "transparent": true,
+        "opacity": 0.82,
+        "transmission_optional": 0.35,
+        "ior_optional": 1.45
+      },
+      "set_bytes": 124640
+    },
+    "cafe_awning_stripe": {
+      "type": "tileable_pbr_set",
+      "description": "Sun-faded Venetian terracotta-and-cream striped woven canvas with painterly folds.",
+      "seamless": true,
+      "maps": {
+        "albedo": {
+          "path": "textures/cafe_awning_stripe_albedo.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "sRGB",
+          "bytes": 31128
+        },
+        "normal": {
+          "path": "textures/cafe_awning_stripe_normal.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 4076,
+          "normalConvention": "OpenGL tangent space (+Y up)"
+        },
+        "roughness": {
+          "path": "textures/cafe_awning_stripe_roughness.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 1722,
+          "channel": "G (stored as grayscale RGB)"
+        }
+      },
+      "tiling": {
+        "repeat": [
+          1.0,
+          1.0
+        ],
+        "wrap": "RepeatWrapping",
+        "metres_per_tile": 2.0
+      },
+      "material_preset": {
+        "roughness": 1.0,
+        "metalness": 0.0,
+        "envMapIntensity": 0.6,
+        "side": "DoubleSide"
+      },
+      "set_bytes": 36926
+    },
+    "antique_brass_coping": {
+      "type": "tileable_pbr_set",
+      "description": "Brushed antique brass / champagne alloy grind coping and harbor hardware with subtle skater grind scuffs.",
+      "seamless": true,
+      "maps": {
+        "albedo": {
+          "path": "textures/antique_brass_coping_albedo.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "sRGB",
+          "bytes": 38228
+        },
+        "normal": {
+          "path": "textures/antique_brass_coping_normal.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 12316,
+          "normalConvention": "OpenGL tangent space (+Y up)"
+        },
+        "roughness": {
+          "path": "textures/antique_brass_coping_roughness.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 7530,
+          "channel": "G (stored as grayscale RGB)"
+        },
+        "metalness": {
+          "path": "textures/antique_brass_coping_metalness.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 834,
+          "channel": "G (stored as grayscale RGB)"
+        }
+      },
+      "tiling": {
+        "repeat": [
+          1.0,
+          1.0
+        ],
+        "wrap": "RepeatWrapping",
+        "metres_per_tile": 2.0
+      },
+      "material_preset": {
+        "roughness": 1.0,
+        "metalness": 1.0,
+        "envMapIntensity": 1.3,
+        "normalScale": [
+          0.5,
+          0.5
+        ]
+      },
+      "set_bytes": 58908
+    },
+    "basalt_tuning_monolith": {
+      "type": "tileable_pbr_set",
+      "description": "Weathered coastal dark basalt with inlaid brass calibration grooves and faint pale-cyan resonant seam glow.",
+      "seamless": true,
+      "maps": {
+        "albedo": {
+          "path": "textures/basalt_tuning_monolith_albedo.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "sRGB",
+          "bytes": 48890
+        },
+        "normal": {
+          "path": "textures/basalt_tuning_monolith_normal.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 14722,
+          "normalConvention": "OpenGL tangent space (+Y up)"
+        },
+        "roughness": {
+          "path": "textures/basalt_tuning_monolith_roughness.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "NoColorSpace",
+          "bytes": 2370,
+          "channel": "G (stored as grayscale RGB)"
+        },
+        "emissive": {
+          "path": "textures/basalt_tuning_monolith_emissive.webp",
+          "dimensions": [
+            512,
+            512
+          ],
+          "format": "webp",
+          "channels": "RGB",
+          "colorSpace": "sRGB",
+          "bytes": 8320
+        }
+      },
+      "tiling": {
+        "repeat": [
+          3.0,
+          3.0
+        ],
+        "wrap": "RepeatWrapping",
+        "metres_per_tile": 3.0
+      },
+      "material_preset": {
+        "roughness": 1.0,
+        "metalness": 0.0,
+        "emissive": "#9EF3E8",
+        "emissiveIntensity": 1.3,
+        "envMapIntensity": 0.8,
+        "normalScale": [
+          0.9,
+          0.9
+        ]
+      },
+      "set_bytes": 74302
+    },
+    "inverted_halo_vfx": {
+      "type": "vfx_rgba",
+      "description": "Ghostly inverted (downward-bowed) prismatic halo arc, cyan/aquamarine with faint violet and warm prismatic bands, transparent RGBA.",
+      "path": "textures/inverted_halo_vfx.webp",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "format": "webp",
+      "channels": "RGBA",
+      "colorSpace": "sRGB",
+      "bytes": 27536,
+      "blending": "AdditiveBlending recommended (works with NormalBlending too)",
+      "material_preset": {
+        "transparent": true,
+        "blending": "AdditiveBlending",
+        "depthWrite": false,
+        "color": "#FFFFFF",
+        "opacity": 0.85,
+        "side": "DoubleSide"
+      },
+      "usage": "Curved billboard / sky plane above the basilica_crystal_crown halo anchor ring; arc opens downward."
+    },
+    "water_echo_trail_vfx": {
+      "type": "vfx_rgba",
+      "description": "Shimmering translucent canal echo trail: wavy pale-cyan/violet filaments and fading ripple rings, strongest at left edge, fading right; transparent RGBA.",
+      "path": "textures/water_echo_trail_vfx.webp",
+      "dimensions": [
+        1024,
+        256
+      ],
+      "format": "webp",
+      "channels": "RGBA",
+      "colorSpace": "sRGB",
+      "bytes": 36344,
+      "blending": "AdditiveBlending",
+      "material_preset": {
+        "transparent": true,
+        "blending": "AdditiveBlending",
+        "depthWrite": false,
+        "opacity": 0.7,
+        "side": "DoubleSide"
+      },
+      "usage": "Flat plane just above canal water behind skiffs/along the promenade; scroll UV.x slowly for shimmer."
+    },
+    "old_quarter_signage_atlas": {
+      "type": "signage_atlas_2x2",
+      "description": "Painterly warm-amber glass/neon Old Quarter signage, typeset with real Cinzel typography in Pillow (no AI text), brass frames on dark canal-teal glass.",
+      "maps": {
+        "albedo": {
+          "path": "textures/old_quarter_signage_atlas.webp",
+          "dimensions": [
+            1024,
+            512
+          ],
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "bytes": 32666
+        },
+        "emissive": {
+          "path": "textures/old_quarter_signage_atlas_emissive.webp",
+          "dimensions": [
+            1024,
+            512
+          ],
+          "format": "webp",
+          "colorSpace": "sRGB",
+          "bytes": 22176
+        }
+      },
+      "cells": {
+        "THE RUSTED HALO": {
+          "cell": [
+            0,
+            0
+          ],
+          "uv_gltf": {
+            "u": [
+              0.0,
+              0.5
+            ],
+            "v": [
+              0.0,
+              0.5
+            ]
+          }
+        },
+        "SOLIS CAFÉ": {
+          "cell": [
+            1,
+            0
+          ],
+          "uv_gltf": {
+            "u": [
+              0.5,
+              1.0
+            ],
+            "v": [
+              0.0,
+              0.5
+            ]
+          }
+        },
+        "PIER 04": {
+          "cell": [
+            0,
+            1
+          ],
+          "uv_gltf": {
+            "u": [
+              0.0,
+              0.5
+            ],
+            "v": [
+              0.5,
+              1.0
+            ]
+          }
+        },
+        "TIDE MARK": {
+          "cell": [
+            1,
+            1
+          ],
+          "uv_gltf": {
+            "u": [
+              0.5,
+              1.0
+            ],
+            "v": [
+              0.5,
+              1.0
+            ]
+          }
+        }
+      },
+      "uv_note": "glTF UV origin is top-left. cafe_awning_canopy sign board uses THE RUSTED HALO cell on all faces.",
+      "tiling": {
+        "wrap": "ClampToEdgeWrapping"
+      },
+      "material_preset": {
+        "roughness": 0.3,
+        "metalness": 0.0,
+        "emissive": "#FFFFFF",
+        "emissiveIntensity": 1.6,
+        "envMapIntensity": 0.8
+      },
+      "set_bytes": 54842
+    }
+  },
+  "material_slots": {
+    "venetian_limestone": {
+      "texture_set": "venetian_limestone"
+    },
+    "terrace_retaining_stone": {
+      "texture_set": "terrace_retaining_stone"
+    },
+    "antique_brass": {
+      "texture_set": "antique_brass_coping"
+    },
+    "basilica_ribbed_dome": {
+      "texture_set": "basilica_ribbed_dome"
+    },
+    "sea_green_crystal": {
+      "texture_set": "sea_green_crystal",
+      "transparent": true,
+      "opacity": 0.82
+    },
+    "basalt_tuning_monolith": {
+      "texture_set": "basalt_tuning_monolith"
+    },
+    "cafe_awning_stripe": {
+      "texture_set": "cafe_awning_stripe",
+      "side": "DoubleSide"
+    },
+    "lantern_sign_amber": {
+      "texture_set": "old_quarter_signage_atlas",
+      "emissive_map": "old_quarter_signage_atlas_emissive"
+    },
+    "aged_iron_dark": {
+      "texture_set": null,
+      "baseColor": "#2B2F36",
+      "roughness": 0.55,
+      "metalness": 0.7
+    },
+    "weatherproof_cable": {
+      "texture_set": null,
+      "baseColor": "#17191D",
+      "roughness": 0.72,
+      "metalness": 0.05
+    },
+    "skiff_hull_slate": {
+      "texture_set": null,
+      "baseColor": "#3A4658",
+      "roughness": 0.38,
+      "metalness": 0.25
+    },
+    "skiff_hull_ivory": {
+      "texture_set": null,
+      "baseColor": "#DDD4C4",
+      "roughness": 0.42,
+      "metalness": 0.1
+    },
+    "skiff_deck_teak": {
+      "texture_set": null,
+      "baseColor": "#7A5A3C",
+      "roughness": 0.7,
+      "metalness": 0.0
+    },
+    "tinted_glass_canopy": {
+      "texture_set": null,
+      "baseColor": "#8FD8D2",
+      "roughness": 0.06,
+      "metalness": 0.1,
+      "transparent": true,
+      "opacity": 0.38
+    },
+    "gauge_glass": {
+      "texture_set": null,
+      "baseColor": "#BFEDE8",
+      "roughness": 0.05,
+      "metalness": 0.0,
+      "transparent": true,
+      "opacity": 0.35
+    },
+    "amber_lamp_glass": {
+      "texture_set": null,
+      "baseColor": "#FFD28A",
+      "emissive": "#F2A84B",
+      "emissiveIntensity": 2.2,
+      "roughness": 0.25
+    },
+    "weathered_bronze": {
+      "texture_set": "antique_brass_coping",
+      "baseColorTint": "#8C7A55",
+      "roughness": 0.48,
+      "metalness": 0.8,
+      "note": "antique brass set tinted/weathered toward aged bronze"
+    },
+    "aged_bronze_stone": {
+      "texture_set": "terrace_retaining_stone",
+      "baseColorTint": "#A89C84",
+      "roughness": 0.7,
+      "note": "weathered ancient stone tinted warm grey-bronze"
+    },
+    "harmonic_cyan_holo": {
+      "texture_set": null,
+      "baseColor": "#9EF3E8",
+      "emissive": "#7FE8DC",
+      "emissiveIntensity": 1.6,
+      "roughness": 0.1,
+      "metalness": 0.0,
+      "transparent": true,
+      "opacity": 0.32,
+      "depthWrite": false,
+      "side": "DoubleSide"
+    },
+    "tram_pearl_shell": {
+      "texture_set": "venetian_limestone",
+      "baseColorTint": "#E4DCCA",
+      "roughness": 0.32,
+      "metalness": 0.15
+    },
+    "tram_brass_trim": {
+      "texture_set": "antique_brass_coping",
+      "roughness": 0.3,
+      "metalness": 0.92
+    },
+    "tram_glass_tinted": {
+      "texture_set": null,
+      "baseColor": "#2E4A55",
+      "roughness": 0.05,
+      "metalness": 0.2,
+      "transparent": true,
+      "opacity": 0.62
+    },
+    "cyan_understrip": {
+      "texture_set": null,
+      "baseColor": "#9EF3E8",
+      "emissive": "#5FD3C6",
+      "emissiveIntensity": 2.0,
+      "roughness": 0.2
+    },
+    "wrought_iron": {
+      "texture_set": null,
+      "baseColor": "#23262B",
+      "roughness": 0.5,
+      "metalness": 0.75
+    }
+  },
+  "models": {
+    "brass_balustrade_grind_section": {
+      "path": "models/brass_balustrade_grind_section.glb",
+      "description": "v4.1 sculptural pass: 4.0 m modular open Venetian balustrade - molded plinth, two beveled stone end-piers with recessed panels, molded caps and brass dial accents, 7 lathed vase-profile turned stone balusters, stone bottom and top rails, continuous sleek beveled gleaming antique-brass grind coping rail (top y=1.077 m), twin clamped black weatherproof cable conduits along the canal-side base (+Z).",
+      "bytes": 60528,
+      "vertices": 6816,
+      "triangles": 5948,
+      "meshes": 4,
+      "indexed": true,
+      "has_uv": true,
+      "has_normals": true,
+      "materials": [
+        "venetian_limestone",
+        "antique_brass",
+        "weatherproof_cable",
+        "aged_iron_dark"
+      ],
+      "material_bindings": {
+        "venetian_limestone": {
+          "texture_set": "venetian_limestone"
+        },
+        "antique_brass": {
+          "texture_set": "antique_brass_coping"
+        },
+        "weatherproof_cable": {
+          "texture_set": null,
+          "baseColor": "#17191D",
+          "roughness": 0.72,
+          "metalness": 0.05
+        },
+        "aged_iron_dark": {
+          "texture_set": null,
+          "baseColor": "#2B2F36",
+          "roughness": 0.55,
+          "metalness": 0.7
+        }
+      },
+      "bbox_m": {
+        "min": [
+          -2.035,
+          0,
+          -0.3
+        ],
+        "max": [
+          2.035,
+          1.077,
+          0.35
+        ],
+        "size_w_h_d": [
+          4.07,
+          1.077,
+          0.65
+        ]
+      },
+      "pivot": "bottom-center, y=0 at promenade level; modular along X, tile every 4.0 m",
+      "instancing_lod": "InstancedMesh along canal edges; coping top is the grind surface (userData.grindable=true).",
+      "meshopt": {
+        "compressed": true,
+        "tool": "gltfpack -cc -kn -km -kv",
+        "extensions_required": [
+          "EXT_meshopt_compression",
+          "KHR_mesh_quantization"
+        ],
+        "decoder": "three/examples/jsm/libs/meshopt_decoder.module.js -> GLTFLoader.setMeshoptDecoder(MeshoptDecoder)"
+      },
+      "up_axis": "+Y",
+      "units": "metres",
+      "verified": "Three.js r0.170 GLTFLoader + MeshoptDecoder parse OK",
+      "v4_1_status": "sculptural rebuild",
+      "raw_uncompressed": "/workspace/meridian_assets_v4_work/raw_models/brass_balustrade_grind_section.glb"
+    },
+    "tide_gauge_assembly": {
+      "path": "models/tide_gauge_assembly.glb",
+      "description": "Brass-and-glass vertical tide gauge with tick marks, three bolted mounting collars, amber hazard strobe lamp on top, rear cable drop and brass dial, clamped on a limestone pier cap.",
+      "bytes": 19504,
+      "vertices": 1597,
+      "triangles": 1064,
+      "meshes": 6,
+      "indexed": true,
+      "has_uv": true,
+      "has_normals": true,
+      "materials": [
+        "venetian_limestone",
+        "antique_brass",
+        "gauge_glass",
+        "aged_iron_dark",
+        "amber_lamp_glass",
+        "weatherproof_cable"
+      ],
+      "material_bindings": {
+        "venetian_limestone": {
+          "texture_set": "venetian_limestone"
+        },
+        "antique_brass": {
+          "texture_set": "antique_brass_coping"
+        },
+        "gauge_glass": {
+          "texture_set": null,
+          "baseColor": "#BFEDE8",
+          "roughness": 0.05,
+          "metalness": 0.0,
+          "transparent": true,
+          "opacity": 0.35
+        },
+        "aged_iron_dark": {
+          "texture_set": null,
+          "baseColor": "#2B2F36",
+          "roughness": 0.55,
+          "metalness": 0.7
+        },
+        "amber_lamp_glass": {
+          "texture_set": null,
+          "baseColor": "#FFD28A",
+          "emissive": "#F2A84B",
+          "emissiveIntensity": 2.2,
+          "roughness": 0.25
+        },
+        "weatherproof_cable": {
+          "texture_set": null,
+          "baseColor": "#17191D",
+          "roughness": 0.72,
+          "metalness": 0.05
+        }
+      },
+      "bbox_m": {
+        "min": [
+          -0.475,
+          0,
+          -0.425
+        ],
+        "max": [
+          0.475,
+          2.53,
+          0.445
+        ],
+        "size_w_h_d": [
+          0.95,
+          2.53,
+          0.87
+        ]
+      },
+      "pivot": "bottom-center on pier cap underside (y=0)",
+      "instancing_lod": "Place on balustrade pier caps / bridge piers every ~8-12 m; pulse amber_lamp_glass emissiveIntensity for strobe.",
+      "meshopt": {
+        "compressed": true,
+        "tool": "gltfpack -cc -kn -km -kv",
+        "extensions_required": [
+          "EXT_meshopt_compression",
+          "KHR_mesh_quantization"
+        ],
+        "decoder": "three/examples/jsm/libs/meshopt_decoder.module.js -> GLTFLoader.setMeshoptDecoder(MeshoptDecoder)"
+      },
+      "up_axis": "+Y",
+      "units": "metres",
+      "verified": "Three.js r0.170 GLTFLoader + MeshoptDecoder parse OK",
+      "v4_1_status": "unchanged from v4 (already reads well)",
+      "raw_uncompressed": "/workspace/meridian_assets_v4_work/raw_models/tide_gauge_assembly.glb"
+    },
+    "cafe_awning_canopy": {
+      "path": "models/cafe_awning_canopy.glb",
+      "description": "3.6 m striped terracotta/cream café awning with sag and fabric ripples, scalloped valance, side cheeks, iron wall bar and angled support struts, brass front bar, and a hanging brass-bracket lantern sign board mapped to THE RUSTED HALO atlas cell.",
+      "bytes": 13448,
+      "vertices": 902,
+      "triangles": 846,
+      "meshes": 5,
+      "indexed": true,
+      "has_uv": true,
+      "has_normals": true,
+      "materials": [
+        "cafe_awning_stripe",
+        "aged_iron_dark",
+        "antique_brass",
+        "lantern_sign_amber",
+        "amber_lamp_glass"
+      ],
+      "material_bindings": {
+        "cafe_awning_stripe": {
+          "texture_set": "cafe_awning_stripe",
+          "side": "DoubleSide"
+        },
+        "aged_iron_dark": {
+          "texture_set": null,
+          "baseColor": "#2B2F36",
+          "roughness": 0.55,
+          "metalness": 0.7
+        },
+        "antique_brass": {
+          "texture_set": "antique_brass_coping"
+        },
+        "lantern_sign_amber": {
+          "texture_set": "old_quarter_signage_atlas",
+          "emissive_map": "old_quarter_signage_atlas_emissive"
+        },
+        "amber_lamp_glass": {
+          "texture_set": null,
+          "baseColor": "#FFD28A",
+          "emissive": "#F2A84B",
+          "emissiveIntensity": 2.2,
+          "roughness": 0.25
+        }
+      },
+      "bbox_m": {
+        "min": [
+          -1.85,
+          0,
+          -0.81
+        ],
+        "max": [
+          1.85,
+          1.5,
+          1.398
+        ],
+        "size_w_h_d": [
+          3.7,
+          1.5,
+          2.208
+        ]
+      },
+      "pivot": "bottom-center at the lowest point (sign underside), y=0; wall plane is z=-0.81; wall mounting bar sits at y≈1.44 in local space, so place at wall with origin ≈1.5 m below the awning mount (or offset)",
+      "instancing_lod": "Instance along shopfronts; swap sign UV offset per instance: SOLIS CAFÉ = (+0.5, 0), PIER 04 = (0, +0.5), TIDE MARK = (+0.5, +0.5) in glTF UV.",
+      "meshopt": {
+        "compressed": true,
+        "tool": "gltfpack -cc -kn -km -kv",
+        "extensions_required": [
+          "EXT_meshopt_compression",
+          "KHR_mesh_quantization"
+        ],
+        "decoder": "three/examples/jsm/libs/meshopt_decoder.module.js -> GLTFLoader.setMeshoptDecoder(MeshoptDecoder)"
+      },
+      "up_axis": "+Y",
+      "units": "metres",
+      "verified": "Three.js r0.170 GLTFLoader + MeshoptDecoder parse OK",
+      "v4_1_status": "unchanged from v4 (already reads well)",
+      "raw_uncompressed": "/workspace/meridian_assets_v4_work/raw_models/cafe_awning_canopy.glb"
+    },
+    "glass_canopy_skiff": {
+      "path": "models/glass_canopy_skiff.glb",
+      "description": "v4.1 sculptural pass: sleek low-slung lofted harbor-launch hull with curved sheer line, rounded bilge/chine and tapered bow, ivory topsides over slate bottom, teak deck, brass sheer trim rails, rubbing strakes and stem, smooth aerodynamic curved tinted crystal-glass canopy with brass spine, hoops and base rails, teak benches, helm, and recessed glowing sea-green crystal stern thruster in a brass housing.",
+      "bytes": 67392,
+      "vertices": 7745,
+      "triangles": 5898,
+      "meshes": 6,
+      "indexed": true,
+      "has_uv": true,
+      "has_normals": true,
+      "materials": [
+        "skiff_hull_ivory",
+        "skiff_hull_slate",
+        "skiff_deck_teak",
+        "antique_brass",
+        "tinted_glass_canopy",
+        "sea_green_crystal"
+      ],
+      "material_bindings": {
+        "skiff_hull_ivory": {
+          "texture_set": null,
+          "baseColor": "#DDD4C4",
+          "roughness": 0.42,
+          "metalness": 0.1
+        },
+        "skiff_hull_slate": {
+          "texture_set": null,
+          "baseColor": "#3A4658",
+          "roughness": 0.38,
+          "metalness": 0.25
+        },
+        "skiff_deck_teak": {
+          "texture_set": null,
+          "baseColor": "#7A5A3C",
+          "roughness": 0.7,
+          "metalness": 0.0
+        },
+        "antique_brass": {
+          "texture_set": "antique_brass_coping"
+        },
+        "tinted_glass_canopy": {
+          "texture_set": null,
+          "baseColor": "#8FD8D2",
+          "roughness": 0.06,
+          "metalness": 0.1,
+          "transparent": true,
+          "opacity": 0.38
+        },
+        "sea_green_crystal": {
+          "texture_set": "sea_green_crystal",
+          "transparent": true,
+          "opacity": 0.82
+        }
+      },
+      "bbox_m": {
+        "min": [
+          -0.951,
+          -0.46,
+          -2.84
+        ],
+        "max": [
+          0.951,
+          1.247,
+          2.973
+        ],
+        "size_w_h_d": [
+          1.901,
+          1.707,
+          5.813
+        ]
+      },
+      "pivot": "centre of hull at waterline: y=0 is the design waterline (keel down to -0.46 m); bow faces +Z",
+      "instancing_lod": "3-6 moored along canal; bob/roll gently.",
+      "meshopt": {
+        "compressed": true,
+        "tool": "gltfpack -cc -kn -km -kv",
+        "extensions_required": [
+          "EXT_meshopt_compression",
+          "KHR_mesh_quantization"
+        ],
+        "decoder": "three/examples/jsm/libs/meshopt_decoder.module.js -> GLTFLoader.setMeshoptDecoder(MeshoptDecoder)"
+      },
+      "up_axis": "+Y",
+      "units": "metres",
+      "verified": "Three.js r0.170 GLTFLoader + MeshoptDecoder parse OK",
+      "v4_1_status": "sculptural rebuild",
+      "raw_uncompressed": "/workspace/meridian_assets_v4_work/raw_models/glass_canopy_skiff.glb"
+    },
+    "terrace_pier_arch": {
+      "path": "models/terrace_pier_arch.glb",
+      "description": "v4.1 sculptural pass: monumental Venetian masonry arch - molded rusticated plinth, rusticated coursed wall, 13 individually beveled radiating voussoir stones on both faces with a proud carved keystone and boss, impost blocks, deep recessed arch soffit, stepped rusticated buttress pilasters with plinth bases, rustication bands, recessed panels and tiered capitals, dentil course and multi-tiered projecting molded stone cornice with brass inlay line.",
+      "bytes": 116604,
+      "vertices": 14972,
+      "triangles": 7844,
+      "meshes": 3,
+      "indexed": true,
+      "has_uv": true,
+      "has_normals": true,
+      "materials": [
+        "terrace_retaining_stone",
+        "venetian_limestone",
+        "antique_brass"
+      ],
+      "material_bindings": {
+        "terrace_retaining_stone": {
+          "texture_set": "terrace_retaining_stone"
+        },
+        "venetian_limestone": {
+          "texture_set": "venetian_limestone"
+        },
+        "antique_brass": {
+          "texture_set": "antique_brass_coping"
+        }
+      },
+      "bbox_m": {
+        "min": [
+          -4.256,
+          0,
+          -1.26
+        ],
+        "max": [
+          4.256,
+          6.4,
+          1.26
+        ],
+        "size_w_h_d": [
+          8.512,
+          6.4,
+          2.52
+        ]
+      },
+      "pivot": "bottom-center, y=0 at ground; passage runs along Z",
+      "instancing_lod": "Repeat along terrace/aqueduct lines; cornice top y=6.4 m.",
+      "meshopt": {
+        "compressed": true,
+        "tool": "gltfpack -cc -kn -km -kv",
+        "extensions_required": [
+          "EXT_meshopt_compression",
+          "KHR_mesh_quantization"
+        ],
+        "decoder": "three/examples/jsm/libs/meshopt_decoder.module.js -> GLTFLoader.setMeshoptDecoder(MeshoptDecoder)"
+      },
+      "up_axis": "+Y",
+      "units": "metres",
+      "verified": "Three.js r0.170 GLTFLoader + MeshoptDecoder parse OK",
+      "v4_1_status": "sculptural rebuild",
+      "raw_uncompressed": "/workspace/meridian_assets_v4_work/raw_models/terrace_pier_arch.glb"
+    },
+    "basilica_crystal_crown": {
+      "path": "models/basilica_crystal_crown.glb",
+      "description": "v4.1 sculptural pass: St. Meridian crown - molded circular plinth, chamfered octagonal limestone drum with pointed blind arcades (slate recesses, stone archivolts, sills) and brass colonnettes at the corners, molded octagonal cornice, 8 curved spiral champagne-brass ribs sweeping up and twisting to embrace a deeply nested faceted sea-green crystal heart cluster, 8 curved stone flying-buttress ribs, brass tie rings, front and back pointed grand arch frames with brass inner archivolts, open columned lantern cupola with crystal lamp and brass dome, and a tilted brass inverted-halo mount ring.",
+      "bytes": 204104,
+      "vertices": 25984,
+      "triangles": 15740,
+      "meshes": 4,
+      "indexed": true,
+      "has_uv": true,
+      "has_normals": true,
+      "materials": [
+        "venetian_limestone",
+        "antique_brass",
+        "basilica_ribbed_dome",
+        "sea_green_crystal"
+      ],
+      "material_bindings": {
+        "venetian_limestone": {
+          "texture_set": "venetian_limestone"
+        },
+        "antique_brass": {
+          "texture_set": "antique_brass_coping"
+        },
+        "basilica_ribbed_dome": {
+          "texture_set": "basilica_ribbed_dome"
+        },
+        "sea_green_crystal": {
+          "texture_set": "sea_green_crystal",
+          "transparent": true,
+          "opacity": 0.82
+        }
+      },
+      "bbox_m": {
+        "min": [
+          -6.354,
+          0,
+          -6.273
+        ],
+        "max": [
+          6.354,
+          18.85,
+          6.273
+        ],
+        "size_w_h_d": [
+          12.708,
+          18.85,
+          12.546
+        ]
+      },
+      "pivot": "bottom-center at plinth underside (y=0)",
+      "instancing_lod": "Single hero instance atop the basilica drum; halo ring at ~y 12.4 local for inverted_halo_vfx crescent.",
+      "meshopt": {
+        "compressed": true,
+        "tool": "gltfpack -cc -kn -km -kv",
+        "extensions_required": [
+          "EXT_meshopt_compression",
+          "KHR_mesh_quantization"
+        ],
+        "decoder": "three/examples/jsm/libs/meshopt_decoder.module.js -> GLTFLoader.setMeshoptDecoder(MeshoptDecoder)"
+      },
+      "up_axis": "+Y",
+      "units": "metres",
+      "verified": "Three.js r0.170 GLTFLoader + MeshoptDecoder parse OK",
+      "v4_1_status": "sculptural rebuild",
+      "raw_uncompressed": "/workspace/meridian_assets_v4_work/raw_models/basilica_crystal_crown.glb"
+    },
+    "tuning_fork_monolith": {
+      "path": "models/tuning_fork_monolith.glb",
+      "description": "v4.1 sculptural pass: ~18 m graceful tuning fork - stepped octagonal coastal sea-base with molded tiers, slender tapered fluted octagonal stem with brass collars, one continuous swept octagonal-beveled body forming a curved U-bend neck and two tall slender tapered prongs with thin antique-brass outer edge strips and brass finial caps, translucent pale-cyan harmonic rings (vertical halo, two horizontal, one tilted) and a small sea-green crystal resonator.",
+      "bytes": 58792,
+      "vertices": 7132,
+      "triangles": 5752,
+      "meshes": 5,
+      "indexed": true,
+      "has_uv": true,
+      "has_normals": true,
+      "materials": [
+        "basalt_tuning_monolith",
+        "antique_brass",
+        "venetian_limestone",
+        "harmonic_cyan_holo",
+        "sea_green_crystal"
+      ],
+      "material_bindings": {
+        "basalt_tuning_monolith": {
+          "texture_set": "basalt_tuning_monolith"
+        },
+        "antique_brass": {
+          "texture_set": "antique_brass_coping"
+        },
+        "venetian_limestone": {
+          "texture_set": "venetian_limestone"
+        },
+        "harmonic_cyan_holo": {
+          "texture_set": null,
+          "baseColor": "#9EF3E8",
+          "emissive": "#7FE8DC",
+          "emissiveIntensity": 1.6,
+          "roughness": 0.1,
+          "metalness": 0.0,
+          "transparent": true,
+          "opacity": 0.32,
+          "depthWrite": false,
+          "side": "DoubleSide"
+        },
+        "sea_green_crystal": {
+          "texture_set": "sea_green_crystal",
+          "transparent": true,
+          "opacity": 0.82
+        }
+      },
+      "bbox_m": {
+        "min": [
+          -2.91,
+          0,
+          -2.91
+        ],
+        "max": [
+          2.91,
+          18.43,
+          2.91
+        ],
+        "size_w_h_d": [
+          5.82,
+          18.43,
+          5.82
+        ]
+      },
+      "pivot": "bottom-center at sea-base underside (y=0)",
+      "instancing_lod": "West breakwater hero; v0.60 places 4 pylons at r 150-170 m, height 40-52 m -> uniform scale ~2.2-2.9 from this 18.4 m asset.",
+      "meshopt": {
+        "compressed": true,
+        "tool": "gltfpack -cc -kn -km -kv",
+        "extensions_required": [
+          "EXT_meshopt_compression",
+          "KHR_mesh_quantization"
+        ],
+        "decoder": "three/examples/jsm/libs/meshopt_decoder.module.js -> GLTFLoader.setMeshoptDecoder(MeshoptDecoder)"
+      },
+      "up_axis": "+Y",
+      "units": "metres",
+      "verified": "Three.js r0.170 GLTFLoader + MeshoptDecoder parse OK",
+      "v4_1_status": "sculptural rebuild",
+      "raw_uncompressed": "/workspace/meridian_assets_v4_work/raw_models/tuning_fork_monolith.glb"
+    },
+    "shattered_astrolabe_ring": {
+      "path": "models/shattered_astrolabe_ring.glb",
+      "bytes": 164160,
+      "vertices": 21632,
+      "triangles": 12092,
+      "meshes": 5,
+      "indexed": true,
+      "has_uv": true,
+      "has_normals": true,
+      "materials": [
+        "weathered_bronze",
+        "aged_bronze_stone",
+        "terrace_retaining_stone",
+        "antique_brass",
+        "harmonic_cyan_holo"
+      ],
+      "material_bindings": {
+        "weathered_bronze": {
+          "texture_set": "antique_brass_coping",
+          "baseColorTint": "#8C7A55",
+          "roughness": 0.48,
+          "metalness": 0.8,
+          "note": "antique brass set tinted/weathered toward aged bronze"
+        },
+        "aged_bronze_stone": {
+          "texture_set": "terrace_retaining_stone",
+          "baseColorTint": "#A89C84",
+          "roughness": 0.7,
+          "note": "weathered ancient stone tinted warm grey-bronze"
+        },
+        "terrace_retaining_stone": {
+          "texture_set": "terrace_retaining_stone"
+        },
+        "antique_brass": {
+          "texture_set": "antique_brass_coping"
+        },
+        "harmonic_cyan_holo": {
+          "texture_set": null,
+          "baseColor": "#9EF3E8",
+          "emissive": "#7FE8DC",
+          "emissiveIntensity": 1.6,
+          "roughness": 0.1,
+          "metalness": 0.0,
+          "transparent": true,
+          "opacity": 0.32,
+          "depthWrite": false,
+          "side": "DoubleSide"
+        }
+      },
+      "bbox_m": {
+        "min": [
+          -8.396,
+          0,
+          -3.452
+        ],
+        "max": [
+          8.396,
+          17.509,
+          3.453
+        ],
+        "size_w_h_d": [
+          16.792,
+          17.509,
+          6.905
+        ]
+      },
+      "meshopt": {
+        "compressed": true,
+        "tool": "gltfpack -cc -kn -km -kv",
+        "extensions_required": [
+          "EXT_meshopt_compression",
+          "KHR_mesh_quantization"
+        ],
+        "decoder": "three/examples/jsm/libs/meshopt_decoder.module.js -> GLTFLoader.setMeshoptDecoder(MeshoptDecoder)"
+      },
+      "up_axis": "+Y",
+      "units": "metres",
+      "verified": "Three.js r0.170 GLTFLoader + MeshoptDecoder parse OK",
+      "description": "NEW v4.1 hero: ~16 m diameter tilted weathered bronze-and-stone armillary ring with molded bezel profile, stone core faces with engraved degree-tick brass inlays and recessed brass inlay band, bronze rim moldings, jagged splintered broken tips at the upper gap, and a faint translucent pale-cyan holographic completion arc (plus thin outer echo arc) bridging the shattered gap.",
+      "pivot": "bottom-center (y=0 at lowest point of tilted ring)",
+      "instancing_lod": "Southern Astrolabe Ziggurat crown (ring top y ~65-72 m world); scalable. Holographic arc uses harmonic_cyan_holo.",
+      "v4_1_status": "sculptural rebuild",
+      "raw_uncompressed": "/workspace/meridian_assets_v4_work/raw_models/shattered_astrolabe_ring.glb"
+    },
+    "sunken_shoals_ring_rib": {
+      "path": "models/sunken_shoals_ring_rib.glb",
+      "bytes": 68120,
+      "vertices": 8034,
+      "triangles": 2964,
+      "meshes": 4,
+      "indexed": true,
+      "has_uv": true,
+      "has_normals": true,
+      "materials": [
+        "weathered_bronze",
+        "aged_bronze_stone",
+        "terrace_retaining_stone",
+        "sea_green_crystal"
+      ],
+      "material_bindings": {
+        "weathered_bronze": {
+          "texture_set": "antique_brass_coping",
+          "baseColorTint": "#8C7A55",
+          "roughness": 0.48,
+          "metalness": 0.8,
+          "note": "antique brass set tinted/weathered toward aged bronze"
+        },
+        "aged_bronze_stone": {
+          "texture_set": "terrace_retaining_stone",
+          "baseColorTint": "#A89C84",
+          "roughness": 0.7,
+          "note": "weathered ancient stone tinted warm grey-bronze"
+        },
+        "terrace_retaining_stone": {
+          "texture_set": "terrace_retaining_stone"
+        },
+        "sea_green_crystal": {
+          "texture_set": "sea_green_crystal",
+          "transparent": true,
+          "opacity": 0.82
+        }
+      },
+      "bbox_m": {
+        "min": [
+          -6.252,
+          -0.37,
+          -1.741
+        ],
+        "max": [
+          6.823,
+          5.759,
+          2.224
+        ],
+        "size_w_h_d": [
+          13.075,
+          6.129,
+          3.965
+        ]
+      },
+      "meshopt": {
+        "compressed": true,
+        "tool": "gltfpack -cc -kn -km -kv",
+        "extensions_required": [
+          "EXT_meshopt_compression",
+          "KHR_mesh_quantization"
+        ],
+        "decoder": "three/examples/jsm/libs/meshopt_decoder.module.js -> GLTFLoader.setMeshoptDecoder(MeshoptDecoder)"
+      },
+      "up_axis": "+Y",
+      "units": "metres",
+      "verified": "Three.js r0.170 GLTFLoader + MeshoptDecoder parse OK",
+      "description": "NEW v4.1 hero: ~12 m curved ancient stone-and-brass arch rib, half-submerged (waterline pivot y=0), weathered chamfered bronze rib moldings on stone body, fractured jagged stone cross-section and shards at the broken crest, asymmetric faceted sea-green crystal clusters encrusting the faces and outer rim.",
+      "pivot": "waterline pivot y=0 (submerged portion down to y=-0.37 m)",
+      "instancing_lod": "Eastern Sunken Shoals: instance 2-3 ribs at r 85-135 m with varied rotation/scale, partly submerged.",
+      "v4_1_status": "sculptural rebuild",
+      "raw_uncompressed": "/workspace/meridian_assets_v4_work/raw_models/sunken_shoals_ring_rib.glb"
+    },
+    "sky_tram_car": {
+      "path": "models/sky_tram_car.glb",
+      "bytes": 57376,
+      "vertices": 6893,
+      "triangles": 6380,
+      "meshes": 5,
+      "indexed": true,
+      "has_uv": true,
+      "has_normals": true,
+      "materials": [
+        "tram_pearl_shell",
+        "tram_glass_tinted",
+        "tram_brass_trim",
+        "cyan_understrip",
+        "aged_iron_dark"
+      ],
+      "material_bindings": {
+        "tram_pearl_shell": {
+          "texture_set": "venetian_limestone",
+          "baseColorTint": "#E4DCCA",
+          "roughness": 0.32,
+          "metalness": 0.15
+        },
+        "tram_glass_tinted": {
+          "texture_set": null,
+          "baseColor": "#2E4A55",
+          "roughness": 0.05,
+          "metalness": 0.2,
+          "transparent": true,
+          "opacity": 0.62
+        },
+        "tram_brass_trim": {
+          "texture_set": "antique_brass_coping",
+          "roughness": 0.3,
+          "metalness": 0.92
+        },
+        "cyan_understrip": {
+          "texture_set": null,
+          "baseColor": "#9EF3E8",
+          "emissive": "#5FD3C6",
+          "emissiveIntensity": 2.0,
+          "roughness": 0.2
+        },
+        "aged_iron_dark": {
+          "texture_set": null,
+          "baseColor": "#2B2F36",
+          "roughness": 0.55,
+          "metalness": 0.7
+        }
+      },
+      "bbox_m": {
+        "min": [
+          -1.336,
+          0,
+          -4.5
+        ],
+        "max": [
+          1.335,
+          3.595,
+          4.5
+        ],
+        "size_w_h_d": [
+          2.671,
+          3.595,
+          9
+        ]
+      },
+      "meshopt": {
+        "compressed": true,
+        "tool": "gltfpack -cc -kn -km -kv",
+        "extensions_required": [
+          "EXT_meshopt_compression",
+          "KHR_mesh_quantization"
+        ],
+        "decoder": "three/examples/jsm/libs/meshopt_decoder.module.js -> GLTFLoader.setMeshoptDecoder(MeshoptDecoder)"
+      },
+      "up_axis": "+Y",
+      "units": "metres",
+      "verified": "Three.js r0.170 GLTFLoader + MeshoptDecoder parse OK",
+      "description": "NEW v4.1 hero: ~9 m x 2.6 m sleek aerodynamic pearl-limestone monorail tram car with curved bullet-nose ends, panoramic wraparound tinted glass windows including nose glazing, antique-gold beltlines, gold roof fin, roof suspension bogie clamp with wheels, underside bogie, gold door reveals, pale-cyan under-strip accents and nose lamps.",
+      "pivot": "bottom-center under bogie (y=0); long axis along Z",
+      "instancing_lod": "Caldera viaduct sky tram; animate along viaduct spline.",
+      "v4_1_status": "sculptural rebuild",
+      "raw_uncompressed": "/workspace/meridian_assets_v4_work/raw_models/sky_tram_car.glb"
+    },
+    "storefront_trim_bracket_kit": {
+      "path": "models/storefront_trim_bracket_kit.glb",
+      "bytes": 85788,
+      "vertices": 10719,
+      "triangles": 6558,
+      "meshes": 5,
+      "indexed": true,
+      "has_uv": true,
+      "has_normals": true,
+      "materials": [
+        "venetian_limestone",
+        "antique_brass",
+        "gauge_glass",
+        "wrought_iron",
+        "amber_lamp_glass"
+      ],
+      "material_bindings": {
+        "venetian_limestone": {
+          "texture_set": "venetian_limestone"
+        },
+        "antique_brass": {
+          "texture_set": "antique_brass_coping"
+        },
+        "gauge_glass": {
+          "texture_set": null,
+          "baseColor": "#BFEDE8",
+          "roughness": 0.05,
+          "metalness": 0.0,
+          "transparent": true,
+          "opacity": 0.35
+        },
+        "wrought_iron": {
+          "texture_set": null,
+          "baseColor": "#23262B",
+          "roughness": 0.5,
+          "metalness": 0.75
+        },
+        "amber_lamp_glass": {
+          "texture_set": null,
+          "baseColor": "#FFD28A",
+          "emissive": "#F2A84B",
+          "emissiveIntensity": 2.2,
+          "roughness": 0.25
+        }
+      },
+      "bbox_m": {
+        "min": [
+          -2.067,
+          0,
+          -0.797
+        ],
+        "max": [
+          2.067,
+          3.263,
+          0.797
+        ],
+        "size_w_h_d": [
+          4.134,
+          3.263,
+          1.594
+        ]
+      },
+      "meshopt": {
+        "compressed": true,
+        "tool": "gltfpack -cc -kn -km -kv",
+        "extensions_required": [
+          "EXT_meshopt_compression",
+          "KHR_mesh_quantization"
+        ],
+        "decoder": "three/examples/jsm/libs/meshopt_decoder.module.js -> GLTFLoader.setMeshoptDecoder(MeshoptDecoder)"
+      },
+      "up_axis": "+Y",
+      "units": "metres",
+      "verified": "Three.js r0.170 GLTFLoader + MeshoptDecoder parse OK",
+      "description": "NEW v4.1 modular storefront facade kit: sculpted Venetian ogival (pointed) arched window surround with beveled stone jambs, turned colonnettes, segmented arch voussoirs with keystone, brass hood molding, recessed glass with mullion, carved projecting sill with corbels; plus an ornate wall-mounted wrought-iron/antique-brass curved scrollwork bracket carrying a hexagonal amber lantern and a short string-light festoon with bulbs. Flush-mounted, no balcony clutter.",
+      "pivot": "bottom-center, y=0 at lowest point (sill corbels); wall plane at local z ~ 0 (kit spans z -0.8..0.8 because window faces +Z and bracket is offset) - mount flush on facade",
+      "instancing_lod": "Place window surround on upper facades and bracket at string-light anchor points.",
+      "v4_1_status": "sculptural rebuild",
+      "raw_uncompressed": "/workspace/meridian_assets_v4_work/raw_models/storefront_trim_bracket_kit.glb"
+    }
+  },
+  "threejs_usage": {
+    "loader": "const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);",
+    "texture_binding": "GLBs carry named PBR material slots only (no embedded images) to avoid duplicating textures. After load: scene.traverse(o => { if (o.isMesh) bindKitMaterial(o.material) }) using material_slots[material.name].texture_set.",
+    "color_space": "albedo/emissive textures: texture.colorSpace = THREE.SRGBColorSpace; normal/roughness/metalness: THREE.NoColorSpace.",
+    "normal_map": "OpenGL convention (+Y), matches Three.js default."
+  },
+  "counts": {
+    "texture_sets": 10,
+    "texture_files": 33,
+    "models": 11,
+    "total_model_triangles": 71086
+  },
+  "transfer_budget": {
+    "textures_bytes": 786536,
+    "models_bytes": 915816,
+    "manifest_bytes": 53709,
+    "runtime_total_bytes": 1756061,
+    "runtime_total_mb": 1.756,
+    "runtime_total_mib": 1.675,
+    "budget_bytes": 8000000,
+    "within_budget": true,
+    "note": "Runtime kit = textures/ + models/ + manifest.json. Preview sheet is not part of the runtime transfer."
+  },
+  "kit_pass": "v4.1 sculptural GLB pass (textures unchanged from v4)"
+}
