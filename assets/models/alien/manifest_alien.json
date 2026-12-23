@@ -1,0 +1,1016 @@
+{
+  "kit": "Meridian Alien Crystal-Punk Asset Expansion Pack (Canal Ring / twilight mirror sea)",
+  "version": "1.0",
+  "recommendedScale": 1.0,
+  "units": "meters",
+  "playerHeightM": 1.65,
+  "coordinateSystem": "Y-up, right-handed, glTF standard; ground pieces pivot bottom-center at y=0",
+  "uvWorldScale": "1 UV unit = 2.0 meters (RepeatWrapping), matching v1.1 arch kit",
+  "materialSlots": {
+    "alien_obsidian": "dark alien obsidian-alloy body (metalness 0.45) - swap alien-circuit-obsidian or alien-prism-basalt",
+    "brushed_brass": "brass trim/rings/rails (metalness 0.85)",
+    "crystal_cyan": "glowing cyan crystal (emissive)",
+    "crystal_violet": "glowing violet crystal (emissive)",
+    "crystal_magenta": "glowing magenta crystal (emissive)",
+    "biolum_teal": "bioluminescent teal canopy crystal (emissive)",
+    "pearl_ceramic": "pearl-white ceramic dome panels",
+    "skate_surface": "rideable deck surface - swap any paving set (alien-nebula-terrazzo / alien-aether-marble)"
+  },
+  "totals": {
+    "models": 14,
+    "architectureLandmarkFloraPropModels": 10,
+    "skateModels": 4,
+    "totalTris": 19717,
+    "archPropTris": 14763,
+    "skateTris": 4954,
+    "totalGlbBytes": 1940688,
+    "pbrMaterialSets": 6,
+    "pbrMapBytes": 3045419
+  },
+  "models": {
+    "alien-floating-obelisk-ring.glb": {
+      "path": "/assets/models/alien/alien-floating-obelisk-ring.glb",
+      "category": "alien-architecture-landmark",
+      "recommendedScale": 1.0,
+      "tris": 2152,
+      "bytes": 210032,
+      "materials": [
+        "alien_obsidian",
+        "brushed_brass",
+        "crystal_cyan"
+      ],
+      "bbox": {
+        "min": [
+          -3.927,
+          0,
+          -4.012
+        ],
+        "max": [
+          4.296,
+          10.65,
+          3.404
+        ],
+        "size": [
+          8.223,
+          10.65,
+          7.417
+        ]
+      },
+      "dimensionsWHD_m": [
+        8.22,
+        10.65,
+        7.42
+      ],
+      "pivot": "bottom-center (y=0 at pedestal base; monolith halves hover with gap centered at y=6.1, overall ~10.7 m tall)",
+      "uvNotes": "World-scale UVs (1 UV unit = 2.0 m), same convention as the v1.1 arch kit; any alien or crystal PBR set can be swapped by material name.",
+      "usage": "Canal Ring / plaza hero landmark; levitating split crystal monolith inside canted brass-obsidian astrolabe rings with orbiting shard satellites."
+    },
+    "alien-crystal-arch-rib.glb": {
+      "path": "/assets/models/alien/alien-crystal-arch-rib.glb",
+      "category": "alien-architecture-landmark",
+      "recommendedScale": 1.0,
+      "tris": 1756,
+      "bytes": 172036,
+      "materials": [
+        "alien_obsidian",
+        "crystal_cyan",
+        "brushed_brass"
+      ],
+      "bbox": {
+        "min": [
+          -5.24,
+          0,
+          -1.074
+        ],
+        "max": [
+          5.24,
+          7.88,
+          1.074
+        ],
+        "size": [
+          10.48,
+          7.88,
+          2.148
+        ]
+      },
+      "dimensionsWHD_m": [
+        10.48,
+        7.88,
+        2.15
+      ],
+      "pivot": "bottom-center (y=0; arch spans X from -4 to +4 at the feet, apex ~7.1 m incl. crown; passage along Z)",
+      "uvNotes": "World-scale UVs (1 UV unit = 2.0 m), same convention as the v1.1 arch kit; any alien or crystal PBR set can be swapped by material name.",
+      "usage": "Sweeping alien rib archway / strip or canal gateway; glowing crystal spine conduit, faceted crystal fins. Passage along Z."
+    },
+    "alien-biolum-canopy-tree.glb": {
+      "path": "/assets/models/alien/alien-biolum-canopy-tree.glb",
+      "category": "alien-architecture-landmark",
+      "recommendedScale": 1.0,
+      "tris": 1897,
+      "bytes": 185640,
+      "materials": [
+        "alien_obsidian",
+        "crystal_violet",
+        "biolum_teal"
+      ],
+      "bbox": {
+        "min": [
+          -3.171,
+          0,
+          -2.9
+        ],
+        "max": [
+          3.068,
+          6.984,
+          2.94
+        ],
+        "size": [
+          6.24,
+          6.984,
+          5.84
+        ]
+      },
+      "dimensionsWHD_m": [
+        6.24,
+        6.98,
+        5.84
+      ],
+      "pivot": "bottom-center (y=0 at trunk base)",
+      "uvNotes": "World-scale UVs (1 UV unit = 2.0 m), same convention as the v1.1 arch kit; any alien or crystal PBR set can be swapped by material name.",
+      "usage": "Alien crystal-flora tree; twisted obsidian trunk, tiered glowing crystal petal canopies. Scatter along promenades.",
+      "groundLiftAppliedM": 0.034
+    },
+    "alien-levitating-spire-cluster.glb": {
+      "path": "/assets/models/alien/alien-levitating-spire-cluster.glb",
+      "category": "alien-architecture-landmark",
+      "recommendedScale": 1.0,
+      "tris": 1752,
+      "bytes": 171668,
+      "materials": [
+        "brushed_brass",
+        "crystal_violet",
+        "alien_obsidian"
+      ],
+      "bbox": {
+        "min": [
+          -2.822,
+          0,
+          -2.1
+        ],
+        "max": [
+          2.886,
+          8.261,
+          2.1
+        ],
+        "size": [
+          5.708,
+          8.261,
+          4.2
+        ]
+      },
+      "dimensionsWHD_m": [
+        5.71,
+        8.26,
+        4.2
+      ],
+      "pivot": "bottom-center (y=0 at pedestal base; shards hover, lowest shard tip ~2.9 m)",
+      "uvNotes": "World-scale UVs (1 UV unit = 2.0 m), same convention as the v1.1 arch kit; any alien or crystal PBR set can be swapped by material name.",
+      "usage": "Asymmetric floating violet prism shard cluster over stepped dark pedestal with brass energy core. Plaza focal point."
+    },
+    "alien-dome-pavilion.glb": {
+      "path": "/assets/models/alien/alien-dome-pavilion.glb",
+      "category": "alien-architecture-landmark",
+      "recommendedScale": 1.0,
+      "tris": 3824,
+      "bytes": 370484,
+      "materials": [
+        "brushed_brass",
+        "pearl_ceramic",
+        "crystal_cyan"
+      ],
+      "bbox": {
+        "min": [
+          -5.03,
+          0,
+          -5.03
+        ],
+        "max": [
+          5.03,
+          8.063,
+          5.03
+        ],
+        "size": [
+          10.06,
+          8.063,
+          10.06
+        ]
+      },
+      "dimensionsWHD_m": [
+        10.06,
+        8.06,
+        10.06
+      ],
+      "pivot": "bottom-center (y=0 at plinth base; interior floor at y=0.48)",
+      "uvNotes": "World-scale UVs (1 UV unit = 2.0 m), same convention as the v1.1 arch kit; any alien or crystal PBR set can be swapped by material name.",
+      "usage": "Scalloped geodesic alien observatory dome pavilion with curved brass petal ribs and luminous crystal crown; open sides, walkable interior floor at y=0.48."
+    },
+    "alien-energy-pylon-lantern.glb": {
+      "path": "/assets/models/alien/alien-energy-pylon-lantern.glb",
+      "category": "alien-architecture-landmark",
+      "recommendedScale": 1.0,
+      "tris": 1266,
+      "bytes": 124856,
+      "materials": [
+        "alien_obsidian",
+        "brushed_brass",
+        "crystal_cyan"
+      ],
+      "bbox": {
+        "min": [
+          -1,
+          0,
+          -0.758
+        ],
+        "max": [
+          1,
+          5.485,
+          0.758
+        ],
+        "size": [
+          2,
+          5.485,
+          1.516
+        ]
+      },
+      "dimensionsWHD_m": [
+        2,
+        5.49,
+        1.52
+      ],
+      "pivot": "bottom-center (y=0 at base)",
+      "uvNotes": "World-scale UVs (1 UV unit = 2.0 m), same convention as the v1.1 arch kit; any alien or crystal PBR set can be swapped by material name.",
+      "usage": "Slender alien street lantern; tuning-fork pylon holding a suspended faceted crystal orb in brass cradle. Instancing-friendly street lighting."
+    },
+    "alien-floating-platform-hex.glb": {
+      "path": "/assets/models/alien/alien-floating-platform-hex.glb",
+      "category": "alien-architecture-landmark",
+      "recommendedScale": 1.0,
+      "tris": 426,
+      "bytes": 44140,
+      "materials": [
+        "skate_surface",
+        "alien_obsidian",
+        "crystal_cyan"
+      ],
+      "bbox": {
+        "min": [
+          -3.577,
+          -4.45,
+          -4.13
+        ],
+        "max": [
+          3.577,
+          0.26,
+          4.13
+        ],
+        "size": [
+          7.153,
+          4.71,
+          8.26
+        ]
+      },
+      "dimensionsWHD_m": [
+        7.15,
+        4.71,
+        8.26
+      ],
+      "pivot": "deck-center: flat skateable top deck at y=0 (underside stalactites extend to y\u2248-4.4; place the model at the desired deck height)",
+      "uvNotes": "World-scale UVs (1 UV unit = 2.0 m), same convention as the v1.1 arch kit; any alien or crystal PBR set can be swapped by material name.",
+      "usage": "Beveled hexagonal floating sky-terrace, flat skateable deck at y=0 with crystal stalactite underside. Place at the desired deck height."
+    },
+    "alien-crystal-geode-cluster.glb": {
+      "path": "/assets/models/alien/alien-crystal-geode-cluster.glb",
+      "category": "alien-flora-prop",
+      "recommendedScale": 1.0,
+      "tris": 400,
+      "bytes": 41940,
+      "materials": [
+        "alien_obsidian",
+        "crystal_violet",
+        "crystal_cyan"
+      ],
+      "bbox": {
+        "min": [
+          -1.527,
+          0,
+          -1.412
+        ],
+        "max": [
+          1.512,
+          2.697,
+          1.372
+        ],
+        "size": [
+          3.039,
+          2.697,
+          2.784
+        ]
+      },
+      "dimensionsWHD_m": [
+        3.04,
+        2.7,
+        2.78
+      ],
+      "pivot": "bottom-center (y=0 at rock base)",
+      "uvNotes": "World-scale UVs (1 UV unit = 2.0 m), same convention as the v1.1 arch kit; any alien or crystal PBR set can be swapped by material name.",
+      "usage": "Multi-shard faceted crystal mineral cluster with glowing core; scatter on ground or along waterlines."
+    },
+    "alien-lotus-beacon.glb": {
+      "path": "/assets/models/alien/alien-lotus-beacon.glb",
+      "category": "alien-flora-prop",
+      "recommendedScale": 1.0,
+      "tris": 592,
+      "bytes": 60348,
+      "materials": [
+        "alien_obsidian",
+        "crystal_magenta",
+        "crystal_cyan"
+      ],
+      "bbox": {
+        "min": [
+          -1.032,
+          -0.42,
+          -1.032
+        ],
+        "max": [
+          1.032,
+          0.82,
+          1.032
+        ],
+        "size": [
+          2.064,
+          1.24,
+          2.064
+        ]
+      },
+      "dimensionsWHD_m": [
+        2.06,
+        1.24,
+        2.06
+      ],
+      "pivot": "center at waterline: hull bottom y\u2248-0.42, petal base y\u22480.02 (float on mirror-sea surface y=0)",
+      "uvNotes": "World-scale UVs (1 UV unit = 2.0 m), same convention as the v1.1 arch kit; any alien or crystal PBR set can be swapped by material name.",
+      "usage": "Geometric crystal lotus float with glowing core; scatter on mirror-sea canals and pools at waterline y=0."
+    },
+    "alien-holo-totem-sign.glb": {
+      "path": "/assets/models/alien/alien-holo-totem-sign.glb",
+      "category": "alien-flora-prop",
+      "recommendedScale": 1.0,
+      "tris": 698,
+      "bytes": 70368,
+      "materials": [
+        "alien_obsidian",
+        "brushed_brass",
+        "crystal_cyan"
+      ],
+      "bbox": {
+        "min": [
+          -0.831,
+          0,
+          -0.753
+        ],
+        "max": [
+          0.831,
+          4.18,
+          0.753
+        ],
+        "size": [
+          1.662,
+          4.18,
+          1.506
+        ]
+      },
+      "dimensionsWHD_m": [
+        1.66,
+        4.18,
+        1.51
+      ],
+      "pivot": "bottom-center (y=0 at base; monolith hovers from y\u22480.63)",
+      "uvNotes": "World-scale UVs (1 UV unit = 2.0 m), same convention as the v1.1 arch kit; any alien or crystal PBR set can be swapped by material name.",
+      "usage": "Floating alien sigil wayfinding monolith with canted crystal chevrons and brass halo."
+    }
+  },
+  "skateModels": {
+    "alien-skate-crystal-ribbon-12m.glb": {
+      "path": "/assets/models/alien/alien-skate-crystal-ribbon-12m.glb",
+      "category": "alien-skate",
+      "recommendedScale": 1.0,
+      "tris": 1290,
+      "bytes": 127364,
+      "materials": [
+        "crystal_cyan",
+        "brushed_brass",
+        "alien_obsidian"
+      ],
+      "bbox": {
+        "min": [
+          -6.2,
+          0.12,
+          -1.591
+        ],
+        "max": [
+          6.2,
+          1.7,
+          1.591
+        ],
+        "size": [
+          12.4,
+          1.58,
+          3.182
+        ]
+      },
+      "dimensionsWHD_m": [
+        12.4,
+        1.58,
+        3.18
+      ],
+      "pivot": "bottom-center of footprint: lowest support-fin tips at y\u22480.12, rail top ranges y\u22481.0..1.7; rail runs along X from -6 to +6",
+      "uvNotes": "World-scale UVs (1 UV unit = 2.0 m), same convention as the v1.1 arch kit; any alien or crystal PBR set can be swapped by material name.",
+      "usage": "Sweeping S-curved floating grindable crystal wave-rail, 12 m long, with tapered crystal support fins.",
+      "physicsMetadata": {
+        "type": "grind-rail",
+        "span": 12,
+        "railWidth": 0.42,
+        "railPolyline": [
+          [
+            -6,
+            1,
+            0
+          ],
+          [
+            -5.25,
+            1.027,
+            -0.517
+          ],
+          [
+            -4.5,
+            1.103,
+            -0.955
+          ],
+          [
+            -3.75,
+            1.216,
+            -1.247
+          ],
+          [
+            -3,
+            1.35,
+            -1.35
+          ],
+          [
+            -2.25,
+            1.484,
+            -1.247
+          ],
+          [
+            -1.5,
+            1.597,
+            -0.955
+          ],
+          [
+            -0.75,
+            1.673,
+            -0.517
+          ],
+          [
+            0,
+            1.7,
+            0
+          ],
+          [
+            0.75,
+            1.673,
+            0.517
+          ],
+          [
+            1.5,
+            1.597,
+            0.955
+          ],
+          [
+            2.25,
+            1.484,
+            1.247
+          ],
+          [
+            3,
+            1.35,
+            1.35
+          ],
+          [
+            3.75,
+            1.216,
+            1.247
+          ],
+          [
+            4.5,
+            1.103,
+            0.955
+          ],
+          [
+            5.25,
+            1.027,
+            0.517
+          ],
+          [
+            6,
+            1,
+            0
+          ]
+        ],
+        "railPolylineNote": "Top centerline of the grindable ribbon surface (x, y, z). Plan S-curve z=1.35*sin(2*pi*x/12); vertical wave y=1.35+0.35*cos(2*pi*x/12).",
+        "grindDirection": "along X",
+        "floating": true
+      }
+    },
+    "alien-skate-prism-launch.glb": {
+      "path": "/assets/models/alien/alien-skate-prism-launch.glb",
+      "category": "alien-skate",
+      "recommendedScale": 1.0,
+      "tris": 592,
+      "bytes": 59888,
+      "materials": [
+        "skate_surface",
+        "alien_obsidian",
+        "crystal_cyan"
+      ],
+      "bbox": {
+        "min": [
+          -2.052,
+          0,
+          -2.079
+        ],
+        "max": [
+          2.052,
+          1.904,
+          2.003
+        ],
+        "size": [
+          4.105,
+          1.904,
+          4.082
+        ]
+      },
+      "dimensionsWHD_m": [
+        4.11,
+        1.9,
+        4.08
+      ],
+      "pivot": "bottom-center (y=0); 4 m wide along X, 4 m deep along Z; low entry edge at z=+2 (y=0), lip at z=-2 (y=1.8). Rider travels toward -Z.",
+      "uvNotes": "World-scale UVs (1 UV unit = 2.0 m), same convention as the v1.1 arch kit; any alien or crystal PBR set can be swapped by material name.",
+      "usage": "Faceted alien crystal-wedge launch ramp, 4 m x 4 m, 1.8 m lip, curved transition deck with glowing edge trim.",
+      "groundLiftAppliedM": 0.014,
+      "physicsMetadata": {
+        "type": "launch-ramp",
+        "gridSize": [
+          4,
+          1.8,
+          4
+        ],
+        "launchHeight": 1.8,
+        "exitAngleDeg": 37.416,
+        "travelDirection": "-Z",
+        "profileZY": [
+          [
+            2,
+            0.014
+          ],
+          [
+            1.8,
+            0.025
+          ],
+          [
+            1.6,
+            0.05
+          ],
+          [
+            1.4,
+            0.086
+          ],
+          [
+            1.2,
+            0.131
+          ],
+          [
+            1,
+            0.185
+          ],
+          [
+            0.8,
+            0.246
+          ],
+          [
+            0.6,
+            0.316
+          ],
+          [
+            0.4,
+            0.393
+          ],
+          [
+            0.2,
+            0.477
+          ],
+          [
+            0,
+            0.568
+          ],
+          [
+            -0.2,
+            0.665
+          ],
+          [
+            -0.4,
+            0.769
+          ],
+          [
+            -0.6,
+            0.879
+          ],
+          [
+            -0.8,
+            0.996
+          ],
+          [
+            -1,
+            1.118
+          ],
+          [
+            -1.2,
+            1.246
+          ],
+          [
+            -1.4,
+            1.379
+          ],
+          [
+            -1.6,
+            1.519
+          ],
+          [
+            -1.8,
+            1.664
+          ],
+          [
+            -2,
+            1.814
+          ]
+        ],
+        "profileNote": "profileZY = [z, y] of the rideable deck, constant across x in [-2, 2]",
+        "lipEdge": [
+          [
+            -2,
+            1.814,
+            -2
+          ],
+          [
+            2,
+            1.814,
+            -2
+          ]
+        ],
+        "entryEdge": [
+          [
+            -2,
+            0.014,
+            2
+          ],
+          [
+            2,
+            0.014,
+            2
+          ]
+        ],
+        "note": "Physics coordinates are in exported model space (model was lifted 0.014 m so nothing sits below y=0)."
+      }
+    },
+    "alien-skate-spiral-rail-8m.glb": {
+      "path": "/assets/models/alien/alien-skate-spiral-rail-8m.glb",
+      "category": "alien-skate",
+      "recommendedScale": 1.0,
+      "tris": 1472,
+      "bytes": 144804,
+      "materials": [
+        "brushed_brass",
+        "crystal_cyan",
+        "alien_obsidian"
+      ],
+      "bbox": {
+        "min": [
+          -3.617,
+          0,
+          -3.375
+        ],
+        "max": [
+          3.41,
+          2.824,
+          3.326
+        ],
+        "size": [
+          7.027,
+          2.824,
+          6.701
+        ]
+      },
+      "dimensionsWHD_m": [
+        7.03,
+        2.82,
+        6.7
+      ],
+      "pivot": "bottom-center (y=0 at pylon bases; rail centerline rises from y=0.55 at t=0 to y=2.75 at t=1)",
+      "uvNotes": "World-scale UVs (1 UV unit = 2.0 m), same convention as the v1.1 arch kit; any alien or crystal PBR set can be swapped by material name.",
+      "usage": "Ascending ~270 degree curved brass/crystal grind rail, 2.2 m vertical rise, on two pylons.",
+      "physicsMetadata": {
+        "type": "grind-rail-ascending",
+        "spanX": 6.691,
+        "spanZ": 6.33,
+        "verticalRise": 2.2,
+        "startHeight": 0.55,
+        "endHeight": 2.75,
+        "railRadius": 0.075,
+        "railPolyline": [
+          [
+            1.524,
+            0.55,
+            -3.167
+          ],
+          [
+            2.245,
+            0.672,
+            -2.672
+          ],
+          [
+            2.813,
+            0.794,
+            -2.007
+          ],
+          [
+            3.189,
+            0.917,
+            -1.217
+          ],
+          [
+            3.349,
+            1.039,
+            -0.358
+          ],
+          [
+            3.28,
+            1.161,
+            0.514
+          ],
+          [
+            2.988,
+            1.283,
+            1.339
+          ],
+          [
+            2.493,
+            1.406,
+            2.059
+          ],
+          [
+            1.828,
+            1.528,
+            2.627
+          ],
+          [
+            1.038,
+            1.65,
+            3.004
+          ],
+          [
+            0.179,
+            1.772,
+            3.163
+          ],
+          [
+            -0.693,
+            1.894,
+            3.095
+          ],
+          [
+            -1.518,
+            2.017,
+            2.803
+          ],
+          [
+            -2.238,
+            2.139,
+            2.307
+          ],
+          [
+            -2.806,
+            2.261,
+            1.642
+          ],
+          [
+            -3.183,
+            2.383,
+            0.853
+          ],
+          [
+            -3.342,
+            2.506,
+            -0.007
+          ],
+          [
+            -3.274,
+            2.628,
+            -0.879
+          ],
+          [
+            -2.982,
+            2.75,
+            -1.703
+          ]
+        ],
+        "railPolylineNote": "Centerline of the brass rail tube; grind contact is ~0.075 m above this line. Ordered from low end (index 0) to high end.",
+        "planShape": "circular arc ~270 degrees, radius 3.35 m",
+        "grindDirection": "either way"
+      }
+    },
+    "alien-skate-ring-portal-6m.glb": {
+      "path": "/assets/models/alien/alien-skate-ring-portal-6m.glb",
+      "category": "alien-skate",
+      "recommendedScale": 1.0,
+      "tris": 1600,
+      "bytes": 157120,
+      "materials": [
+        "alien_obsidian",
+        "brushed_brass",
+        "crystal_cyan"
+      ],
+      "bbox": {
+        "min": [
+          -4.062,
+          0,
+          -0.841
+        ],
+        "max": [
+          4.062,
+          8.124,
+          0.841
+        ],
+        "size": [
+          8.124,
+          8.124,
+          1.683
+        ]
+      },
+      "dimensionsWHD_m": [
+        8.12,
+        8.12,
+        1.68
+      ],
+      "pivot": "bottom-center (y=0 at pedestal base; ring stands in the XY plane, passage axis along Z)",
+      "uvNotes": "World-scale UVs (1 UV unit = 2.0 m), same convention as the v1.1 arch kit; any alien or crystal PBR set can be swapped by material name.",
+      "usage": "Glowing crystalline boost/jump ring gate, 6 m diameter ring on base pedestal.",
+      "groundLiftAppliedM": 0.312,
+      "physicsMetadata": {
+        "type": "boost-jump-ring",
+        "ringCenter": [
+          0,
+          4.062,
+          0
+        ],
+        "ringCenterlineRadius": 3,
+        "ringDiameter": 6,
+        "innerClearRadius": 2.68,
+        "outerRadius": 3.28,
+        "ringPlane": "XY (normal = Z)",
+        "passageAxis": "Z",
+        "triggerSuggestion": "cylinder along Z: distance from ringCenter in XY < 2.68 and |z| < 0.6",
+        "boostSuggestion": "apply forward speed boost along travel direction when passing through",
+        "note": "Physics coordinates are in exported model space (model was lifted 0.312 m so nothing sits below y=0)."
+      }
+    }
+  },
+  "pbrMaterials": [
+    {
+      "name": "alien-prism-basalt",
+      "map": "/assets/textures/alien/alien-prism-basalt.jpg",
+      "normalMap": "/assets/textures/alien/alien-prism-basalt_normal.jpg",
+      "roughnessMap": "/assets/textures/alien/alien-prism-basalt_roughness.jpg",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "seamless": true,
+      "suggestedMetalness": 0.15,
+      "uvRepeat": [
+        1,
+        1
+      ],
+      "uvWorldScale": "1 UV unit = 2.0 m (kit convention); uvRepeat is per texture tile",
+      "normalMapType": "OpenGL (Y+)",
+      "notes": "Dark volcanic hex-columnar basalt with glowing cyan/violet mineral fracture veins. Cliffs, canal walls, platform undersides."
+    },
+    {
+      "name": "alien-iridescent-chitin",
+      "map": "/assets/textures/alien/alien-iridescent-chitin.jpg",
+      "normalMap": "/assets/textures/alien/alien-iridescent-chitin_normal.jpg",
+      "roughnessMap": "/assets/textures/alien/alien-iridescent-chitin_roughness.jpg",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "seamless": true,
+      "suggestedMetalness": 0.45,
+      "uvRepeat": [
+        1,
+        1
+      ],
+      "uvWorldScale": "1 UV unit = 2.0 m (kit convention); uvRepeat is per texture tile",
+      "normalMapType": "OpenGL (Y+)",
+      "notes": "Curved alien exo-shell / mother-of-pearl scales in teal-violet-magenta sheen. Organic alien hulls, domes, sculpted shells."
+    },
+    {
+      "name": "alien-aether-marble",
+      "map": "/assets/textures/alien/alien-aether-marble.jpg",
+      "normalMap": "/assets/textures/alien/alien-aether-marble_normal.jpg",
+      "roughnessMap": "/assets/textures/alien/alien-aether-marble_roughness.jpg",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "seamless": true,
+      "suggestedMetalness": 0.05,
+      "uvRepeat": [
+        1,
+        1
+      ],
+      "uvWorldScale": "1 UV unit = 2.0 m (kit convention); uvRepeat is per texture tile",
+      "normalMapType": "OpenGL (Y+)",
+      "notes": "Pale alabaster-ice alien stone veined with gold and aqua crystal filaments. Bright plaza floors, pavilion floors, promenades."
+    },
+    {
+      "name": "alien-circuit-obsidian",
+      "map": "/assets/textures/alien/alien-circuit-obsidian.jpg",
+      "normalMap": "/assets/textures/alien/alien-circuit-obsidian_normal.jpg",
+      "roughnessMap": "/assets/textures/alien/alien-circuit-obsidian_roughness.jpg",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "seamless": true,
+      "suggestedMetalness": 0.55,
+      "uvRepeat": [
+        1,
+        1
+      ],
+      "uvWorldScale": "1 UV unit = 2.0 m (kit convention); uvRepeat is per texture tile",
+      "normalMapType": "OpenGL (Y+)",
+      "notes": "Black obsidian etched with recessed alien geometric filigree and bioluminescent teal traces. Dark architecture, pedestals, pylons."
+    },
+    {
+      "name": "alien-nebula-terrazzo",
+      "map": "/assets/textures/alien/alien-nebula-terrazzo.jpg",
+      "normalMap": "/assets/textures/alien/alien-nebula-terrazzo_normal.jpg",
+      "roughnessMap": "/assets/textures/alien/alien-nebula-terrazzo_roughness.jpg",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "seamless": true,
+      "suggestedMetalness": 0.2,
+      "uvRepeat": [
+        1,
+        1
+      ],
+      "uvWorldScale": "1 UV unit = 2.0 m (kit convention); uvRepeat is per texture tile",
+      "normalMapType": "OpenGL (Y+)",
+      "notes": "Cosmic dark-indigo plaza paving with opalescent crystal chips and brass inlay rings. Plazas, canal edges."
+    },
+    {
+      "name": "alien-energy-lattice",
+      "map": "/assets/textures/alien/alien-energy-lattice.jpg",
+      "normalMap": "/assets/textures/alien/alien-energy-lattice_normal.jpg",
+      "roughnessMap": "/assets/textures/alien/alien-energy-lattice_roughness.jpg",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "seamless": true,
+      "suggestedMetalness": 0.3,
+      "uvRepeat": [
+        1,
+        1
+      ],
+      "uvWorldScale": "1 UV unit = 2.0 m (kit convention); uvRepeat is per texture tile",
+      "normalMapType": "OpenGL (Y+)",
+      "notes": "Hexagonal crystalline force-field / prism-grid panel. Domes, bridges, force-ramps; can be used with emissive tint."
+    }
+  ],
+  "pbrMaterialsNote": "Each set: albedo <name>.jpg, <name>_normal.jpg (OpenGL), <name>_roughness.jpg. Use roughnessMap with metalness = suggestedMetalness. All seamless 1024x1024."
+}

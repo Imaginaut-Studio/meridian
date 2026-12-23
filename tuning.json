@@ -80,10 +80,10 @@
     }
   },
   "perf": {
-    "_comment": "verify.mjs v2 perf/asset budget (--only=perf, included in --only=all). Measured on a ?perf=1 load via window.__IDK_PERF__ (max of explore + battle scenes). 'warn' = soft budget: reported as a warning, still passes. 'fail' = hard ceiling: gate fails. Baseline = Vite build of v0.46 (~373 draw calls, ~124k triangles, ~832 geometries, ~122 textures).",
+    "_comment": "verify.mjs v2 perf/asset budget (--only=perf, included in --only=all). Measured on a ?perf=1 load via window.__IDK_PERF__ (max of explore + battle scenes). 'warn' = soft budget: reported as a warning, still passes. 'fail' = hard ceiling: gate fails. Baseline = Vite build of v0.46 (~373 draw calls, ~124k triangles, ~832 geometries, ~122 textures). Stage 2: assetTransferMB = decoded bytes of fetched game assets (.glb/.vrm/.js/images/.ktx2/.hdr/.exr/.json/audio) on the ?perf=1 load; warn > 8 MB, fail > 15 MB. Keep mirror-sea reflections on a 0.5x render layer and repeated props as InstancedMesh; prefer KTX2/compressed textures and shared PBR sets so the 14 alien GLBs + 6 PBR sets stay inside this budget.",
     "baseline": { "drawCalls": 373, "triangles": 124000, "geometries": 832, "textures": 122 },
-    "warn": { "drawCalls": 450, "triangles": 160000, "geometries": 1000, "textures": 160 },
-    "fail": { "drawCalls": 600, "triangles": 350000, "geometries": 1500, "textures": 250 },
+    "warn": { "drawCalls": 450, "triangles": 160000, "geometries": 1000, "textures": 160, "assetTransferMB": 8 },
+    "fail": { "drawCalls": 600, "triangles": 350000, "geometries": 1500, "textures": 250, "assetTransferMB": 15 },
     "maxErrors": 0,
     "maxAssetFailures": 0
   }
