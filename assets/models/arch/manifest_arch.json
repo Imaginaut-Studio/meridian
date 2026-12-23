@@ -1,0 +1,1924 @@
+{
+  "kit": "Meridian Strip 1 Crystal-Punk Cyber Neo-Gothic Arch + Tony Hawk Create-A-Park Skate Kit",
+  "version": "1.1",
+  "recommendedScale": 1.0,
+  "units": "meters",
+  "skateGridStandard": {
+    "tileSizeM": 4.0,
+    "standardDeckHeightM": 2.4,
+    "uvWorldScale": "1 UV unit = 2.0 meters (RepeatWrapping)",
+    "swappableMaterialName": "skate_surface",
+    "copingMaterialName": "brushed_brass"
+  },
+  "totals": {
+    "archModels": 11,
+    "skateModels": 9,
+    "totalModels": 20,
+    "archTris": 10182,
+    "skateTris": 2782,
+    "totalTris": 12964,
+    "totalGlbBytes": 1005032,
+    "textures": 10,
+    "totalTextureBytes": 8282214,
+    "pbrMaterialSets": 8,
+    "pbrMapBytes": 5506633
+  },
+  "architecturalModels": {
+    "arch-facade-bay-6m.glb": {
+      "path": "/assets/models/arch/arch-facade-bay-6m.glb",
+      "recommendedScale": 1.0,
+      "tris": 1558,
+      "bytes": 171148,
+      "materials": [
+        "obsidian_stone",
+        "brushed_brass",
+        "warm_glass"
+      ],
+      "bbox": {
+        "min": [
+          -3.1,
+          0.0,
+          -1.2
+        ],
+        "max": [
+          3.1,
+          12.65,
+          1.805
+        ],
+        "size": [
+          6.2,
+          12.65,
+          3.005
+        ]
+      },
+      "pivot": "bottom-center (y=0, front faces +Z)",
+      "uvNotes": "World-scale UVs (1 UV = 2.0m) on obsidian_stone; full [0,1] quad UVs on warm_glass storefront alcove & upper windows. Swap storefront-interiors.jpg onto warm_glass (using storefront UV crop rects) and facade-obsidian-brass.jpg onto obsidian_stone."
+    },
+    "arch-corner-tower-8m.glb": {
+      "path": "/assets/models/arch/arch-corner-tower-8m.glb",
+      "recommendedScale": 1.0,
+      "tris": 1224,
+      "bytes": 105124,
+      "materials": [
+        "obsidian_stone",
+        "crystal_cyan",
+        "brushed_brass"
+      ],
+      "bbox": {
+        "min": [
+          -4.45,
+          0.0,
+          -4.45
+        ],
+        "max": [
+          4.45,
+          18.4,
+          4.45
+        ],
+        "size": [
+          8.9,
+          18.4,
+          8.9
+        ]
+      },
+      "pivot": "bottom-center (y=0)",
+      "uvNotes": "Cylindrical world-scale UVs (1 UV = 2.0m) on obsidian_stone; brushed_brass ribs & balustrade; selective crystal_cyan crown/window accents."
+    },
+    "arch-crystal-spire-tall.glb": {
+      "path": "/assets/models/arch/arch-crystal-spire-tall.glb",
+      "recommendedScale": 1.0,
+      "tris": 748,
+      "bytes": 83716,
+      "materials": [
+        "obsidian_stone",
+        "brushed_brass",
+        "crystal_cyan"
+      ],
+      "bbox": {
+        "min": [
+          -1.85,
+          0.0,
+          -1.85
+        ],
+        "max": [
+          1.85,
+          16.2,
+          1.85
+        ],
+        "size": [
+          3.7,
+          16.2,
+          3.7
+        ]
+      },
+      "pivot": "bottom-center (y=0)",
+      "uvNotes": "Faceted swept aerodynamic crystal blade (crystal_cyan) with obsidian_stone base/ribs and brushed_brass ridge."
+    },
+    "arch-skybridge-14m.glb": {
+      "path": "/assets/models/arch/arch-skybridge-14m.glb",
+      "recommendedScale": 1.0,
+      "tris": 1568,
+      "bytes": 89548,
+      "materials": [
+        "obsidian_stone",
+        "crystal_cyan",
+        "brushed_brass"
+      ],
+      "bbox": {
+        "min": [
+          -7.054,
+          -1.259,
+          -1.625
+        ],
+        "max": [
+          7.054,
+          2.456,
+          1.625
+        ],
+        "size": [
+          14.108,
+          3.715,
+          3.25
+        ]
+      },
+      "pivot": "bottom-center of span endpoints at deck y=0 (spans x=-7 to x=+7, rises +1.35m at center)",
+      "uvNotes": "Smooth parabolic skateable deck (obsidian_stone), glowing crystal_cyan edge strips, and grindable brushed_brass side balustrade rails.",
+      "skateableDeckCurveXY": [
+        [
+          -7.0,
+          0.0
+        ],
+        [
+          -5.25,
+          0.59
+        ],
+        [
+          -3.5,
+          1.01
+        ],
+        [
+          -1.75,
+          1.27
+        ],
+        [
+          0.0,
+          1.35
+        ],
+        [
+          1.75,
+          1.27
+        ],
+        [
+          3.5,
+          1.01
+        ],
+        [
+          5.25,
+          0.59
+        ],
+        [
+          7.0,
+          0.0
+        ]
+      ]
+    },
+    "arch-terrace-pod.glb": {
+      "path": "/assets/models/arch/arch-terrace-pod.glb",
+      "recommendedScale": 1.0,
+      "tris": 928,
+      "bytes": 73388,
+      "materials": [
+        "obsidian_stone",
+        "crystal_cyan",
+        "violet_flora"
+      ],
+      "bbox": {
+        "min": [
+          -3.08,
+          0.0,
+          -3.08
+        ],
+        "max": [
+          3.08,
+          2.64,
+          3.08
+        ],
+        "size": [
+          6.16,
+          2.64,
+          6.16
+        ]
+      },
+      "pivot": "bottom-center (y=0, terrace floor at y=1.19)",
+      "uvNotes": "3 materials: obsidian_stone cantilevered body/rail, crystal_cyan glowing mosaic rim, violet_flora sculpted crystal petals."
+    },
+    "arch-basilica-portal.glb": {
+      "path": "/assets/models/arch/arch-basilica-portal.glb",
+      "recommendedScale": 1.0,
+      "tris": 1740,
+      "bytes": 146704,
+      "materials": [
+        "obsidian_stone",
+        "brushed_brass",
+        "rose_glass"
+      ],
+      "bbox": {
+        "min": [
+          -7.0,
+          0.0,
+          -2.0
+        ],
+        "max": [
+          7.0,
+          16.9,
+          1.88
+        ],
+        "size": [
+          14.0,
+          16.9,
+          3.88
+        ]
+      },
+      "pivot": "bottom-center (y=0, front faces +Z)",
+      "uvNotes": "Circular rose_glass disc at (x=0, y=10.2, z=-0.27, radius=2.23m) has exact [0,1] disc UVs ready for rose-window-stained-glass.png (transparent=true or alphaTest=0.5, emissiveMap=roseTex)."
+    },
+    "arch-street-arch-pylon.glb": {
+      "path": "/assets/models/arch/arch-street-arch-pylon.glb",
+      "recommendedScale": 1.0,
+      "tris": 1224,
+      "bytes": 59016,
+      "materials": [
+        "obsidian_stone",
+        "brushed_brass",
+        "crystal_cyan"
+      ],
+      "bbox": {
+        "min": [
+          -7.97,
+          0.0,
+          -0.62
+        ],
+        "max": [
+          7.97,
+          9.95,
+          0.62
+        ],
+        "size": [
+          15.94,
+          9.95,
+          1.24
+        ]
+      },
+      "pivot": "bottom-center (y=0, clear street span 14m along X, clear height >7.8m)",
+      "uvNotes": "Twin curved obsidian_stone pylons with brushed_brass tension arches and crystal_cyan finials."
+    },
+    "arch-blade-sign-frame.glb": {
+      "path": "/assets/models/arch/arch-blade-sign-frame.glb",
+      "recommendedScale": 1.0,
+      "tris": 152,
+      "bytes": 19316,
+      "materials": [
+        "brushed_brass",
+        "obsidian_stone",
+        "sign_panel"
+      ],
+      "bbox": {
+        "min": [
+          -0.14,
+          -1.72,
+          0.0
+        ],
+        "max": [
+          0.14,
+          1.76,
+          1.429
+        ],
+        "size": [
+          0.28,
+          3.48,
+          1.429
+        ]
+      },
+      "pivot": "back-center at wall mount z=0 (projects +1.43m along +Z, height y=-1.72..+1.76)",
+      "uvNotes": "Double-sided 'sign_panel' quads (+X/-X) have [0,1] UVs. Use sign-prism-shibuya.png directly (vertical 1:2), or signage-blade-atlas.png cropped to signPanels.prism_shibuya.",
+      "textures": [
+        "sign-prism-shibuya.png"
+      ]
+    },
+    "arch-sign-marquee-wide.glb": {
+      "path": "/assets/models/arch/arch-sign-marquee-wide.glb",
+      "recommendedScale": 1.0,
+      "tris": 430,
+      "bytes": 48512,
+      "materials": [
+        "obsidian_stone",
+        "brushed_brass",
+        "sign_panel"
+      ],
+      "bbox": {
+        "min": [
+          -1.8,
+          -0.8,
+          0.0
+        ],
+        "max": [
+          1.8,
+          1.007,
+          0.625
+        ],
+        "size": [
+          3.6,
+          1.807,
+          0.625
+        ]
+      },
+      "pivot": "back-center at wall mount z=0 (projects +0.63m along +Z; body y=-0.8..+0.8, canopy lip to y=+1.01)",
+      "uvNotes": "Front 'sign_panel' quad faces +Z with [0,1] UVs for sign-vespera-marquee.png or sign-rusted-halo-neon.png (both 2:1).",
+      "textures": [
+        "sign-vespera-marquee.png",
+        "sign-rusted-halo-neon.png"
+      ]
+    },
+    "arch-sign-round-medallion.glb": {
+      "path": "/assets/models/arch/arch-sign-round-medallion.glb",
+      "recommendedScale": 1.0,
+      "tris": 452,
+      "bytes": 24736,
+      "materials": [
+        "brushed_brass",
+        "sign_panel_cutout"
+      ],
+      "bbox": {
+        "min": [
+          -0.765,
+          -1.815,
+          0.0
+        ],
+        "max": [
+          0.765,
+          0.17,
+          0.62
+        ],
+        "size": [
+          1.53,
+          1.985,
+          0.62
+        ]
+      },
+      "pivot": "back-center at wall mount z=0 (bracket at y\u22480, 1.5 m disc hangs centered at y\u2248-1.05, z\u22480.56)",
+      "uvNotes": "'sign_panel_cutout' disc has circular [0,1] UVs for sign-solis-medallion.png; material is alphaMode MASK + doubleSided.",
+      "textures": [
+        "sign-solis-medallion.png"
+      ]
+    },
+    "arch-sign-diamond-crest.glb": {
+      "path": "/assets/models/arch/arch-sign-diamond-crest.glb",
+      "recommendedScale": 1.0,
+      "tris": 158,
+      "bytes": 16196,
+      "materials": [
+        "brushed_brass",
+        "crystal_cyan",
+        "sign_panel_cutout"
+      ],
+      "bbox": {
+        "min": [
+          -0.805,
+          -1.905,
+          0.0
+        ],
+        "max": [
+          0.805,
+          0.15,
+          0.58
+        ],
+        "size": [
+          1.61,
+          2.055,
+          0.58
+        ]
+      },
+      "pivot": "back-center at wall mount z=0 (bracket at y\u22480, 1.6 m diamond hangs centered at y\u2248-1.10, z\u22480.52)",
+      "uvNotes": "'sign_panel_cutout' diamond quad has [0,1] UVs for sign-aether-diamond.png; material is alphaMode MASK + doubleSided. Beveled brushed-brass diamond frame + cyan crystal finial.",
+      "textures": [
+        "sign-aether-diamond.png"
+      ]
+    }
+  },
+  "skateParkModels": {
+    "skate-qp-straight-4m.glb": {
+      "path": "/assets/models/arch/skate-qp-straight-4m.glb",
+      "recommendedScale": 1.0,
+      "pivot": "bottom-center (y=0)",
+      "uvNotes": "World-scale UVs (1 UV = 2.0m) on 'skate_surface' so any city texture (facade-obsidian-brass.jpg, street-wet-slate.jpg, concrete, brick) swaps cleanly with RepeatWrapping.",
+      "tris": 84,
+      "bytes": 8692,
+      "materials": [
+        "skate_surface",
+        "brushed_brass"
+      ],
+      "bbox": {
+        "min": [
+          -2.0,
+          0.0,
+          -2.0
+        ],
+        "max": [
+          2.0,
+          2.465,
+          2.0
+        ],
+        "size": [
+          4.0,
+          2.465,
+          4.0
+        ]
+      },
+      "physicsMetadata": {
+        "gridSize": [
+          4.0,
+          2.4,
+          4.0
+        ],
+        "deckHeight": 2.4,
+        "transitionRadius": 2.4,
+        "profileZY": [
+          [
+            2.0,
+            0.0
+          ],
+          [
+            1.625,
+            0.03
+          ],
+          [
+            1.258,
+            0.117
+          ],
+          [
+            0.91,
+            0.262
+          ],
+          [
+            0.589,
+            0.458
+          ],
+          [
+            0.303,
+            0.703
+          ],
+          [
+            0.058,
+            0.989
+          ],
+          [
+            -0.138,
+            1.31
+          ],
+          [
+            -0.283,
+            1.658
+          ],
+          [
+            -0.37,
+            2.025
+          ],
+          [
+            -0.4,
+            2.4
+          ],
+          [
+            -2.0,
+            2.4
+          ]
+        ],
+        "copingRail": [
+          [
+            -2.0,
+            2.4,
+            -0.38
+          ],
+          [
+            2.0,
+            2.4,
+            -0.38
+          ]
+        ],
+        "snapsFlushTo": [
+          "skate-qp-straight-4m.glb",
+          "skate-qp-corner-in-4m.glb",
+          "skate-qp-corner-out-4m.glb",
+          "skate-rollin-4m.glb"
+        ]
+      }
+    },
+    "skate-qp-corner-in-4m.glb": {
+      "path": "/assets/models/arch/skate-qp-corner-in-4m.glb",
+      "recommendedScale": 1.0,
+      "pivot": "bottom-center (y=0)",
+      "uvNotes": "World-scale UVs (1 UV = 2.0m) on 'skate_surface' so any city texture (facade-obsidian-brass.jpg, street-wet-slate.jpg, concrete, brick) swaps cleanly with RepeatWrapping.",
+      "tris": 428,
+      "bytes": 20672,
+      "materials": [
+        "skate_surface",
+        "brushed_brass"
+      ],
+      "bbox": {
+        "min": [
+          -2.0,
+          0.0,
+          -2.0
+        ],
+        "max": [
+          2.005,
+          2.465,
+          2.005
+        ],
+        "size": [
+          4.005,
+          2.465,
+          4.005
+        ]
+      },
+      "physicsMetadata": {
+        "gridSize": [
+          4.0,
+          2.4,
+          4.0
+        ],
+        "deckHeight": 2.4,
+        "transitionRadius": 2.4,
+        "revolveCenterXZ": [
+          2.0,
+          2.0
+        ],
+        "copingArc": [
+          [
+            -0.38,
+            2.4,
+            2.0
+          ],
+          [
+            -0.351,
+            2.4,
+            1.628
+          ],
+          [
+            -0.264,
+            2.4,
+            1.265
+          ],
+          [
+            -0.121,
+            2.4,
+            0.92
+          ],
+          [
+            0.075,
+            2.4,
+            0.601
+          ],
+          [
+            0.317,
+            2.4,
+            0.317
+          ],
+          [
+            0.601,
+            2.4,
+            0.075
+          ],
+          [
+            0.92,
+            2.4,
+            -0.121
+          ],
+          [
+            1.265,
+            2.4,
+            -0.264
+          ],
+          [
+            1.628,
+            2.4,
+            -0.351
+          ],
+          [
+            2.0,
+            2.4,
+            -0.38
+          ]
+        ],
+        "snapsFlushEdges": [
+          "+X (x=2.0)",
+          "+Z (z=2.0)"
+        ]
+      }
+    },
+    "skate-qp-corner-out-4m.glb": {
+      "path": "/assets/models/arch/skate-qp-corner-out-4m.glb",
+      "recommendedScale": 1.0,
+      "pivot": "bottom-center (y=0)",
+      "uvNotes": "World-scale UVs (1 UV = 2.0m) on 'skate_surface' so any city texture (facade-obsidian-brass.jpg, street-wet-slate.jpg, concrete, brick) swaps cleanly with RepeatWrapping.",
+      "tris": 422,
+      "bytes": 20024,
+      "materials": [
+        "skate_surface",
+        "brushed_brass"
+      ],
+      "bbox": {
+        "min": [
+          -2.005,
+          0.0,
+          -2.005
+        ],
+        "max": [
+          2.0,
+          2.465,
+          2.0
+        ],
+        "size": [
+          4.005,
+          2.465,
+          4.005
+        ]
+      },
+      "physicsMetadata": {
+        "gridSize": [
+          4.0,
+          2.4,
+          4.0
+        ],
+        "deckHeight": 2.4,
+        "transitionRadius": 2.4,
+        "revolveCenterXZ": [
+          -2.0,
+          -2.0
+        ],
+        "copingArc": [
+          [
+            -0.38,
+            2.4,
+            -2.0
+          ],
+          [
+            -0.4,
+            2.4,
+            -1.747
+          ],
+          [
+            -0.459,
+            2.4,
+            -1.499
+          ],
+          [
+            -0.557,
+            2.4,
+            -1.265
+          ],
+          [
+            -0.689,
+            2.4,
+            -1.048
+          ],
+          [
+            -0.854,
+            2.4,
+            -0.854
+          ],
+          [
+            -1.048,
+            2.4,
+            -0.689
+          ],
+          [
+            -1.265,
+            2.4,
+            -0.557
+          ],
+          [
+            -1.499,
+            2.4,
+            -0.459
+          ],
+          [
+            -1.747,
+            2.4,
+            -0.4
+          ],
+          [
+            -2.0,
+            2.4,
+            -0.38
+          ]
+        ],
+        "snapsFlushEdges": [
+          "-X (x=-2.0)",
+          "-Z (z=-2.0)"
+        ]
+      }
+    },
+    "skate-vert-tall-4m.glb": {
+      "path": "/assets/models/arch/skate-vert-tall-4m.glb",
+      "recommendedScale": 1.0,
+      "pivot": "bottom-center (y=0)",
+      "uvNotes": "World-scale UVs (1 UV = 2.0m) on 'skate_surface' so any city texture (facade-obsidian-brass.jpg, street-wet-slate.jpg, concrete, brick) swaps cleanly with RepeatWrapping.",
+      "tris": 90,
+      "bytes": 9208,
+      "materials": [
+        "skate_surface",
+        "brushed_brass"
+      ],
+      "bbox": {
+        "min": [
+          -2.0,
+          0.0,
+          -2.25
+        ],
+        "max": [
+          2.0,
+          3.87,
+          2.25
+        ],
+        "size": [
+          4.0,
+          3.87,
+          4.5
+        ]
+      },
+      "physicsMetadata": {
+        "gridSize": [
+          4.0,
+          3.8,
+          4.5
+        ],
+        "deckHeight": 3.8,
+        "transitionRadius": 2.8,
+        "verticalWallHeight": 1.0,
+        "profileZY": [
+          [
+            2.25,
+            0.0
+          ],
+          [
+            1.812,
+            0.034
+          ],
+          [
+            1.385,
+            0.137
+          ],
+          [
+            0.979,
+            0.305
+          ],
+          [
+            0.604,
+            0.535
+          ],
+          [
+            0.27,
+            0.82
+          ],
+          [
+            -0.015,
+            1.154
+          ],
+          [
+            -0.245,
+            1.529
+          ],
+          [
+            -0.413,
+            1.935
+          ],
+          [
+            -0.516,
+            2.362
+          ],
+          [
+            -0.55,
+            2.8
+          ],
+          [
+            -0.55,
+            3.8
+          ],
+          [
+            -2.25,
+            3.8
+          ]
+        ],
+        "copingRail": [
+          [
+            -2.0,
+            3.8,
+            -0.53
+          ],
+          [
+            2.0,
+            3.8,
+            -0.53
+          ]
+        ]
+      }
+    },
+    "skate-spine-4m.glb": {
+      "path": "/assets/models/arch/skate-spine-4m.glb",
+      "recommendedScale": 1.0,
+      "pivot": "bottom-center (y=0)",
+      "uvNotes": "World-scale UVs (1 UV = 2.0m) on 'skate_surface' so any city texture (facade-obsidian-brass.jpg, street-wet-slate.jpg, concrete, brick) swaps cleanly with RepeatWrapping.",
+      "tris": 128,
+      "bytes": 12408,
+      "materials": [
+        "skate_surface",
+        "brushed_brass"
+      ],
+      "bbox": {
+        "min": [
+          -2.0,
+          0.0,
+          -3.0
+        ],
+        "max": [
+          2.0,
+          2.305,
+          3.0
+        ],
+        "size": [
+          4.0,
+          2.305,
+          6.0
+        ]
+      },
+      "physicsMetadata": {
+        "gridSize": [
+          4.0,
+          2.2,
+          6.0
+        ],
+        "apexHeight": 2.2,
+        "profileZY": [
+          [
+            3.0,
+            0.0
+          ],
+          [
+            2.493,
+            0.033
+          ],
+          [
+            2.001,
+            0.133
+          ],
+          [
+            1.54,
+            0.295
+          ],
+          [
+            1.123,
+            0.515
+          ],
+          [
+            0.763,
+            0.786
+          ],
+          [
+            0.471,
+            1.1
+          ],
+          [
+            0.256,
+            1.448
+          ],
+          [
+            0.124,
+            1.818
+          ],
+          [
+            0.08,
+            2.2
+          ],
+          [
+            -0.08,
+            2.2
+          ],
+          [
+            -0.124,
+            1.818
+          ],
+          [
+            -0.256,
+            1.448
+          ],
+          [
+            -0.471,
+            1.1
+          ],
+          [
+            -0.763,
+            0.786
+          ],
+          [
+            -1.123,
+            0.515
+          ],
+          [
+            -1.54,
+            0.295
+          ],
+          [
+            -2.001,
+            0.133
+          ],
+          [
+            -2.493,
+            0.033
+          ],
+          [
+            -3.0,
+            0.0
+          ]
+        ],
+        "copingRail": [
+          [
+            -2.0,
+            2.23,
+            0.0
+          ],
+          [
+            2.0,
+            2.23,
+            0.0
+          ]
+        ]
+      }
+    },
+    "skate-rollin-4m.glb": {
+      "path": "/assets/models/arch/skate-rollin-4m.glb",
+      "recommendedScale": 1.0,
+      "pivot": "bottom-center (y=0)",
+      "uvNotes": "World-scale UVs (1 UV = 2.0m) on 'skate_surface' so any city texture (facade-obsidian-brass.jpg, street-wet-slate.jpg, concrete, brick) swaps cleanly with RepeatWrapping.",
+      "tris": 392,
+      "bytes": 18996,
+      "materials": [
+        "skate_surface",
+        "brushed_brass"
+      ],
+      "bbox": {
+        "min": [
+          -2.0,
+          0.0,
+          -3.0
+        ],
+        "max": [
+          2.0,
+          2.475,
+          3.004
+        ],
+        "size": [
+          4.0,
+          2.475,
+          6.004
+        ]
+      },
+      "physicsMetadata": {
+        "gridSize": [
+          4.0,
+          2.4,
+          6.0
+        ],
+        "deckHeight": 2.4,
+        "profileZY": [
+          [
+            3.0,
+            0.0
+          ],
+          [
+            2.633,
+            0.041
+          ],
+          [
+            2.267,
+            0.161
+          ],
+          [
+            1.9,
+            0.351
+          ],
+          [
+            1.533,
+            0.6
+          ],
+          [
+            1.167,
+            0.889
+          ],
+          [
+            0.8,
+            1.2
+          ],
+          [
+            0.433,
+            1.511
+          ],
+          [
+            0.067,
+            1.8
+          ],
+          [
+            -0.3,
+            2.049
+          ],
+          [
+            -0.667,
+            2.239
+          ],
+          [
+            -1.033,
+            2.359
+          ],
+          [
+            -1.4,
+            2.4
+          ],
+          [
+            -3.0,
+            2.4
+          ]
+        ],
+        "snapsFlushTo": [
+          "skate-qp-straight-4m.glb"
+        ]
+      }
+    },
+    "skate-launch-bank-4m.glb": {
+      "path": "/assets/models/arch/skate-launch-bank-4m.glb",
+      "recommendedScale": 1.0,
+      "pivot": "bottom-center (y=0)",
+      "uvNotes": "World-scale UVs (1 UV = 2.0m) on 'skate_surface' so any city texture (facade-obsidian-brass.jpg, street-wet-slate.jpg, concrete, brick) swaps cleanly with RepeatWrapping.",
+      "tris": 274,
+      "bytes": 14632,
+      "materials": [
+        "skate_surface",
+        "brushed_brass"
+      ],
+      "bbox": {
+        "min": [
+          -2.0,
+          -0.003,
+          -2.035
+        ],
+        "max": [
+          2.0,
+          1.659,
+          2.004
+        ],
+        "size": [
+          4.0,
+          1.662,
+          4.039
+        ]
+      },
+      "physicsMetadata": {
+        "gridSize": [
+          4.0,
+          1.6,
+          4.0
+        ],
+        "launchHeight": 1.6,
+        "exitAngleDeg": 31.8,
+        "profileZY": [
+          [
+            2.0,
+            0.0
+          ],
+          [
+            1.6,
+            0.045
+          ],
+          [
+            1.2,
+            0.132
+          ],
+          [
+            0.8,
+            0.248
+          ],
+          [
+            0.4,
+            0.387
+          ],
+          [
+            0.0,
+            0.546
+          ],
+          [
+            -0.4,
+            0.725
+          ],
+          [
+            -0.8,
+            0.92
+          ],
+          [
+            -1.2,
+            1.132
+          ],
+          [
+            -1.6,
+            1.359
+          ],
+          [
+            -2.0,
+            1.6
+          ]
+        ],
+        "lipEdge": [
+          [
+            -2.0,
+            1.6,
+            -1.98
+          ],
+          [
+            2.0,
+            1.6,
+            -1.98
+          ]
+        ]
+      }
+    },
+    "skate-curved-ledge-6m.glb": {
+      "path": "/assets/models/arch/skate-curved-ledge-6m.glb",
+      "recommendedScale": 1.0,
+      "pivot": "bottom-center (y=0)",
+      "uvNotes": "World-scale UVs (1 UV = 2.0m) on 'skate_surface' so any city texture (facade-obsidian-brass.jpg, street-wet-slate.jpg, concrete, brick) swaps cleanly with RepeatWrapping.",
+      "tris": 516,
+      "bytes": 32208,
+      "materials": [
+        "skate_surface",
+        "brushed_brass"
+      ],
+      "bbox": {
+        "min": [
+          -3.092,
+          0.0,
+          -1.021
+        ],
+        "max": [
+          3.092,
+          0.816,
+          0.44
+        ],
+        "size": [
+          6.184,
+          0.816,
+          1.461
+        ]
+      },
+      "physicsMetadata": {
+        "arcLength": 6.0,
+        "height": 0.75,
+        "width": 0.88,
+        "outerGrindRail": [
+          [
+            -3.059,
+            0.78,
+            -0.29
+          ],
+          [
+            -2.643,
+            0.78,
+            -0.12
+          ],
+          [
+            -2.217,
+            0.78,
+            0.026
+          ],
+          [
+            -1.783,
+            0.78,
+            0.146
+          ],
+          [
+            -1.343,
+            0.78,
+            0.239
+          ],
+          [
+            -0.898,
+            0.78,
+            0.306
+          ],
+          [
+            -0.45,
+            0.78,
+            0.347
+          ],
+          [
+            0.0,
+            0.78,
+            0.36
+          ],
+          [
+            0.45,
+            0.78,
+            0.347
+          ],
+          [
+            0.898,
+            0.78,
+            0.306
+          ],
+          [
+            1.343,
+            0.78,
+            0.239
+          ],
+          [
+            1.783,
+            0.78,
+            0.146
+          ],
+          [
+            2.217,
+            0.78,
+            0.026
+          ],
+          [
+            2.643,
+            0.78,
+            -0.12
+          ],
+          [
+            3.059,
+            0.78,
+            -0.29
+          ]
+        ],
+        "innerGrindRail": [
+          [
+            -2.767,
+            0.78,
+            -0.948
+          ],
+          [
+            -2.39,
+            0.78,
+            -0.794
+          ],
+          [
+            -2.005,
+            0.78,
+            -0.662
+          ],
+          [
+            -1.613,
+            0.78,
+            -0.554
+          ],
+          [
+            -1.215,
+            0.78,
+            -0.469
+          ],
+          [
+            -0.812,
+            0.78,
+            -0.409
+          ],
+          [
+            -0.407,
+            0.78,
+            -0.372
+          ],
+          [
+            0.0,
+            0.78,
+            -0.36
+          ],
+          [
+            0.407,
+            0.78,
+            -0.372
+          ],
+          [
+            0.812,
+            0.78,
+            -0.409
+          ],
+          [
+            1.215,
+            0.78,
+            -0.469
+          ],
+          [
+            1.613,
+            0.78,
+            -0.554
+          ],
+          [
+            2.005,
+            0.78,
+            -0.662
+          ],
+          [
+            2.39,
+            0.78,
+            -0.794
+          ],
+          [
+            2.767,
+            0.78,
+            -0.948
+          ]
+        ]
+      }
+    },
+    "skate-overhead-wire-14m.glb": {
+      "path": "/assets/models/arch/skate-overhead-wire-14m.glb",
+      "recommendedScale": 1.0,
+      "pivot": "center-endpoints (y=0 at x=-7 and x=+7)",
+      "uvNotes": "World-scale UVs (1 UV = 2.0m) on 'skate_surface' so any city texture (facade-obsidian-brass.jpg, street-wet-slate.jpg, concrete, brick) swaps cleanly with RepeatWrapping.",
+      "tris": 448,
+      "bytes": 30788,
+      "materials": [
+        "brushed_brass",
+        "crystal_cyan"
+      ],
+      "bbox": {
+        "min": [
+          -7.12,
+          -0.96,
+          -0.17
+        ],
+        "max": [
+          7.12,
+          0.17,
+          0.17
+        ],
+        "size": [
+          14.24,
+          1.13,
+          0.34
+        ]
+      },
+      "physicsMetadata": {
+        "span": 14.0,
+        "pivot": "center-endpoints (y=0 at x=-7 and x=+7)",
+        "midpointSagY": -0.85,
+        "railPolyline": [
+          [
+            -7.0,
+            -0.0,
+            0.0
+          ],
+          [
+            -6.125,
+            -0.199,
+            0.0
+          ],
+          [
+            -5.25,
+            -0.372,
+            0.0
+          ],
+          [
+            -4.375,
+            -0.518,
+            0.0
+          ],
+          [
+            -3.5,
+            -0.637,
+            0.0
+          ],
+          [
+            -2.625,
+            -0.73,
+            0.0
+          ],
+          [
+            -1.75,
+            -0.797,
+            0.0
+          ],
+          [
+            -0.875,
+            -0.837,
+            0.0
+          ],
+          [
+            0.0,
+            -0.85,
+            0.0
+          ],
+          [
+            0.875,
+            -0.837,
+            0.0
+          ],
+          [
+            1.75,
+            -0.797,
+            0.0
+          ],
+          [
+            2.625,
+            -0.73,
+            0.0
+          ],
+          [
+            3.5,
+            -0.637,
+            0.0
+          ],
+          [
+            4.375,
+            -0.518,
+            0.0
+          ],
+          [
+            5.25,
+            -0.372,
+            0.0
+          ],
+          [
+            6.125,
+            -0.199,
+            0.0
+          ],
+          [
+            7.0,
+            -0.0,
+            0.0
+          ]
+        ]
+      }
+    }
+  },
+  "textures": {
+    "rose-window-stained-glass.png": {
+      "path": "/assets/textures/crystal/rose-window-stained-glass.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "bytes": 2230781,
+      "notes": "RGBA PNG with smooth circular outer alpha mask (radius ~508px). Apply to arch-basilica-portal.glb material 'rose_glass' (map + emissiveMap, transparent: true)."
+    },
+    "storefront-interiors.jpg": {
+      "path": "/assets/textures/crystal/storefront-interiors.jpg",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "bytes": 180626,
+      "notes": "4 side-by-side twilight shop interiors. Apply to arch-facade-bay-6m.glb ground-floor 'warm_glass' or recessed shop quads using uvRects.",
+      "uvRects": {
+        "tsukimi_coffee": {
+          "uv": [
+            0.0078,
+            0.04,
+            0.2441,
+            0.94
+          ],
+          "offset": [
+            0.0078,
+            0.04
+          ],
+          "repeat": [
+            0.2363,
+            0.9
+          ]
+        },
+        "kurobara_boutique": {
+          "uv": [
+            0.2598,
+            0.04,
+            0.501,
+            0.94
+          ],
+          "offset": [
+            0.2598,
+            0.04
+          ],
+          "repeat": [
+            0.2412,
+            0.9
+          ]
+        },
+        "shisui_crystal_apothecary": {
+          "uv": [
+            0.5166,
+            0.04,
+            0.7393,
+            0.94
+          ],
+          "offset": [
+            0.5166,
+            0.04
+          ],
+          "repeat": [
+            0.2227,
+            0.9
+          ]
+        },
+        "yoru_no_neko_jazz": {
+          "uv": [
+            0.7549,
+            0.04,
+            0.9922,
+            0.94
+          ],
+          "offset": [
+            0.7549,
+            0.04
+          ],
+          "repeat": [
+            0.2373,
+            0.9
+          ]
+        }
+      }
+    },
+    "signage-blade-atlas.png": {
+      "path": "/assets/textures/crystal/signage-blade-atlas.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "bytes": 1468471,
+      "notes": "REPLACED v2: varied multi-shape atlas containing the 5 distinct signs at their true aspects (prism vertical, solis circle, aether diamond, vespera + rusted wide). Prefer the individual sign files; use these crop rects only if loading the atlas. uv = [u0,v0,u1,v1] with v up (three.js TextureLoader flipY=true); set texture.offset=[u0,v0], texture.repeat=[u1-u0,v1-v0].",
+      "signPanels": {
+        "prism_shibuya": {
+          "uv": [
+            0.0078,
+            0.2266,
+            0.3906,
+            0.9922
+          ],
+          "offset": [
+            0.0078,
+            0.2266
+          ],
+          "repeat": [
+            0.3828,
+            0.7656
+          ],
+          "px": [
+            8,
+            8,
+            400,
+            792
+          ],
+          "aspect": 0.5
+        },
+        "solis_medallion": {
+          "uv": [
+            0.4062,
+            0.6172,
+            0.7812,
+            0.9922
+          ],
+          "offset": [
+            0.4062,
+            0.6172
+          ],
+          "repeat": [
+            0.375,
+            0.375
+          ],
+          "px": [
+            416,
+            8,
+            800,
+            392
+          ],
+          "aspect": 1.0
+        },
+        "aether_diamond": {
+          "uv": [
+            0.4062,
+            0.2266,
+            0.7812,
+            0.6016
+          ],
+          "offset": [
+            0.4062,
+            0.2266
+          ],
+          "repeat": [
+            0.375,
+            0.375
+          ],
+          "px": [
+            416,
+            408,
+            800,
+            792
+          ],
+          "aspect": 1.0
+        },
+        "vespera_marquee": {
+          "uv": [
+            0.0449,
+            0.0039,
+            0.4512,
+            0.207
+          ],
+          "offset": [
+            0.0449,
+            0.0039
+          ],
+          "repeat": [
+            0.4062,
+            0.2031
+          ],
+          "px": [
+            46,
+            812,
+            462,
+            1020
+          ],
+          "aspect": 2.0
+        },
+        "rusted_halo_neon": {
+          "uv": [
+            0.5449,
+            0.0039,
+            0.9512,
+            0.207
+          ],
+          "offset": [
+            0.5449,
+            0.0039
+          ],
+          "repeat": [
+            0.4062,
+            0.2031
+          ],
+          "px": [
+            558,
+            812,
+            974,
+            1020
+          ],
+          "aspect": 2.0
+        }
+      },
+      "legacyV1Backup": "/workspace/idk_build/signage-blade-atlas.v1-backup.png"
+    },
+    "facade-obsidian-brass.jpg": {
+      "path": "/assets/textures/crystal/facade-obsidian-brass.jpg",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "bytes": 360861,
+      "notes": "Seamless tileable dark obsidian-slate neo-gothic masonry with brushed-brass seams. RepeatWrapping, works on arch obsidian_stone and skate_surface."
+    },
+    "street-wet-slate.jpg": {
+      "path": "/assets/textures/crystal/street-wet-slate.jpg",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "bytes": 384026,
+      "notes": "Seamless tileable dark paneled wet slate street paving. RepeatWrapping, works on roads, plazas, and skate_surface."
+    },
+    "sign-vespera-marquee.png": {
+      "path": "/assets/textures/crystal/sign-vespera-marquee.png",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "bytes": 1040266,
+      "notes": "Wide 2:1 Art-Deco crimson/gold hotel marquee 'HOTEL VESPERA'. Use on arch-sign-marquee-wide.glb material 'sign_panel'.",
+      "intendedFrame": "arch-sign-marquee-wide.glb",
+      "uv": "full [0,1] (no crop needed)"
+    },
+    "sign-solis-medallion.png": {
+      "path": "/assets/textures/crystal/sign-solis-medallion.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 446335,
+      "notes": "Circular amber/cream + teal cafe medallion 'SOLIS CAF\u00c9'. Use on arch-sign-round-medallion.glb material 'sign_panel_cutout' (alphaMode MASK, alphaTest 0.5, DoubleSide).",
+      "intendedFrame": "arch-sign-round-medallion.glb",
+      "uv": "full [0,1] (no crop needed)"
+    },
+    "sign-prism-shibuya.png": {
+      "path": "/assets/textures/crystal/sign-prism-shibuya.png",
+      "dimensions": [
+        512,
+        1024
+      ],
+      "bytes": 877909,
+      "notes": "Asymmetric vertical Persona 5 / Shibuya color-block poster 'PRISM & CO.' (cyan/magenta/white). Use on arch-blade-sign-frame.glb material 'sign_panel'.",
+      "intendedFrame": "arch-blade-sign-frame.glb",
+      "uv": "full [0,1] (no crop needed)"
+    },
+    "sign-rusted-halo-neon.png": {
+      "path": "/assets/textures/crystal/sign-rusted-halo-neon.png",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "bytes": 1039572,
+      "notes": "Horizontal gritty alley neon-tube sign 'THE RUSTED HALO' on rusted metal. Use on arch-sign-marquee-wide.glb material 'sign_panel' (or a flat wall quad).",
+      "intendedFrame": "arch-sign-marquee-wide.glb",
+      "uv": "full [0,1] (no crop needed)"
+    },
+    "sign-aether-diamond.png": {
+      "path": "/assets/textures/crystal/sign-aether-diamond.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "bytes": 253367,
+      "notes": "Diamond faceted lavender/turquoise apothecary crest 'AETHER'. Use on arch-sign-diamond-crest.glb material 'sign_panel_cutout' (alphaMode MASK, alphaTest 0.5, DoubleSide).",
+      "intendedFrame": "arch-sign-diamond-crest.glb",
+      "uv": "full [0,1] (no crop needed)"
+    }
+  },
+  "pbrMaterials": {
+    "facade-pearl-ceramic": {
+      "map": "/assets/textures/crystal/facade-pearl-ceramic.jpg",
+      "normalMap": "/assets/textures/crystal/facade-pearl-ceramic_normal.jpg",
+      "roughnessMap": "/assets/textures/crystal/facade-pearl-ceramic_roughness.jpg",
+      "bytes": {
+        "facade-pearl-ceramic.jpg": 241498,
+        "facade-pearl-ceramic_normal.jpg": 164483,
+        "facade-pearl-ceramic_roughness.jpg": 145862
+      },
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "tileable": true,
+      "wrap": "RepeatWrapping",
+      "suggestedMetalness": 0.0,
+      "roughnessMapBase": 0.28,
+      "threeUsage": "new THREE.MeshStandardMaterial({ map, normalMap, roughnessMap, metalness: suggestedMetalness, roughness: 1.0 }); normalMap/roughnessMap colorSpace stays NoColorSpace (linear); map = SRGBColorSpace.",
+      "uvScale": "1 UV unit = 2.0 m on arch obsidian_stone and skate_surface",
+      "notes": "Bright glossy pearl-white/pale silver sculpted sci-fi ceramic panels, beveled seams, gold + cyan inlays. Bright contrast buildings (Cocoon-like).",
+      "seamlessNote": "Regenerated as a single continuous surface (no 2x2 mirrored/copied quadrants) and made seamless with offset + min-cut graph blending."
+    },
+    "facade-brushed-titanium": {
+      "map": "/assets/textures/crystal/facade-brushed-titanium.jpg",
+      "normalMap": "/assets/textures/crystal/facade-brushed-titanium_normal.jpg",
+      "roughnessMap": "/assets/textures/crystal/facade-brushed-titanium_roughness.jpg",
+      "bytes": {
+        "facade-brushed-titanium.jpg": 262972,
+        "facade-brushed-titanium_normal.jpg": 150209,
+        "facade-brushed-titanium_roughness.jpg": 220288
+      },
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "tileable": true,
+      "wrap": "RepeatWrapping",
+      "suggestedMetalness": 0.7,
+      "roughnessMapBase": 0.35,
+      "threeUsage": "new THREE.MeshStandardMaterial({ map, normalMap, roughnessMap, metalness: suggestedMetalness, roughness: 1.0 }); normalMap/roughnessMap colorSpace stays NoColorSpace (linear); map = SRGBColorSpace.",
+      "uvScale": "1 UV unit = 2.0 m on arch obsidian_stone and skate_surface",
+      "notes": "Brushed gunmetal titanium + smoked teal glass curtain wall, beveled ribs, cyan micro-vents. Modern cyber towers / skybridge piers.",
+      "seamlessNote": "Regenerated as a single continuous surface (no 2x2 mirrored/copied quadrants) and made seamless with offset + min-cut graph blending."
+    },
+    "facade-iridescent-crystal": {
+      "map": "/assets/textures/crystal/facade-iridescent-crystal.jpg",
+      "normalMap": "/assets/textures/crystal/facade-iridescent-crystal_normal.jpg",
+      "roughnessMap": "/assets/textures/crystal/facade-iridescent-crystal_roughness.jpg",
+      "bytes": {
+        "facade-iridescent-crystal.jpg": 457421,
+        "facade-iridescent-crystal_normal.jpg": 241411,
+        "facade-iridescent-crystal_roughness.jpg": 277101
+      },
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "tileable": true,
+      "wrap": "RepeatWrapping",
+      "suggestedMetalness": 0.1,
+      "roughnessMapBase": 0.2,
+      "threeUsage": "new THREE.MeshStandardMaterial({ map, normalMap, roughnessMap, metalness: suggestedMetalness, roughness: 1.0 }); normalMap/roughnessMap colorSpace stays NoColorSpace (linear); map = SRGBColorSpace.",
+      "uvScale": "1 UV unit = 2.0 m on arch obsidian_stone and skate_surface",
+      "notes": "Faceted crystal-composite cladding: sapphire/violet/turquoise prism panels with bevel relief. Crystal spires, crystal-punk feature facades.",
+      "seamlessNote": "Regenerated as a single continuous surface (no 2x2 mirrored/copied quadrants) and made seamless with offset + min-cut graph blending."
+    },
+    "facade-champagne-alloy": {
+      "map": "/assets/textures/crystal/facade-champagne-alloy.jpg",
+      "normalMap": "/assets/textures/crystal/facade-champagne-alloy_normal.jpg",
+      "roughnessMap": "/assets/textures/crystal/facade-champagne-alloy_roughness.jpg",
+      "bytes": {
+        "facade-champagne-alloy.jpg": 295744,
+        "facade-champagne-alloy_normal.jpg": 169312,
+        "facade-champagne-alloy_roughness.jpg": 245837
+      },
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "tileable": true,
+      "wrap": "RepeatWrapping",
+      "suggestedMetalness": 0.8,
+      "roughnessMapBase": 0.38,
+      "threeUsage": "new THREE.MeshStandardMaterial({ map, normalMap, roughnessMap, metalness: suggestedMetalness, roughness: 1.0 }); normalMap/roughnessMap colorSpace stays NoColorSpace (linear); map = SRGBColorSpace.",
+      "uvScale": "1 UV unit = 2.0 m on arch obsidian_stone and skate_surface",
+      "notes": "Warm champagne-gold/bronze anodized fluted neo-futuristic alloy panels. Hotel Vespera, basilica accents, trim.",
+      "seamlessNote": "Regenerated as a single continuous surface (no 2x2 mirrored/copied quadrants) and made seamless with offset + min-cut graph blending."
+    },
+    "street-cyber-asphalt": {
+      "map": "/assets/textures/crystal/street-cyber-asphalt.jpg",
+      "normalMap": "/assets/textures/crystal/street-cyber-asphalt_normal.jpg",
+      "roughnessMap": "/assets/textures/crystal/street-cyber-asphalt_roughness.jpg",
+      "bytes": {
+        "street-cyber-asphalt.jpg": 279719,
+        "street-cyber-asphalt_normal.jpg": 165719,
+        "street-cyber-asphalt_roughness.jpg": 175881
+      },
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "tileable": true,
+      "wrap": "RepeatWrapping",
+      "suggestedMetalness": 0.3,
+      "roughnessMapBase": 0.55,
+      "threeUsage": "new THREE.MeshStandardMaterial({ map, normalMap, roughnessMap, metalness: suggestedMetalness, roughness: 1.0 }); normalMap/roughnessMap colorSpace stays NoColorSpace (linear); map = SRGBColorSpace.",
+      "uvScale": "1 UV unit = 2.0 m on arch obsidian_stone and skate_surface",
+      "notes": "Dark futuristic paneled metro road paving with machined drainage seams and damp sheen.",
+      "seamlessNote": "Regenerated as a single continuous surface (no 2x2 mirrored/copied quadrants) and made seamless with offset + min-cut graph blending."
+    },
+    "sidewalk-tech-terrazzo": {
+      "map": "/assets/textures/crystal/sidewalk-tech-terrazzo.jpg",
+      "normalMap": "/assets/textures/crystal/sidewalk-tech-terrazzo_normal.jpg",
+      "roughnessMap": "/assets/textures/crystal/sidewalk-tech-terrazzo_roughness.jpg",
+      "bytes": {
+        "sidewalk-tech-terrazzo.jpg": 418884,
+        "sidewalk-tech-terrazzo_normal.jpg": 236563,
+        "sidewalk-tech-terrazzo_roughness.jpg": 281915
+      },
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "tileable": true,
+      "wrap": "RepeatWrapping",
+      "suggestedMetalness": 0.05,
+      "roughnessMapBase": 0.48,
+      "threeUsage": "new THREE.MeshStandardMaterial({ map, normalMap, roughnessMap, metalness: suggestedMetalness, roughness: 1.0 }); normalMap/roughnessMap colorSpace stays NoColorSpace (linear); map = SRGBColorSpace.",
+      "uvScale": "1 UV unit = 2.0 m on arch obsidian_stone and skate_surface",
+      "notes": "Pale pearl-grey futuristic terrazzo promenade pavers with geometric metal/cyan inlays; pairs with street-cyber-asphalt for street/sidewalk contrast.",
+      "seamlessNote": "Regenerated as a single continuous surface (no 2x2 mirrored/copied quadrants) and made seamless with offset + min-cut graph blending."
+    },
+    "facade-obsidian-brass": {
+      "map": "/assets/textures/crystal/facade-obsidian-brass.jpg",
+      "normalMap": "/assets/textures/crystal/facade-obsidian-brass_normal.jpg",
+      "roughnessMap": "/assets/textures/crystal/facade-obsidian-brass_roughness.jpg",
+      "bytes": {
+        "facade-obsidian-brass.jpg": 360861,
+        "facade-obsidian-brass_normal.jpg": 104770,
+        "facade-obsidian-brass_roughness.jpg": 64680
+      },
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "tileable": true,
+      "wrap": "RepeatWrapping",
+      "suggestedMetalness": 0.15,
+      "roughnessMapBase": 0.62,
+      "threeUsage": "new THREE.MeshStandardMaterial({ map, normalMap, roughnessMap, metalness: suggestedMetalness, roughness: 1.0 }); normalMap/roughnessMap colorSpace stays NoColorSpace (linear); map = SRGBColorSpace.",
+      "uvScale": "1 UV unit = 2.0 m on arch obsidian_stone and skate_surface",
+      "notes": "Existing dark obsidian-slate neo-gothic masonry with brass seams (albedo unchanged; normal/roughness added)."
+    },
+    "street-wet-slate": {
+      "map": "/assets/textures/crystal/street-wet-slate.jpg",
+      "normalMap": "/assets/textures/crystal/street-wet-slate_normal.jpg",
+      "roughnessMap": "/assets/textures/crystal/street-wet-slate_roughness.jpg",
+      "bytes": {
+        "street-wet-slate.jpg": 384026,
+        "street-wet-slate_normal.jpg": 118941,
+        "street-wet-slate_roughness.jpg": 42536
+      },
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "tileable": true,
+      "wrap": "RepeatWrapping",
+      "suggestedMetalness": 0.1,
+      "roughnessMapBase": 0.45,
+      "threeUsage": "new THREE.MeshStandardMaterial({ map, normalMap, roughnessMap, metalness: suggestedMetalness, roughness: 1.0 }); normalMap/roughnessMap colorSpace stays NoColorSpace (linear); map = SRGBColorSpace.",
+      "uvScale": "1 UV unit = 2.0 m on arch obsidian_stone and skate_surface",
+      "notes": "Existing dark paneled wet slate paving (albedo unchanged; normal/roughness added)."
+    }
+  },
+  "pbrMaterialsNote": "Normal maps are tangent-space OpenGL (+Y up), derived from albedo luminance via Sobel; roughness maps modulate around each material's base roughness (darker = rougher; seams/recesses rougher, raised faces smoother)."
+}
