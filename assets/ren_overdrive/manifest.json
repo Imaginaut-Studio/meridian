@@ -1,0 +1,303 @@
+{
+  "asset": "Ren Overdrive - Nomura x Araki flagship hero",
+  "stage": "Ren Overdrive v3 + VRM 1.0",
+  "directory": "/workspace/ren_overdrive/",
+  "references": {
+    "base_plate": "/workspace/meridian_concept_art/nomura_ren/ren_overdrive_base_araki_v1.jpg",
+    "ignition_plate": "/workspace/meridian_concept_art/nomura_ren/ren_prism_ignition_palette_v1.jpg",
+    "turnaround": "/workspace/meridian_concept_art/nomura_ren/ren_overdrive_flagship_apose_turnaround_v1.jpg",
+    "pose_bible": "/workspace/meridian_specs/ren_araki_pose_bible.md"
+  },
+  "scale": {
+    "total_height_in_skate_boots_m": 1.65,
+    "barefoot_body_height_m": 1.58,
+    "sole_to_blade_offset_m": 0.07,
+    "sole_to_blade_offset_status": "initial target from Nomura turnaround spec (1.65 - 1.58); verify to the millimetre during the crystal skate-strut sculpt",
+    "old_quad_skate_height_m": 0.1524,
+    "old_quad_skate_note": "Do NOT reuse the old 0.1524 m quad-skate lift. Grounding uses sole_to_blade_offset_m.",
+    "ground_reference": "bottom of the hard-light blade = y 0 in engine; barefoot sole sits sole_to_blade_offset_m above it"
+  },
+  "proportions_target_cm": {
+    "bust": 82,
+    "waist": 58,
+    "hip": 86,
+    "build": "athletic petite"
+  },
+  "asymmetry_anatomical": {
+    "convention": "Ren's own anatomical left/right; in the front view her left is on the viewer's right",
+    "left_leg": "glossy bone-white thigh-high + 2 black buckled thigh garter straps above the cuff",
+    "right_leg": "sheer/glossy black diamond-quilted thigh-high",
+    "left_hip": "rigid holographic faceted diamond prism hip-plate on chrome D-ring / belt-loop clip + cyan drop charm on short silver chain",
+    "right_hip": "long trailing black leather belt tail with silver-framed cyan prism tip"
+  },
+  "back_harness": "buckled choker -> X-straps intersecting at central cyan diamond clasp between shoulder blades -> lower waist diamond clasp at skirt waistband -> wraps forward to glossy black X-strap halter-bra + cyan sternum pendant + crisscross midriff straps",
+  "crystal_skate_strut": "white/black/crimson buckled high-top sneaker-boot on faceted cyan crystal lattice heel & forefoot struts with open geometric midfoot arch + glowing hard-light skate blade (cyan Base / acid-lime Prism Ignition)",
+  "mpfb_base": {
+    "blend": "/workspace/ren_overdrive/ren_overdrive_mpfb_base.blend",
+    "glb": "/workspace/ren_overdrive/ren_overdrive_mpfb_base.glb",
+    "score": "/workspace/ren_overdrive/mpfb_base_score.json",
+    "check_render": "/workspace/ren_overdrive/mpfb_base_check.png",
+    "preset": "ff_hero_slender",
+    "generated_height_m": 1.64,
+    "triangles": 26756,
+    "rig": "MPFB game_engine (Unreal-style names), 53 bones, not VRM humanoid, not Rigify",
+    "score_overall": "pass",
+    "gaps_to_locked_target": {
+      "height": "1.640 m generated vs 1.58 m barefoot target; uniform scale 1.58/1.64 = 0.9634 gets height but not the girths",
+      "girths_measured_hull_cm": {
+        "bust": 86.65,
+        "waist": 66.16,
+        "hip": 95.92
+      },
+      "girths_target_cm": {
+        "bust": 82,
+        "waist": 58,
+        "hip": 86
+      },
+      "action": "reshape with MPFB targets / proportional edit toward B82-W58-H86 and 1.58 m barefoot, then match the turnaround silhouette"
+    }
+  },
+  "rigging_plan": {
+    "source_rig": "game_engine 53 bones: Root, pelvis, spine_01..03, clavicle/upperarm/lowerarm/hand L/R, 5 fingers x 3 L/R, neck_01, head, thigh/calf/foot/ball L/R",
+    "target": "VRM 1.0 humanoid",
+    "mapping": {
+      "hips": "pelvis",
+      "spine": "spine_01",
+      "chest": "spine_02",
+      "upperChest": "spine_03",
+      "neck": "neck_01",
+      "head": "head",
+      "leftShoulder": "clavicle_l",
+      "leftUpperArm": "upperarm_l",
+      "leftLowerArm": "lowerarm_l",
+      "leftHand": "hand_l",
+      "rightShoulder": "clavicle_r",
+      "rightUpperArm": "upperarm_r",
+      "rightLowerArm": "lowerarm_r",
+      "rightHand": "hand_r",
+      "leftUpperLeg": "thigh_l",
+      "leftLowerLeg": "calf_l",
+      "leftFoot": "foot_l",
+      "leftToes": "ball_l",
+      "rightUpperLeg": "thigh_r",
+      "rightLowerLeg": "calf_r",
+      "rightFoot": "foot_r",
+      "rightToes": "ball_r",
+      "fingers": "{index,middle,ring,pinky}_01..03_{l,r} -> proximal/intermediate/distal; thumb_01..03 -> metacarpal/proximal/distal"
+    },
+    "additions": [
+      "semi-rigid off-the-shoulder jacket collar/lapel rig: collar and lapels as a semi-rigid couture shell driven by shoulder-aim constraints, not glued 1:1 to upper-arm skinning, so the bare shoulder and halter straps never collapse in high contrapposto (Araki bible checklist 2)",
+      "full finger-split articulation (all 15 finger bones per hand kept) and broken-wrist poses (20-35 deg flexion/extension) with clean hand weights",
+      "2 extra twist-assist bones on the upper thoracic spine + independent clavicle pitch/yaw for the 55-65 deg over-the-shoulder glance (bible checklist 1); export must still respect <=4 influences",
+      "secondary bones: ponytail, crimson ribbon, right-hip belt tail, skirt pleat hem, left-hip prism plate (rigid, follows hips) + charm chain",
+      "skate strut + blade rigid to foot/ball; blade contact plane defines ground"
+    ]
+  },
+  "palette": {
+    "spec": "/workspace/ren_overdrive/palette_spec.json",
+    "materials": [
+      "Mat_SkinFace",
+      "Mat_HairRibbon",
+      "Mat_CoutureAtlas",
+      "Mat_PrismCrystal",
+      "Mat_PlasmaBlade"
+    ],
+    "textures_base": [
+      "ren_overdrive_skinface_base.webp",
+      "ren_overdrive_hairribbon_base.webp",
+      "ren_overdrive_coutureatlas_base.webp",
+      "ren_overdrive_prismcrystal_base.webp",
+      "ren_overdrive_prismcrystal_emissive_base.webp",
+      "ren_overdrive_plasmablade_base.webp",
+      "ren_overdrive_plasmablade_emissive_base.webp"
+    ],
+    "textures_ignition": [
+      "ren_overdrive_skinface_ignition.webp",
+      "ren_overdrive_hairribbon_ignition.webp",
+      "ren_overdrive_coutureatlas_ignition.webp",
+      "ren_overdrive_prismcrystal_ignition.webp",
+      "ren_overdrive_prismcrystal_emissive_ignition.webp",
+      "ren_overdrive_plasmablade_ignition.webp",
+      "ren_overdrive_plasmablade_emissive_ignition.webp"
+    ],
+    "locked_ignition_hex": {
+      "violet_leather": "#5A149E",
+      "turquoise_sleeves": "#18B8B0",
+      "gold_hair": "#F6DF4B",
+      "gold_lips": "#E5AE23",
+      "acid_lime_blades": "#A8FF24"
+    }
+  },
+  "pattern_blocks": {
+    "module": "/workspace/ren_overdrive/overdrive_blocks.py",
+    "patterns_json": "/workspace/ren_overdrive/overdrive_blocks_patterns.json",
+    "selftest": "/workspace/ren_overdrive/overdrive_blocks_selftest.json",
+    "sheet": "/workspace/ren_overdrive/overdrive_blocks_sheet.png",
+    "garments": [
+      "off-shoulder cropped moto jacket",
+      "crisscross halter/back harness",
+      "high-waisted knife-pleated mini-skirt",
+      "asymmetric thigh-high stockings L/R"
+    ],
+    "not_yet_blocked": [
+      "lace-up sneaker-boot uppers (footwear_last.py)",
+      "crystal skate struts + hard-light blades (hard-surface sculpt)",
+      "gloves",
+      "rigid prism hip-plate (hard-surface)"
+    ]
+  },
+  "threejs_gate": {
+    "max_draw_calls": 5,
+    "hair_alphaMode": "MASK",
+    "max_bone_influences": 4,
+    "no_heavy_physical_extensions": true
+  },
+  "cloth_rules": {
+    "pattern": "2D shaped pattern pieces",
+    "solve": "triangulated XPBD",
+    "game_mesh": "clean quad topology + 1:1 UV islands"
+  },
+  "protected_untouched": [
+    "/workspace/ren_v5_motomura/ren_v5_phase1.blend",
+    "/workspace/ren_v5_motomura/ren_v5_phase1.vrm",
+    "/workspace/ren_v5_motomura/casual_test/"
+  ],
+  "outputs": {
+    "blend": "/workspace/ren_overdrive/ren_overdrive_v1.blend",
+    "glb": "/workspace/ren_overdrive/ren_overdrive_v1.glb",
+    "score": "/workspace/ren_overdrive/ren_overdrive_v1_score.json",
+    "lookdev_sheet": "/workspace/ren_overdrive/ren_overdrive_lookdev_sheet.png",
+    "build_script": "/workspace/ren_overdrive/build_ren_overdrive.py",
+    "texture_script": "/workspace/ren_overdrive/paint_overdrive_textures.py",
+    "lookdev_script": "/workspace/ren_overdrive/render_overdrive_lookdev.py"
+  },
+  "measured": {
+    "barefoot_body_height_m": 1.58,
+    "sole_to_blade_offset_m": 0.07,
+    "blade_bottom_z_m": 0.0,
+    "barefoot_sole_z_m": 0.07,
+    "skull_top_z_m": 1.65,
+    "hair_top_z_m": 1.68154,
+    "total_height_to_skull_m": 1.65,
+    "bust_cm": 81.83,
+    "waist_cm": 57.94,
+    "hip_cm": 86.39,
+    "triangles": {
+      "CharacterBody": 26756,
+      "Ren_Couture": 22280,
+      "Ren_HairRibbon": 5584,
+      "Ren_PrismCrystal": 178,
+      "Ren_PlasmaBlade": 104
+    },
+    "total_triangles": 54902,
+    "draw_calls": 5,
+    "materials": 5,
+    "score_overall": "FAIL",
+    "score_notes": [
+      "height_cm 158.0 fails preset ff_hero_slender range 160-168 because the locked barefoot body is 1.58 m; skull top after the 0.070 m lift is 1.650 m",
+      "shoulder_to_hip_ratio 1.3734 slightly above preset max 1.35",
+      "triangle_budget 54902 fails the kit limit of 35000, but is inside the requested ~35k-55k ceiling",
+      "nonmanifold_edges 7 and boundary_edges 176 are hair-card boundaries / welded contacts, not open couture shells",
+      "draw calls 5, materials 5, hair MASK, max 4 influences, normalized weights: pass",
+      "no KHR_materials_clearcoat/transmission/sheen/volume/ior/specular; EXT_texture_webp is present because textures are WebP"
+    ]
+  },
+  "textures": {
+    "directory": "/workspace/ren_overdrive/textures/",
+    "pairs": {
+      "Mat_SkinFace": [
+        "ren_overdrive_skinface_base.webp",
+        "ren_overdrive_skinface_ignition.webp"
+      ],
+      "Mat_HairRibbon": [
+        "ren_overdrive_hairribbon_base.webp",
+        "ren_overdrive_hairribbon_ignition.webp"
+      ],
+      "Mat_CoutureAtlas": [
+        "ren_overdrive_coutureatlas_base.webp",
+        "ren_overdrive_coutureatlas_ignition.webp"
+      ],
+      "Mat_PrismCrystal": [
+        "ren_overdrive_prismcrystal_base.webp",
+        "ren_overdrive_prismcrystal_ignition.webp",
+        "ren_overdrive_prismcrystal_emissive_base.webp",
+        "ren_overdrive_prismcrystal_emissive_ignition.webp"
+      ],
+      "Mat_PlasmaBlade": [
+        "ren_overdrive_plasmablade_base.webp",
+        "ren_overdrive_plasmablade_ignition.webp",
+        "ren_overdrive_plasmablade_emissive_base.webp",
+        "ren_overdrive_plasmablade_emissive_ignition.webp"
+      ]
+    }
+  },
+  "rigging_notes_v1": {
+    "rig": "MPFB game_engine, 53 bones, skinned",
+    "helper_vertex_groups": "152 MPFB helper groups removed; body keeps 52 deform groups (Root has no group)",
+    "influences": "<=4 per vertex, normalized, 0 unskinned",
+    "boots_struts_blades": "100% rigid by connected mesh island; island centroid x>=0 -> foot_l, x<0 -> foot_r",
+    "hair_ribbon": "rigid to head",
+    "garments": "weights transferred from CharacterBody, limited to 4 and normalized",
+    "lift": "assembled character and armature lifted by +0.070 m and baked so blade bottom is Z=0"
+  },
+  "visual_qa": {
+    "sheet": "/workspace/ren_overdrive/ren_overdrive_lookdev_sheet.png",
+    "notes": [
+      "Asymmetry matches anatomical left/right: left leg bone-white thigh-high with garters, right leg black quilted thigh-high; left hip prism plate, right hip belt tail",
+      "Ponytail sweeps to her left/back with red dual-tail ribbon",
+      "Ignition swap reads gold hair, violet leather, turquoise sleeves",
+      "Remaining craft gaps: lapels read as large white chest plates with jagged lower edges; boots are simplified high-tops and some skin shows under the sole; face is pale and only lightly anime-shaded; crystal lattice is readable but not a dense sculpted lattice"
+    ]
+  },
+  "v2": {
+    "blend": "/workspace/ren_overdrive/ren_overdrive_v2.blend",
+    "glb": "/workspace/ren_overdrive/ren_overdrive_v2.glb",
+    "score": "/workspace/ren_overdrive/ren_overdrive_v2_score.json",
+    "lookdev_sheet": "/workspace/ren_overdrive/ren_overdrive_lookdev_sheet.png",
+    "build_script": "/workspace/ren_overdrive/build_ren_overdrive_v2.py",
+    "v1_kept": [
+      "/workspace/ren_overdrive/ren_overdrive_v1.blend",
+      "/workspace/ren_overdrive/ren_overdrive_v1.glb"
+    ],
+    "triangles": 33230,
+    "draw_calls": 5,
+    "materials": 5,
+    "nonmanifold_edges": 0,
+    "degenerate_faces": 0,
+    "blade_bottom_z": 0.0,
+    "skull_top_z": 1.65,
+    "lift_applied_m": 0.07,
+    "score_overall": "FAIL",
+    "score_notes": "Triangle, draw-call, material, hair MASK, influences, nonmanifold and degenerate checks pass. Overall FAIL because preset height expects 160-168 cm and hidden-body deletion removed the hip slice, so several proportion checks are unavailable. height_cm reported 157.64."
+  },
+  "v3": {
+    "blend": "/workspace/ren_overdrive/ren_overdrive_v3.blend",
+    "glb": "/workspace/ren_overdrive/ren_overdrive_v3.glb",
+    "vrm": "/workspace/ren_overdrive/ren_overdrive_v3.vrm",
+    "score": "/workspace/ren_overdrive/ren_overdrive_v3_score.json",
+    "lookdev_sheet": "/workspace/ren_overdrive/ren_overdrive_lookdev_sheet_v3.png",
+    "build_script": "/workspace/ren_overdrive/build_ren_overdrive_v3.py",
+    "vrm_export_script": "/workspace/ren_overdrive/export_ren_overdrive_v3_vrm.py",
+    "triangles": 34360,
+    "draw_calls": 5,
+    "materials": 5,
+    "nonmanifold_edges": 0,
+    "degenerate_faces": 0,
+    "blade_bottom_z_glb": 0.0,
+    "blade_bottom_y_in_vrm_accessor": 0.0,
+    "skull_top_z": 1.65,
+    "lift_applied_m": 0.07,
+    "bones": 64,
+    "humanoid_bones_mapped": 52,
+    "finger_bones_mapped": 30,
+    "spring_bones": {
+      "ponytail": 4,
+      "ribbon_a": 2,
+      "ribbon_b": 2,
+      "belt_tail": 3
+    },
+    "colliders": 3,
+    "score_overall": "FAIL",
+    "score_notes": "Gate checks pass: 34360 tris, 5 draw calls, 5 materials, MASK hair, 0 nonmanifold, 0 degenerate, max 4 normalized influences. Overall FAIL because preset height expects 160-168 cm (reported 157.64) and hip slice is missing after hidden-body deletion."
+  }
+}
