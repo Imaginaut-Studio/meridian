@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "note": "STARSHADE v0.65.0 Basin placeholder critters (Quaternius CC0). Swap in custom creatures by editing this file and dropping GLBs here; no code changes needed. clip names may be bare ('Idle') or prefixed ('AnimalArmature|', 'CharacterArmature|'). scale overrides targetHeight (metres). yOffset lifts (+) or sinks (-) a model; models whose bind pose floats above y=0 are auto-grounded unless autoGround is false.",
+  "basePath": "./assets/critters/",
+  "herd": {
+    "fleeRadius": 26,
+    "settleRadius": 50,
+    "animDistance": 130,
+    "bound": 205
+  },
+  "critters": [
+    {
+      "id": "vicuna_alpaca",
+      "role": "herd",
+      "file": "alpaca.glb",
+      "targetHeight": 1.55,
+      "yawOffset": 0,
+      "runSpeed": 11.5,
+      "clips": {
+        "idle": "Idle",
+        "graze": "Eating",
+        "walk": "Walk",
+        "run": "Gallop"
+      },
+      "tint": "#A9D8C4",
+      "saltTint": "#F2EFE6",
+      "saltMix": 0.62,
+      "rim": {
+        "color": "#BFF3EA",
+        "strength": 0.6,
+        "power": 2.6
+      },
+      "spawns": [
+        {
+          "x": -14,
+          "z": 122,
+          "yaw": 2.4
+        },
+        {
+          "x": -6,
+          "z": 128,
+          "yaw": 1.2
+        },
+        {
+          "x": -20,
+          "z": 134,
+          "yaw": 0.4
+        }
+      ]
+    },
+    {
+      "id": "wild_ass_donkey",
+      "role": "herd",
+      "file": "donkey.glb",
+      "targetHeight": 1.45,
+      "yawOffset": 0,
+      "runSpeed": 12.5,
+      "clips": {
+        "idle": "Idle",
+        "graze": "Eating",
+        "walk": "Walk",
+        "run": "Gallop"
+      },
+      "tint": "#9ED4C0",
+      "saltTint": "#F2EFE6",
+      "saltMix": 0.5,
+      "rim": {
+        "color": "#BFF3EA",
+        "strength": 0.6,
+        "power": 2.6
+      },
+      "spawns": [
+        {
+          "x": -10,
+          "z": 116,
+          "yaw": 3
+        }
+      ]
+    },
+    {
+      "id": "wild_ass_horse",
+      "role": "herd",
+      "file": "horse.glb",
+      "targetHeight": 1.75,
+      "yawOffset": 0,
+      "runSpeed": 13,
+      "clips": {
+        "idle": "Idle",
+        "graze": "Eating",
+        "walk": "Walk",
+        "run": "Gallop"
+      },
+      "tint": "#9ED4C0",
+      "saltTint": "#F2EFE6",
+      "saltMix": 0.45,
+      "rim": {
+        "color": "#BFF3EA",
+        "strength": 0.6,
+        "power": 2.6
+      },
+      "spawns": [
+        {
+          "x": -2,
+          "z": 120,
+          "yaw": 0.8
+        }
+      ]
+    },
+    {
+      "id": "wild_ass_white_horse",
+      "role": "herd",
+      "file": "white_horse.glb",
+      "targetHeight": 1.7,
+      "yawOffset": 0,
+      "runSpeed": 13,
+      "clips": {
+        "idle": "Idle",
+        "graze": "Eating",
+        "walk": "Walk",
+        "run": "Gallop"
+      },
+      "tint": "#A9D8C4",
+      "saltTint": "#F2EFE6",
+      "saltMix": 0.68,
+      "rim": {
+        "color": "#BFF3EA",
+        "strength": 0.6,
+        "power": 2.6
+      },
+      "spawns": [
+        {
+          "x": -17,
+          "z": 140,
+          "yaw": 1.8
+        }
+      ]
+    },
+    {
+      "id": "fennec_fox",
+      "role": "herd",
+      "file": "fox.glb",
+      "targetHeight": 0.48,
+      "yawOffset": 0,
+      "runSpeed": 11,
+      "clips": {
+        "idle": "Idle",
+        "graze": "Eating",
+        "walk": "Walk",
+        "run": "Gallop"
+      },
+      "tint": "#BFE3D3",
+      "saltTint": "#F2EFE6",
+      "saltMix": 0.72,
+      "rim": {
+        "color": "#C8F6EE",
+        "strength": 0.65,
+        "power": 2.6
+      },
+      "spawns": [
+        {
+          "x": -24,
+          "z": 124,
+          "yaw": 2
+        }
+      ]
+    },
+    {
+      "id": "encounter_oru",
+      "role": "encounter",
+      "file": "dino.glb",
+      "targetHeight": null,
+      "yawOffset": 0,
+      "clips": {
+        "idle": "Idle",
+        "walk": "Walk",
+        "run": "Run",
+        "attack": "Punch",
+        "sweep": "Punch",
+        "doubleSweep": "Weapon",
+        "jump": "Jump",
+        "jumpIdle": "Jump_Idle",
+        "jumpLand": "Jump_Land",
+        "duck": "Duck",
+        "wave": "Wave",
+        "weapon": "Weapon",
+        "hitReact": "HitReact",
+        "stagger": "Duck",
+        "layerBreak": "No",
+        "freed": "Yes"
+      },
+      "clipPrefix": "CharacterArmature|",
+      "attackEvery": 0,
+      "facePlayer": true,
+      "tint": "#A9D8C4",
+      "saltTint": "#F2EFE6",
+      "saltMix": 0.78,
+      "luminance": 0.7,
+      "rim": {
+        "color": "#BFF3EA",
+        "strength": 0.75,
+        "power": 2.4
+      },
+      "innerGlow": 0.05,
+      "spawn": {
+        "x": 4,
+        "z": 190,
+        "yaw": 3.14159
+      },
+      "fallback": {
+        "file": "goleling_evolved.glb",
+        "targetHeight": 6.5,
+        "targetLength": null,
+        "crustGrain": false,
+        "clips": {
+          "idle": "Flying_Idle",
+          "fly": "Fast_Flying",
+          "attack": "Punch",
+          "headbutt": "Headbutt",
+          "hitReact": "HitReact",
+          "layerBreak": "No",
+          "freed": "Yes"
+        },
+        "note": "Only if dino.glb fails to load or animate."
+      },
+      "note": "Oru, the Sluice Keeper placeholder: salt-crusted Dino (Goleling_Evolved was tried and reads as a winged floating imp, not a rock golem). Body swap only; no combat in this pass. Never use Death.",
+      "targetLength": 7.0,
+      "crustGrain": true
+    }
+  ]
+}
