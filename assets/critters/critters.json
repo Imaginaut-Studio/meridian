@@ -168,7 +168,7 @@
       "id": "encounter_oru",
       "role": "encounter",
       "file": "dino.glb",
-      "targetHeight": null,
+      "targetHeight": 6.5,
       "yawOffset": 0,
       "clips": {
         "idle": "Idle",
@@ -223,7 +223,7 @@
         "note": "Only if dino.glb fails to load or animate."
       },
       "note": "Oru, the Sluice Keeper placeholder: salt-crusted Dino (Goleling_Evolved was tried and reads as a winged floating imp, not a rock golem). Body swap only; no combat in this pass. Never use Death.",
-      "targetLength": 7.0,
+      "targetLength": null,
       "crustGrain": true
     }
   ]
